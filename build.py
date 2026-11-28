@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+"""Writes the whole site (Traditional Chinese at the root, English under en/) from the words below.
+
+    python3 build.py            then open index.html
+
+FB_URL is the fan page; while it is empty the buttons say the page is on its way.
+STORE_URL is the App Store page; while it is empty the site says "coming soon".
+"""
+import html
+import os
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+FB_URL = ""
+STORE_URL = ""
+UPDATED = {"zh": "2026 年 11 月 28 日", "en": "28 November 2026"}
+
+T = {
+    "zh": {
+        "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽物語",
+        "title": "星芽物語：失落的四季島｜Q 版星靈養成回合制 RPG",
+        "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。即將在 App Store 推出。",
+        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("support.html", "支援")],
+        "logo": "assets/logo_zh.png", "logo_alt": "星芽物語：失落的四季島",
+        "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
+        "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
+        "lede": "《星芽物語：失落的四季島》是一款 Q 版的星靈養成回合制 RPG。帶著夥伴走過春、夏、秋、冬四座島，淨化被黑晶污染的守護星靈，把失落的循環找回來。",
+        "soon": "即將在 App Store 推出", "soon_small": "iPhone 與 iPad，買斷制",
+        "store": "到 App Store 下載",
+        "fb": "追蹤粉絲頁", "fb_wait": "粉絲頁準備中", "see": "先看看遊戲畫面",
+        "isles": [
+            ("spring", "春", "在路上遇見星靈", "超過 150 隻星靈住在草原、沙海和雪原上。用星靈球收服牠們，餵食、相處，看著牠們一段一段進化。運氣好的話，還會遇到顏色不一樣的稀有個體。", "shot-spring.jpg", "丟出星靈球的那一刻", "戰鬥中丟出星靈球：櫻花樹下的草地上，一顆紅色的球飛向野生星靈"),
+            ("summer", "夏", "選一條自己的路", "劍士、騎士、弓箭手、魔法師、牧師、馴獸師、武鬥家、工匠，8 種職業各有導師和轉職試煉。戰鬥是回合制的：你和星靈並肩出招，屬性相剋會決定勝負。", "shot-summer.jpg", "夏島的沙海", "沙海：主角帶著火龍星靈走在沙丘上，遠處有旅人和野生星靈"),
+            ("autumn", "秋", "冒險之外的日子", "料理、製藥、鍛造、裁縫、工藝、釣魚，想做什麼就做什麼。你還有一座自己的牧場：種田、孵蛋、擺家具，留在倉庫的星靈也會出門打工。", "shot-autumn.jpg", "秋島的楓葉村", "楓葉村：石板路、枯山水庭園和滿地的紅葉，村民站在路邊"),
+            ("winter", "冬", "和朋友一起走", "最多 4 個人一起探索、合作挑戰頭目、友誼對戰、交換道具和星靈。在同一個 Wi-Fi、手機熱點或藍牙範圍內就能連；朋友不在身邊，就用房間代碼遠距連線。不用註冊帳號。", "shot-winter.jpg", "冬島的極地雪原", "極地雪原：主角帶著火龍星靈走在雪地上，旁邊有雪人、寶箱和別的旅人"),
+        ],
+        "album_h": "再多看幾張", "prev": "上一張", "next": "下一張",
+        "album": [("shot-capital.jpg", "星光王城的市集，路上都是別的旅人"), ("shot-battle.jpg", "技能命中的那一下"), ("shot-ranch.jpg", "自己的牧場"), ("shot-village.jpg", "春島的花語村，故事從這裡往外走"), ("shot-starter.jpg", "第一位夥伴，三選一"), ("shot-dex.jpg", "星靈圖鑑")],
+        "rest_h": "還有這些",
+        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 40 個 Game Center 成就", "一次買斷：沒有廣告，沒有 App 內購買", "繁體中文和英文", "iPhone 與 iPad，iOS 16 以上"],
+        "foot_nav": [("support.html", "支援與常見問題"), ("privacy.html", "隱私權政策")],
+        "foot": "© 2026 星芽物語製作團隊", "foot_small": "畫面為開發中版本，上架時可能有些不同。",
+    },
+    "en": {
+        "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
+        "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
+        "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Coming soon to the App Store.",
+        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("support.html", "Support")],
+        "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
+        "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
+        "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
+        "lede": "Starbud Chronicles is a cute, turn-based RPG about raising spirits. Travel the isles of spring, summer, autumn and winter with your partners, purify the guardians tainted by dark crystal, and set the seasons turning again.",
+        "soon": "Coming soon to the App Store", "soon_small": "iPhone and iPad. Pay once.",
+        "store": "Get it on the App Store",
+        "fb": "Follow on Facebook", "fb_wait": "Facebook page on its way", "see": "See the game first",
+        "isles": [
+            ("spring", "Spring", "Meet spirits on the road", "Over 150 spirits live on the meadows, dunes and snowfields. Catch them, feed them, spend time with them, and watch them evolve stage by stage. With luck you will meet a rare one in different colours.", "shot-spring.jpg", "The moment a spirit ball is thrown", "A spirit ball in mid-air during a battle, flying at a wild spirit on a meadow under cherry trees"),
+            ("summer", "Summer", "Choose your own path", "Swordsman, Knight, Archer, Mage, Priest, Tamer, Monk and Artisan: 8 classes, each with a mentor and trials to advance. Battles are turn-based. You and your spirit act side by side, and elements decide who has the edge.", "shot-summer.jpg", "The Sand Sea on the Summer Isle", "The Sand Sea: the hero walks the dunes with a fire dragon spirit, travellers and wild spirits in the distance"),
+            ("autumn", "Autumn", "A life beyond adventure", "Cook, brew, smith, tailor, craft and fish, whichever you feel like. You also get a ranch of your own: farm it, hatch eggs, furnish it, and let the spirits in storage go out to work.", "shot-autumn.jpg", "Maple Village on the Autumn Isle", "Maple Village: stone paths, a raked garden and red leaves everywhere, villagers standing by the road"),
+            ("winter", "Winter", "Travel with friends", "Up to 4 players explore together, take on bosses in co-op, have friendly matches and trade items and spirits. Connect on the same Wi-Fi, a phone hotspot or Bluetooth, or use a room code when your friends are far away. No account to register.", "shot-winter.jpg", "The Polar Snowfield on the Winter Isle", "The Polar Snowfield: the hero walks through the snow with a fire dragon spirit, past a snowman, chests and other travellers"),
+        ],
+        "album_h": "A few more", "prev": "Previous", "next": "Next",
+        "album": [("shot-capital.jpg", "The market in Starlight Capital, with other travellers on the road"), ("shot-battle.jpg", "A skill landing"), ("shot-ranch.jpg", "Your own ranch"), ("shot-village.jpg", "Bloom Village on the Spring Isle, where the story sets out"), ("shot-starter.jpg", "Your first partner, one of three"), ("shot-dex.jpg", "The spirit dex")],
+        "rest_h": "And also",
+        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 40 Game Center achievements", "Pay once: no ads, no in-app purchases", "Traditional Chinese and English", "iPhone and iPad, iOS 16 or later"],
+        "foot_nav": [("support.html", "Support and questions"), ("privacy.html", "Privacy policy")],
+        "foot": "© 2026 The Starbud Chronicles team", "foot_small": "Pictures are from a build in development and may differ at release.",
+    },
+}
+
+SUPPORT = {
+    "zh": ("支援與常見問題", [
+        ("什麼時候上架？", ["正在準備上架到 App Store。確定日期之後會在粉絲頁公告。"]),
+        ("可以在哪些裝置上玩？", ["iPhone 和 iPad，需要 iOS 16 以上，橫向畫面。"]),
+        ("玩的時候需要網路嗎？", ["自己一個人玩不需要網路。", "和身邊的朋友一起玩，只要大家連到同一個 Wi-Fi、手機熱點，或在藍牙範圍內。", "用房間代碼和不在身邊的朋友遠距連線時，才需要網際網路。"]),
+        ("和朋友連不起來怎麼辦？", ["請先確認每一台裝置的遊戲都更新到同一個版本，版本不同會連不上。", "用 Wi-Fi 時，請確認大家連的是同一個 Wi-Fi；第一次連線時，系統會問要不要允許「區域網路」或「藍牙」，請選允許。", "遠距連線時，請確認房間代碼沒有打錯，而且房主的房間還開著。"]),
+        ("存檔放在哪裡？", ["存檔只放在你的裝置上，沒有雲端同步。刪除 App 會一起刪掉存檔，請留意。"]),
+        ("遊戲裡要另外花錢嗎？", ["不用。遊戲是買斷制，沒有廣告，也沒有 App 內購買。"]),
+        ("怎麼聯絡我們？", ["請到粉絲頁留言或傳訊息給我們。回報問題時，如果能附上裝置型號、系統版本和畫面截圖，我們會比較快找到原因。"]),
+    ]),
+    "en": ("Support and questions", [
+        ("When does it come out?", ["We are preparing the App Store release. The date will be announced on the Facebook page once it is set."]),
+        ("Which devices can I play on?", ["iPhone and iPad with iOS 16 or later, in landscape."]),
+        ("Do I need the internet to play?", ["Not when you play alone.", "To play with friends nearby, everyone only needs to be on the same Wi-Fi or phone hotspot, or within Bluetooth range.", "The internet is needed only when you use a room code to link with friends who are far away."]),
+        ("I cannot connect with my friends.", ["First check that every device has the same version of the game. Different versions cannot link.", "On Wi-Fi, check that everyone is on the same network. The first time you link, the system asks whether to allow Local Network or Bluetooth: choose Allow.", "With a room code, check the code for typos and that the host's room is still open."]),
+        ("Where is my save kept?", ["Only on your device. There is no cloud sync, and deleting the app deletes the save with it."]),
+        ("Is there anything else to pay for?", ["No. You pay once. There are no ads and no in-app purchases."]),
+        ("How do I reach you?", ["Leave a comment or send us a message on the Facebook page. When reporting a problem, the device model, system version and a screenshot help us find the cause faster."]),
+    ]),
+}
+
+EPIC = "https://legal.epicgames.com/epicgames/privacy-policy"
+APPLE = "https://www.apple.com/legal/privacy/"
+PRIVACY = {
+    "zh": ("隱私權政策", "最後更新：", [
+        ("簡單說", ["《星芽物語：失落的四季島》（以下稱「本遊戲」）沒有帳號系統、沒有廣告、沒有分析或追蹤工具。我們不收集、不保存、也不販售你的個人資料，我們自己也沒有伺服器。"]),
+        ("存檔", ["遊戲進度只存在你的裝置上，不會傳給我們。刪除 App 會一起刪掉存檔。"]),
+        ("附近好友連線", ["用同一個 Wi-Fi、手機熱點或藍牙和身邊的朋友一起玩時，遊戲資料（例如你取的角色名稱、隊伍和戰鬥指令）只在參加的裝置之間直接傳送，不會經過我們。", "為此，本遊戲會向系統要求「區域網路」和「藍牙」的權限，這兩個權限只用在這個功能。"]),
+        ("遠距連線（要不要用由你決定）", ["用房間代碼和不在身邊的朋友連線時，本遊戲會使用第三方服務 Epic Online Services（Epic Games, Inc.）來找到房間並建立連線。", "使用這個功能時，遊戲會在該服務上以一組匿名的裝置識別碼登入（不需要帳號，不含你的姓名或電子信箱），並傳送房間代碼、你取的角色名稱所組成的房間名稱，以及建立連線必需的網路資訊（例如 IP 位址）。遊戲資料在玩家的裝置之間傳送；直接連不上時，會經由 Epic 的中繼伺服器轉送。", 'Epic Games 如何處理這些資料，請見 <a href="%s" rel="noopener">Epic Games 隱私權政策</a>。不使用遠距連線，就不會有任何資料送到這個服務。' % EPIC]),
+        ("Game Center", ['成就由 Apple 的 Game Center 處理，適用 <a href="%s" rel="noopener">Apple 的隱私權政策</a>。你可以在裝置的設定裡關閉 Game Center。' % APPLE]),
+        ("相機、麥克風、相簿和位置", ["本遊戲不使用相機、麥克風、相簿，也不取得你的位置。遊戲裡的「相機」拍的是遊戲畫面，照片只存在遊戲自己的資料夾裡。"]),
+        ("兒童", ["本遊戲不向任何人收集個人資料，兒童也一樣。"]),
+        ("這個網站", ["這個網站不使用 Cookie，也沒有放任何追蹤程式。網站放在 GitHub Pages 上，GitHub 可能會像一般網站主機一樣記錄來訪的 IP 位址。"]),
+        ("政策的更動與聯絡方式", ["這份政策有更動時，我們會更新這一頁和上面的日期。有任何問題，請到粉絲頁留言或傳訊息給我們。"]),
+    ]),
+    "en": ("Privacy policy", "Last updated: ", [
+        ("In short", ["Starbud Chronicles: The Lost Isles of the Four Seasons (“the game”) has no accounts, no ads and no analytics or tracking tools. We do not collect, keep or sell your personal data, and we run no servers of our own."]),
+        ("Your save", ["Your progress is kept only on your device and is never sent to us. Deleting the app deletes the save with it."]),
+        ("Playing with friends nearby", ["When you play with friends on the same Wi-Fi, a phone hotspot or Bluetooth, game data (such as the name you gave your hero, your party and your battle commands) travels directly between the devices taking part. It does not pass through us.", "For this the game asks the system for Local Network and Bluetooth permission. Both are used for this feature only."]),
+        ("Linking by room code (your choice)", ["When you use a room code to link with friends who are far away, the game uses a third-party service, Epic Online Services (Epic Games, Inc.), to find the room and set up the link.", "While you use this feature, the game signs in to that service with an anonymous device identifier (no account, and nothing that contains your name or email address) and sends the room code, a room name made from the name you gave your hero, and the network information needed to connect, such as your IP address. Game data travels between the players' devices; when a direct link is not possible it is relayed through Epic's servers.", 'How Epic Games handles this data is described in the <a href="%s" rel="noopener">Epic Games Privacy Policy</a>. If you do not use room codes, nothing is sent to this service.' % EPIC]),
+        ("Game Center", ['Achievements are handled by Apple\'s Game Center under <a href="%s" rel="noopener">Apple\'s privacy policy</a>. You can turn Game Center off in your device settings.' % APPLE]),
+        ("Camera, microphone, photos and location", ["The game does not use the camera, the microphone or your photo library, and does not read your location. The in-game “camera” takes pictures of the game itself, and they stay in the game's own folder."]),
+        ("Children", ["The game collects personal data from no one, children included."]),
+        ("This website", ["This website uses no cookies and carries no tracking scripts. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses as any web host does."]),
+        ("Changes and contact", ["When this policy changes we will update this page and the date above. If you have any questions, leave a comment or send us a message on the Facebook page."]),
+    ]),
+}
+
+
+def e(text):
+    return html.escape(text, quote=True)
+
+
+def head(t, lang, title, desc, depth, page):
+    up = "../" * depth
+    canonical = ("en/" if lang == "en" else "") + ("" if page == "index.html" else page)
+    alt_zh = "../" * depth + ("" if page == "index.html" else page) if lang == "en" else None
+    lines = [
+        "<!DOCTYPE html>",
+        '<html lang="%s">' % t["lang"],
+        "<head>",
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        "<title>%s</title>" % e(title),
+        '<meta name="description" content="%s">' % e(desc),
+        '<meta property="og:title" content="%s">' % e(title),
+        '<meta property="og:description" content="%s">' % e(desc),
+        '<meta property="og:type" content="website">',
+        '<meta property="og:image" content="%sassets/og.jpg">' % up,
+        '<meta name="twitter:card" content="summary_large_image">',
+        '<link rel="icon" href="%sassets/favicon.png">' % up,
+        '<link rel="apple-touch-icon" href="%sassets/apple-touch-icon.png">' % up,
+        '<link rel="preload" href="%sassets/huninn-subset.woff2" as="font" type="font/woff2" crossorigin>' % up,
+        '<link rel="stylesheet" href="%sassets/site.css">' % up,
+        "</head>",
+    ]
+    return "\n".join(lines)
+
+
+def bar(t, lang, depth, page):
+    up = "../" * depth
+    other_label, other_base = t["other"]
+    other = other_base + ("" if page == "index.html" else page)
+    links = []
+    for href, label in t["nav"]:
+        if href.startswith("#") and page != "index.html":
+            href = "index.html" + href
+        links.append('<a href="%s">%s</a>' % (href, e(label)))
+    links.append('<a href="%s" lang="%s">%s</a>' % (other, "zh-Hant-TW" if lang == "en" else "en", e(other_label)))
+    return ('<header class="bar"><a class="home" href="%s"><img src="%sassets/favicon.png" alt="" width="40" height="40"><span>%s</span></a>'
+            '<nav aria-label="%s">%s</nav></header>') % ("index.html" if page != "index.html" else "#top", up, e(t["home"]), "Site" if lang == "en" else "網站", "".join(links))
+
+
+def fb_button(t, cls="btn"):
+    if FB_URL:
+        return '<a class="%s" href="%s" rel="noopener">%s</a>' % (cls, FB_URL, e(t["fb"]))
+    return '<span class="%s waiting">%s</span>' % (cls, e(t["fb_wait"]))
+
+
+def foot(t, lang, depth, page):
+    links = "".join('<a href="%s">%s</a>' % (h, e(l)) for h, l in t["foot_nav"])
+    if FB_URL:
+        links += '<a href="%s" rel="noopener">Facebook</a>' % FB_URL
+    other_label, other_base = t["other"]
+    links += '<a href="%s">%s</a>' % (other_base + ("" if page == "index.html" else page), e(other_label))
+    return '<footer class="foot"><div class="wrap"><div>%s<small>%s</small></div><nav aria-label="%s">%s</nav></div></footer>' % (
+        e(t["foot"]), e(t["foot_small"]), "Footer" if lang == "en" else "頁尾", links)
+
+
+def index(lang):
+    t = T[lang]
+    depth = 1 if lang == "en" else 0
+    up = "../" * depth
+    out = [head(t, lang, t["title"], t["desc"], depth, "index.html"), '<body id="top">']
+    out.append('<div class="hero">%s' % bar(t, lang, depth, "index.html"))
+    out.append('<img class="logo" src="%s" alt="%s" width="880" height="476">' % (t["logo"], e(t["logo_alt"])))
+    out.append('<picture><source media="(max-width: 820px)" srcset="%sassets/keyart-960.jpg"><img class="art" src="%sassets/keyart.jpg" alt="%s" width="1920" height="1080"></picture>' % (up, up, e(t["art_alt"])))
+    out.append('<div class="sky"></div></div>')
+    store = '<a class="btn" href="%s" rel="noopener">%s</a>' % (STORE_URL, e(t["store"])) if STORE_URL else ""
+    out.append('<section class="opening"><div class="wrap"><div><h1>%s</h1><p class="lede">%s</p></div>'
+               '<div><p class="soon">%s<small>%s</small></p><div class="cta">%s%s<a class="btn quiet" href="#isles">%s</a></div></div></div></section>' % (
+                   e(t["h1"]), e(t["lede"]), e(t["soon"]), e(t["soon_small"]), store, fb_button(t), e(t["see"])))
+    out.append('<main id="isles">')
+    for tone, seal, h, p, img, cap, alt in t["isles"]:
+        seal_cls = "seal" if len(seal) == 1 else "seal word"
+        out.append('<section class="isle %s"><div class="wrap"><div><div class="%s" aria-hidden="true">%s</div><h2>%s</h2><p>%s</p></div>'
+                   '<figure class="shot"><img src="%sassets/%s" alt="%s" width="1280" height="720" loading="lazy"><figcaption>%s</figcaption></figure></div></section>' % (
+                       tone, seal_cls, e(seal), e(h), e(p), up, img, e(alt), e(cap)))
+    out.append('<section class="album" id="album"><div class="wrap head"><h2>%s</h2><div class="turn"><button type="button" data-turn="-1" aria-label="%s">&#8249;</button><button type="button" data-turn="1" aria-label="%s">&#8250;</button></div></div><div class="strip" tabindex="0">' % (e(t["album_h"]), e(t["prev"]), e(t["next"])))
+    for img, cap in t["album"]:
+        out.append('<figure><img src="%sassets/%s" alt="%s" width="1280" height="720" loading="lazy"><figcaption>%s</figcaption></figure>' % (up, img, e(cap), e(cap)))
+    out.append("</div></section>")
+    out.append('<section class="rest"><div class="wrap"><h2>%s</h2><ul>%s</ul></div></section>' % (e(t["rest_h"]), "".join("<li>%s</li>" % e(x) for x in t["rest"])))
+    out.append("</main>")
+    out.append(foot(t, lang, depth, "index.html"))
+    out.append("""<script>
+(function () {
+  var strip = document.querySelector('.strip');
+  if (!strip) return;
+  function turn(by) {
+    var step = strip.querySelector('figure').getBoundingClientRect().width + 18;
+    strip.scrollBy({ left: by * step, behavior: 'smooth' });
+  }
+  document.querySelectorAll('[data-turn]').forEach(function (b) {
+    b.addEventListener('click', function () { turn(Number(b.dataset.turn)); });
+  });
+  strip.addEventListener('keydown', function (ev) {
+    if (ev.key === 'ArrowRight') { turn(1); ev.preventDefault(); }
+    if (ev.key === 'ArrowLeft') { turn(-1); ev.preventDefault(); }
+  });
+})();
+</script>""")
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
+def plain(lang, page, title, dated, sections, as_questions):
+    t = T[lang]
+    depth = 1 if lang == "en" else 0
+    out = [head(t, lang, "%s｜%s" % (title, t["home"]) if lang == "zh" else "%s | %s" % (title, t["home"]), sections[0][1][0][:150] if not as_questions else title, depth, page),
+           '<body class="page">', bar(t, lang, depth, page), '<main><div class="wrap"><h1>%s</h1>' % e(title)]
+    if dated:
+        out.append('<p class="dated">%s%s</p>' % (e(dated), e(UPDATED[lang])))
+    for h, paras in sections:
+        out.append("<h2>%s</h2>" % e(h))
+        for p in paras:
+            out.append("<p>%s</p>" % (p if "<a " in p else e(p)))
+    out.append("</div></main>")
+    out.append(foot(t, lang, depth, page))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
+def main():
+    os.makedirs(os.path.join(ROOT, "en"), exist_ok=True)
+    for lang in ("zh", "en"):
+        base = os.path.join(ROOT, "en") if lang == "en" else ROOT
+        pages = {
+            "index.html": index(lang),
+            "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
+            "privacy.html": plain(lang, "privacy.html", PRIVACY[lang][0], PRIVACY[lang][1], PRIVACY[lang][2], False),
+        }
+        for name, text in pages.items():
+            with open(os.path.join(base, name), "w", encoding="utf-8") as f:
+                f.write(text)
+    print("site written")
+
+
+if __name__ == "__main__":
+    main()

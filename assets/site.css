@@ -1,0 +1,168 @@
+/* 星芽物語 官網 — the page travels the four isles: spring, summer, autumn, winter. */
+@font-face {
+  font-family: "Huninn";
+  src: url("huninn-subset.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  --cream: #fff8e4;        /* the game's panel paper */
+  --ink: #33295a;          /* the game's plum ink */
+  --ink-soft: #6a5f8f;
+  --sprout: #4fae3c;       /* the game's ribbon green */
+  --sprout-deep: #2f7f27;
+  --sun: #ffc53d;
+  --dusk: #b9a4e6;         /* the sky behind the mascot */
+  --spring: #f48fb4;
+  --summer: #1fa9a2;
+  --autumn: #e2702a;
+  --winter: #5aa9e0;
+  --display: "Huninn", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  --body: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 18px;
+  line-height: 1.75;
+  -webkit-text-size-adjust: 100%;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--sprout-deep); text-underline-offset: 0.2em; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.25; margin: 0; }
+p { margin: 0; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+
+/* ---- top bar */
+.bar {
+  position: absolute; inset: 0 0 auto 0; z-index: 3;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 14px clamp(16px, 4vw, 40px);
+}
+.bar .home { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-family: var(--display); font-size: 20px; text-shadow: 0 2px 0 rgba(51, 41, 90, 0.55); }
+.bar .home img { width: 40px; height: 40px; border-radius: 10px; border: 2px solid #fff; }
+.bar nav { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.bar nav a {
+  font-family: var(--display); font-size: 16px; text-decoration: none; color: var(--ink);
+  background: rgba(255, 248, 228, 0.92); padding: 6px 14px; border-radius: 999px;
+}
+.bar nav a:hover { background: #fff; }
+.page .bar { position: static; background: var(--ink); }
+.page .bar nav a { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.page .bar nav a:hover { background: rgba(255, 255, 255, 0.28); }
+
+/* ---- hero: the key art, the game's own logo standing in its sky */
+.hero { position: relative; background: #cdb7ee; overflow: hidden; }
+.hero .art { width: 100%; aspect-ratio: 16 / 9; max-height: 92vh; object-fit: cover; object-position: 30% 60%; }
+.hero .sky { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(120, 96, 190, 0.5) 0%, rgba(120, 96, 190, 0) 26%); pointer-events: none; }
+.hero .logo {
+  position: absolute; left: 35%; top: 7%; width: min(31vw, 440px);
+  filter: drop-shadow(0 10px 18px rgba(51, 41, 90, 0.35));
+  animation: drift 7s ease-in-out infinite;
+}
+@keyframes drift { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+@media (prefers-reduced-motion: reduce) { .hero .logo { animation: none; } html { scroll-behavior: auto; } }
+
+.opening { background: var(--ink); color: #fff; padding: clamp(28px, 5vw, 56px) 0 clamp(36px, 6vw, 64px); }
+.opening .wrap { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(20px, 5vw, 64px); align-items: center; }
+.opening h1 { font-size: clamp(26px, 3.6vw, 44px); letter-spacing: 0.02em; text-wrap: balance; }
+.opening .lede { margin-top: 18px; color: #e3dcf7; max-width: 34em; }
+.opening .soon { font-family: var(--display); font-size: 20px; color: var(--sun); }
+.opening .soon small { display: block; color: #e3dcf7; font-size: 15px; font-family: var(--body); margin-top: 2px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.btn {
+  display: inline-block; font-family: var(--display); font-size: 19px; text-decoration: none;
+  padding: 11px 24px; border-radius: 999px; border: 0; cursor: pointer;
+  background: var(--sprout); color: #fff; box-shadow: 0 5px 0 var(--sprout-deep);
+}
+.btn:hover { translate: 0 1px; box-shadow: 0 4px 0 var(--sprout-deep); }
+.btn.quiet { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.6); }
+.btn.quiet:hover { box-shadow: inset 0 0 0 2px #fff; translate: 0; }
+.btn.waiting { background: #7d72a6; box-shadow: 0 5px 0 #5a5083; cursor: default; }
+
+/* ---- the four isles */
+.isle { padding: clamp(48px, 8vw, 104px) 0; position: relative; }
+.isle .wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(24px, 5vw, 72px); align-items: center; }
+.isle:nth-of-type(even) .shot { order: -1; }
+.isle .seal {
+  width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center;
+  font-family: var(--display); font-size: 40px; color: #fff; background: var(--tone);
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--tone) 22%, transparent);
+  margin-bottom: 18px;
+}
+.isle .seal.word { width: auto; height: auto; border-radius: 999px; padding: 6px 22px; font-size: 22px; display: inline-grid; }
+.isle h2 { font-size: clamp(30px, 4.4vw, 52px); text-wrap: balance; }
+.isle p { margin-top: 16px; max-width: 30em; }
+.isle .shot { margin: 0; }
+.isle .shot img {
+  width: 100%; border-radius: 22px; border: 7px solid #fff;
+  box-shadow: 0 18px 0 -6px color-mix(in srgb, var(--tone) 55%, transparent), 0 26px 40px -18px rgba(51, 41, 90, 0.45);
+}
+.isle .shot figcaption { margin-top: 20px; font-size: 15px; color: var(--ink-soft); text-align: right; }
+.spring { --tone: var(--spring); background: linear-gradient(180deg, #ffeef4 0%, #f4fbe9 100%); }
+.summer { --tone: var(--summer); background: linear-gradient(180deg, #f4fbe9 0%, #fff3cf 100%); }
+.autumn { --tone: var(--autumn); background: linear-gradient(180deg, #fff3cf 0%, #ffe6d4 100%); }
+.winter { --tone: var(--winter); background: linear-gradient(180deg, #ffe6d4 0%, #e6f3ff 100%); }
+
+/* ---- more pictures: a strip to pull sideways */
+.album { background: #e6f3ff; padding: 0 0 clamp(48px, 7vw, 88px); }
+.album h2 { font-size: clamp(26px, 3.4vw, 40px); }
+.album .head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.album .turn { display: flex; gap: 8px; }
+.album .turn button {
+  width: 46px; height: 46px; border-radius: 50%; border: 0; cursor: pointer; font-size: 22px; line-height: 1;
+  background: #fff; color: var(--ink); box-shadow: 0 4px 0 #b7d3ee;
+}
+.album .turn button:hover { translate: 0 1px; box-shadow: 0 3px 0 #b7d3ee; }
+.strip {
+  display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: max(20px, (100vw - 1120px) / 2);
+  padding: 8px max(20px, (100vw - 1120px) / 2) 26px; scrollbar-width: thin;
+}
+.strip figure { flex: 0 0 min(78vw, 560px); min-width: 0; margin: 0; scroll-snap-align: start; }
+.strip img { width: 100%; border-radius: 18px; border: 6px solid #fff; box-shadow: 0 14px 28px -16px rgba(51, 41, 90, 0.5); }
+.strip figcaption { margin-top: 10px; font-size: 15px; color: var(--ink-soft); }
+
+/* ---- the rest, plainly */
+.rest { padding: clamp(48px, 7vw, 96px) 0; }
+.rest h2 { font-size: clamp(26px, 3.4vw, 40px); margin-bottom: 22px; }
+.rest ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 48px; }
+.rest li { padding-left: 34px; position: relative; }
+.rest li::before {
+  content: ""; position: absolute; left: 0; top: 0.42em; width: 20px; height: 20px; background: var(--sun);
+  clip-path: polygon(50% 0, 62% 35%, 100% 38%, 70% 60%, 80% 100%, 50% 76%, 20% 100%, 30% 60%, 0 38%, 38% 35%);
+}
+
+.foot { background: var(--ink); color: #e3dcf7; padding: 40px 0 48px; font-size: 16px; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 14px 32px; align-items: center; justify-content: space-between; }
+.foot a { color: #fff; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.foot small { display: block; margin-top: 6px; color: #b8aede; font-size: 14px; }
+
+/* ---- the two plain pages (support, privacy) */
+.page main { padding: clamp(36px, 6vw, 72px) 0 clamp(56px, 8vw, 96px); }
+.page main .wrap { width: min(760px, 100% - 40px); }
+.page h1 { font-size: clamp(30px, 4.6vw, 46px); margin-bottom: 8px; }
+.page .dated { color: var(--ink-soft); font-size: 15px; margin-bottom: 28px; }
+.page h2 { font-size: clamp(21px, 2.6vw, 26px); margin: 36px 0 10px; color: var(--sprout-deep); }
+.page main p + p { margin-top: 12px; }
+.page main ul { padding-left: 1.3em; margin: 10px 0 0; }
+.page main li + li { margin-top: 6px; }
+
+@media (max-width: 820px) {
+  body { font-size: 17px; }
+  .bar .home span { display: none; }
+  .hero { background: linear-gradient(180deg, #a48fdb 0%, #e9b7d6 100%); padding-top: 108px; }
+  .hero .sky { display: none; }
+  .hero .logo { position: static; width: min(78vw, 420px); margin: 0 auto 6px; }
+  .hero .art { aspect-ratio: 4 / 3; object-position: 22% 70%; max-height: none; }
+  .opening .wrap, .isle .wrap { grid-template-columns: 1fr; }
+  .isle:nth-of-type(even) .shot { order: 0; }
+  .isle .shot figcaption { text-align: left; }
+  .rest ul { grid-template-columns: 1fr; }
+}
