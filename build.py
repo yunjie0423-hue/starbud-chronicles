@@ -240,6 +240,19 @@ def plain(lang, page, title, dated, sections, as_questions):
     return "\n".join(out)
 
 
+def stamp(text):
+    """Every assets/ file gets ?v=<first bytes of its hash>, so a changed picture is fetched again at once
+    instead of the browser showing the one it kept (GitHub Pages lets browsers keep files for 10 minutes)."""
+    import hashlib, re
+    def fix(m):
+        path = os.path.join(ROOT, "assets", m.group(2))
+        if not os.path.exists(path) or path.endswith(".woff2"):   # the font is named in site.css too: keep one URL
+            return m.group(0)
+        h = hashlib.md5(open(path, "rb").read()).hexdigest()[:8]
+        return "%sassets/%s?v=%s" % (m.group(1), m.group(2), h)
+    return re.sub(r'((?:\.\./)?)assets/([\w.-]+)(?=["\s])', fix, text)
+
+
 def main():
     os.makedirs(os.path.join(ROOT, "en"), exist_ok=True)
     for lang in ("zh", "en"):
@@ -251,7 +264,7 @@ def main():
         }
         for name, text in pages.items():
             with open(os.path.join(base, name), "w", encoding="utf-8") as f:
-                f.write(text)
+                f.write(stamp(text))
     print("site written")
 
 
