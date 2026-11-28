@@ -10,7 +10,7 @@ import html
 import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-FB_URL = ""
+FB_URL = "https://www.facebook.com/profile.php?id=61596832208574"
 STORE_URL = ""
 UPDATED = {"zh": "2026 年 11 月 28 日", "en": "28 November 2026"}
 
