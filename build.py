@@ -19,7 +19,7 @@ T = {
         "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽物語",
         "title": "星芽物語：失落的四季島｜Q 版星靈養成回合制 RPG",
         "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。即將在 App Store 推出。",
-        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("support.html", "支援")],
+        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("classes.html", "職業"), ("support.html", "支援")],
         "logo": "assets/logo_zh.png", "logo_alt": "星芽物語：失落的四季島",
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
@@ -44,7 +44,7 @@ T = {
         "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
         "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
         "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Coming soon to the App Store.",
-        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("support.html", "Support")],
+        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("classes.html", "Classes"), ("support.html", "Support")],
         "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
@@ -240,6 +240,92 @@ def plain(lang, page, title, dated, sections, as_questions):
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------- the classes page (data: tools_classes.py)
+
+CLS_T = {
+    "zh": {"title": "職業與技能", "desc": "星芽物語的 8 種職業：定位、導師、轉職試煉，以及每個職業的 16 個技能。",
+           "lede": "8 種職業，各有一位導師、三段轉職試煉和 16 個技能。一開始有 4 個技能；Lv.30、Lv.60 通過導師的試煉，再各開放 8 個和 4 個；Lv.100 的試煉頒給你「精通」稱號。下面的數字直接取自遊戲。",
+           "pick": "選一個職業看看", "weapon": "武器", "growth": "成長最快", "mentor": "導師", "path": "轉職",
+           "catch": "捕捉率 +%d 個百分點", "cols": ["開放", "技能", "MP", "對象", "效果"],
+           "start": "在晨露村選定職業", "trial": "試煉：%s",
+           "gloss_h": "狀態效果", "gloss_lede": "物理傷害看攻擊對防禦，魔法傷害看魔攻對魔防，技能的百分比乘在上面；回復量和護盾強度看施放者的魔攻。括號裡的百分比是附加狀態的機率，沒寫就是一定附加；「先手」的技能會比平常更早出手。",
+           "gloss_cols": ["狀態", "效果"], "top": "回到職業列表"},
+    "en": {"title": "Classes and Skills", "desc": "The 8 classes of Starbud Chronicles: their roles, mentors, class trials, and all 16 skills of each class.",
+           "lede": "Eight classes, each with a mentor, three class trials and 16 skills. You start with 4 skills; passing your mentor's trials at Lv.30 and Lv.60 opens 8 and then 4 more, and the Lv.100 trial makes you a Master. The numbers below come straight from the game.",
+           "pick": "Pick a class", "weapon": "Weapon", "growth": "Grows fastest", "mentor": "Mentor", "path": "Class path",
+           "catch": "+%d percentage points to catch rate", "cols": ["Opens", "Skill", "MP", "Target", "Effect"],
+           "start": "Choose your class in Morningdew Village", "trial": "Trial: %s",
+           "gloss_h": "Status effects", "gloss_lede": "Physical damage weighs Attack against Defence, magic damage weighs Magic against Magic Defence, and the skill's percentage multiplies it. Healing and shield strength come from the caster's Magic. A percentage in brackets is the chance to add the status; none means it always lands. Skills that go first act earlier than usual.",
+           "gloss_cols": ["Status", "Effect"], "top": "Back to the classes"},
+}
+GLOSS = [
+    ("中毒／燃燒", "每回合扣最大 HP 的 4%／3%", "Poison / Burn", "Lose 4% / 3% of max HP each turn"),
+    ("再生", "每回合回復最大 HP 的 5%", "Regen", "Recover 5% of max HP each turn"),
+    ("冰凍、暈眩、睡眠", "不能行動", "Freeze, Stun, Sleep", "Cannot act"),
+    ("沉默", "不能用魔法類技能，物理技能照用", "Silence", "No magic skills; physical skills still work"),
+    ("緩速／加速", "速度 ×0.75／×1.25", "Slow / Haste", "Speed ×0.75 / ×1.25"),
+    ("攻擊提升／弱化", "攻擊和魔攻 ×1.25／×0.75", "Attack Up / Weaken", "Attack and Magic ×1.25 / ×0.75"),
+    ("防禦提升", "防禦和魔防 ×1.25", "Defence Up", "Defence and Magic Defence ×1.25"),
+    ("破甲", "物理防禦 ×0.75", "Armor Break", "Physical Defence ×0.75"),
+    ("護盾", "先替你吸收傷害", "Shield", "Absorbs damage before HP"),
+    ("嘲諷", "敵人的單體攻擊優先打他", "Taunt", "Foes aim their single attacks at this unit"),
+    ("免疫", "不會被附加狀態", "Immune", "Cannot be given a status"),
+    ("安撫、束縛", "捕捉率提高（×1.25；馴獸師的安撫最多 ×2）", "Soothe, Bind", "Easier to catch (×1.25; a Beast Tamer's Soothe up to ×2)"),
+    ("解除異常", "清掉中毒、燃燒、冰凍、暈眩、沉默、緩速、破甲、睡眠、弱化、束縛", "Cures ailments", "Removes Poison, Burn, Freeze, Stun, Silence, Slow, Armor Break, Sleep, Weaken and Bind"),
+]
+
+
+def classes_page(lang):
+    import json as _json
+    t, k = T[lang], CLS_T[lang]
+    li = 1 if lang == "en" else 0
+    depth = 1 if lang == "en" else 0
+    up = "../" * depth
+    with open(os.path.join(ROOT, "classes_data.json"), encoding="utf-8") as f:
+        data = _json.load(f)
+    title = ("%s | %s" if lang == "en" else "%s｜%s") % (k["title"], t["home"])
+    out = [head(t, lang, title, k["desc"], depth, "classes.html"), '<body class="page classes">', bar(t, lang, depth, "classes.html"),
+           '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"]))]
+    out.append('<nav class="picker" aria-label="%s">' % e(k["pick"]))
+    for c in data:
+        out.append('<a href="#%s"><img src="%sassets/classes/%s.png" alt="" width="96" height="96" loading="lazy"><b>%s</b><span>%s</span></a>' % (
+            c["id"], up, c["id"], e(c["name"][li]), e(c["role"][li])))
+    out.append("</nav>")
+    for c in data:
+        name = c["name"][li]
+        out.append('<section class="cls" id="%s"><header><img src="%sassets/classes/%s.png" alt="" width="168" height="168" loading="lazy">'
+                   '<div><h2>%s</h2><p class="role">%s</p><p>%s</p></div></header>' % (c["id"], up, c["id"], e(name), e(c["role"][li]), e(c["blurb"][li])))
+        m = c["mentor"]
+        mentor = ("%s, %s (%s)" if lang == "en" else "%s（%s，%s）") % (m["name"][li], m["title"][li], m["place"][li])
+        growth = (" > " if lang == "en" else "＞").join(c["growth"][li])
+        if c["catch_bonus"]:
+            growth += ("; " if lang == "en" else "；") + k["catch"] % c["catch_bonus"]
+        out.append('<dl class="facts"><div><dt>%s</dt><dd>%s</dd></div><div><dt>%s</dt><dd>%s</dd></div><div><dt>%s</dt><dd>%s</dd></div></dl>' % (
+            e(k["weapon"]), e(c["weapon"][li]), e(k["growth"]), e(growth), e(k["mentor"]), e(mentor)))
+        if m["line"][li]:
+            out.append('<blockquote>%s</blockquote>' % e(("“%s”" if lang == "en" else "「%s」") % m["line"][li]))
+        steps = ['<li><b>Lv.5</b>%s</li>' % e(k["start"])]
+        for r in c["ranks"]:
+            ttl = r["title"][li]
+            if lang == "en" and ttl in ("Specialist", "Master"):
+                ttl = "%s %s" % (ttl, name)
+            steps.append('<li><b>Lv.%d</b>%s<small>%s</small></li>' % (r["lv"], e(ttl), e(k["trial"] % r["trial"][li])))
+        out.append('<ol class="path" aria-label="%s">%s</ol>' % (e(k["path"]), "".join(steps)))
+        out.append('<div class="scroll"><table><thead><tr>%s</tr></thead><tbody>' % "".join("<th>%s</th>" % e(h) for h in k["cols"]))
+        for s in c["skills"]:
+            out.append('<tr class="t%d"><td>%s</td><th scope="row">%s</th><td class="num">%d</td><td>%s</td><td>%s</td></tr>' % (
+                s["tier"], e(s["stage"][li]), e(s["name"][li]), s["mp"], e(s["target"][li]), e(s["effect"][li])))
+        out.append('</tbody></table></div><p class="back"><a href="#list">%s</a></p></section>' % e(k["top"]))
+    out.append('<section class="gloss" id="status"><h2>%s</h2><p>%s</p><div class="scroll"><table><thead><tr>%s</tr></thead><tbody>' % (
+        e(k["gloss_h"]), e(k["gloss_lede"]), "".join("<th>%s</th>" % e(h) for h in k["gloss_cols"])))
+    for g in GLOSS:
+        out.append('<tr><th scope="row">%s</th><td>%s</td></tr>' % (e(g[2] if lang == "en" else g[0]), e(g[3] if lang == "en" else g[1])))
+    out.append("</tbody></table></div></section></div></main>")
+    out.append(foot(t, lang, depth, "classes.html"))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
 def stamp(text):
     """Every assets/ file gets ?v=<first bytes of its hash>, so a changed picture is fetched again at once
     instead of the browser showing the one it kept (GitHub Pages lets browsers keep files for 10 minutes)."""
@@ -259,6 +345,7 @@ def main():
         base = os.path.join(ROOT, "en") if lang == "en" else ROOT
         pages = {
             "index.html": index(lang),
+            "classes.html": classes_page(lang),
             "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
             "privacy.html": plain(lang, "privacy.html", PRIVACY[lang][0], PRIVACY[lang][1], PRIVACY[lang][2], False),
         }

@@ -1,0 +1,3258 @@
+[
+ {
+  "id": "swordsman",
+  "name": [
+   "劍士",
+   "Swordsman"
+  ],
+  "role": [
+   "連擊／反擊",
+   "Combos and counters"
+  ],
+  "blurb": [
+   "近戰連擊與反擊，攻守平衡。",
+   "Melee combos and counters, balanced in attack and defence."
+  ],
+  "weapon": [
+   "劍",
+   "Sword"
+  ],
+  "growth": [
+   [
+    "力量",
+    "敏捷",
+    "體力"
+   ],
+   [
+    "STR",
+    "AGI",
+    "VIT"
+   ]
+  ],
+  "catch_bonus": 0,
+  "mentor": {
+   "name": [
+    "葛蘭",
+    "Glan"
+   ],
+   "title": [
+    "劍術導師",
+    "Sword Mentor"
+   ],
+   "line": [
+    "劍不是用來逞強的。……道場旁邊的甜點店，你去過了嗎？",
+    "A sword is not for showing off. ...Have you tried the sweet shop next to the dojo?"
+   ],
+   "place": [
+    "星光王城",
+    "Starlight Capital"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精劍士",
+     "Specialist"
+    ],
+    "trial": [
+     "道場決鬥",
+     "Duel at the Dojo"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "皇家劍聖",
+     "Royal Sword Saint"
+    ],
+    "trial": [
+     "重鑄斷劍",
+     "Reforging the Broken Blade"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通劍士",
+     "Master"
+    ],
+    "trial": [
+     "與葛蘭比試",
+     "A Bout with Glan"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "斬擊",
+     "Slash"
+    ],
+    "mp": 3,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 130%",
+     "Physical damage 130%"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "二連斬",
+     "Double Slash"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 65%×2",
+     "Physical damage 65% ×2"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "架勢",
+     "Stance"
+    ],
+    "mp": 4,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 80%）、先手",
+     "Shield 2 turns (strength = 80% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "破甲斬",
+     "Armor Break"
+    ],
+    "mp": 7,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 110%、破甲 3 回合（80%）",
+     "Physical damage 110%, Armor Break 3 turns (80%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "旋風斬",
+     "Whirlwind"
+    ],
+    "mp": 9,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 85%",
+     "Physical damage 85%"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "追擊",
+     "Pursuit"
+    ],
+    "mp": 7,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 150%",
+     "Physical damage 150%"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "劍氣",
+     "Sword Wave"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 150%（光）",
+     "Magic damage 150% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "挑戰",
+     "Challenge"
+    ],
+    "mp": 6,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "嘲諷 2 回合、防禦提升 2 回合、先手",
+     "Taunt 2 turns, Defence Up 2 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "格擋反擊",
+     "Riposte"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 120%、弱化 2 回合（70%）",
+     "Physical damage 120%, Weaken 2 turns (70%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "快速斬",
+     "Quick Slash"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 110%、先手",
+     "Physical damage 110%, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "破勢",
+     "Stance Breaker"
+    ],
+    "mp": 10,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 140%、破甲 3 回合、緩速 2 回合（50%）",
+     "Physical damage 140%, Armor Break 3 turns, Slow 2 turns (50%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "鼓舞",
+     "Rally"
+    ],
+    "mp": 10,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 3 回合",
+     "Attack Up 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "星河劍舞",
+     "Galaxy Dance"
+    ],
+    "mp": 18,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 125%（光）",
+     "Physical damage 125% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "守護劍域",
+     "Guardian Domain"
+    ],
+    "mp": 16,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 90%）、防禦提升 2 回合、先手",
+     "Shield 2 turns (strength = 90% of Magic), Defence Up 2 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "終極連斬",
+     "Final Combo"
+    ],
+    "mp": 20,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 80%×4",
+     "Physical damage 80% ×4"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "王者反擊",
+     "King's Counter"
+    ],
+    "mp": 16,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 210%、暈眩 1 回合（35%）",
+     "Physical damage 210%, Stun 1 turn (35%)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "knight",
+  "name": [
+   "騎士",
+   "Knight"
+  ],
+  "role": [
+   "堡壘／護衛",
+   "Wall and guard"
+  ],
+  "blurb": [
+   "盾牌與嘲諷，保護隊友。",
+   "Shields and taunts that keep the party safe."
+  ],
+  "weapon": [
+   "長槍",
+   "Lance"
+  ],
+  "growth": [
+   [
+    "體力",
+    "力量",
+    "精神"
+   ],
+   [
+    "VIT",
+    "STR",
+    "SPR"
+   ]
+  ],
+  "catch_bonus": 0,
+  "mentor": {
+   "name": [
+    "薇拉",
+    "Vera"
+   ],
+   "title": [
+    "近衛隊長",
+    "Captain of the Guard"
+   ],
+   "line": [
+    "守護的人，要最後一個離開。別擔心，有我在。",
+    "A guardian is the last to leave. Don't worry, I'm here."
+   ],
+   "place": [
+    "星光王城",
+    "Starlight Capital"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精騎士",
+     "Specialist"
+    ],
+    "trial": [
+     "護送商隊",
+     "Caravan Escort"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "聖光守護者",
+     "Holy Guardian"
+    ],
+    "trial": [
+     "雪月守夜",
+     "The Snowmoon Watch"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通騎士",
+     "Master"
+    ],
+    "trial": [
+     "守城模擬戰",
+     "The Mock Siege"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "槍刺",
+     "Thrust"
+    ],
+    "mp": 3,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 125%",
+     "Physical damage 125%"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "盾擊",
+     "Shield Bash"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 90%、暈眩 1 回合（30%）",
+     "Physical damage 90%, Stun 1 turn (30%)"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "嘲諷",
+     "Taunt"
+    ],
+    "mp": 5,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "嘲諷 2 回合、先手",
+     "Taunt 2 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "援護",
+     "Cover"
+    ],
+    "mp": 8,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "護盾 1 回合（強度＝魔攻 120%）、先手",
+     "Shield 1 turns (strength = 120% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "堅盾",
+     "Bulwark"
+    ],
+    "mp": 7,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "護盾 3 回合（強度＝魔攻 160%）、防禦提升 3 回合、先手",
+     "Shield 3 turns (strength = 160% of Magic), Defence Up 3 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "突刺",
+     "Piercing Lunge"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 155%",
+     "Physical damage 155%"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "團隊護罩",
+     "Team Barrier"
+    ],
+    "mp": 12,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 90%）、先手",
+     "Shield 2 turns (strength = 90% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "解暈",
+     "Wake Up"
+    ],
+    "mp": 6,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "解除異常、先手",
+     "Cures ailments, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "戰吼",
+     "War Cry"
+    ],
+    "mp": 9,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 2 回合、防禦提升 2 回合",
+     "Attack Up 2 turns, Defence Up 2 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "守護陣",
+     "Guard Formation"
+    ],
+    "mp": 12,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "防禦提升 3 回合、再生 3 回合",
+     "Defence Up 3 turns, Regen 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "挑釁",
+     "Provoke"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 90%、弱化 3 回合",
+     "Physical damage 90%, Weaken 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "反震",
+     "Recoil"
+    ],
+    "mp": 9,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 130%（土）、暈眩 1 回合（40%）",
+     "Physical damage 130% (earth), Stun 1 turn (40%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "不落城牆",
+     "Unbroken Wall"
+    ],
+    "mp": 16,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "護盾 3 回合（強度＝魔攻 300%）、嘲諷 3 回合、先手",
+     "Shield 3 turns (strength = 300% of Magic), Taunt 3 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "聖盾",
+     "Holy Shield"
+    ],
+    "mp": 16,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "護盾 3 回合（強度＝魔攻 220%）、免疫 2 回合、先手",
+     "Shield 3 turns (strength = 220% of Magic), Immune 2 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "全隊援護",
+     "Cover All"
+    ],
+    "mp": 18,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 150%）、先手",
+     "Shield 2 turns (strength = 150% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "黎明長槍",
+     "Lance of Dawn"
+    ],
+    "mp": 18,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 230%（光）",
+     "Physical damage 230% (light)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "archer",
+  "name": [
+   "弓箭手",
+   "Archer"
+  ],
+  "role": [
+   "狙擊／多重射擊",
+   "Sniping and volleys"
+  ],
+  "blurb": [
+   "遠距離狙擊，速度快、會心高。",
+   "Long-range shots, fast and with a high critical rate."
+  ],
+  "weapon": [
+   "弓",
+   "Bow"
+  ],
+  "growth": [
+   [
+    "靈巧",
+    "敏捷",
+    "力量"
+   ],
+   [
+    "DEX",
+    "AGI",
+    "STR"
+   ]
+  ],
+  "catch_bonus": 0,
+  "mentor": {
+   "name": [
+    "席恩",
+    "Sien"
+   ],
+   "title": [
+    "森林獵人",
+    "Forest Hunter"
+   ],
+   "line": [
+    "……聽。那是天翔雲鳥的叫聲。",
+    "...Listen. That is the call of a Skysoar Bird."
+   ],
+   "place": [
+    "翠芽草原",
+    "Sprout Plain"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精弓箭手",
+     "Specialist"
+    ],
+    "trial": [
+     "追捕盜獵者",
+     "Tracking the Poachers"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "幻影神射手",
+     "Phantom Marksman"
+    ],
+    "trial": [
+     "金楓夜獵",
+     "Night Hunt in the Maples"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通弓箭手",
+     "Master"
+    ],
+    "trial": [
+     "射下流星",
+     "Shooting Down a Star"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "射擊",
+     "Shot"
+    ],
+    "mp": 3,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 130%",
+     "Physical damage 130%"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "瞄準",
+     "Aimed Shot"
+    ],
+    "mp": 5,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 160%",
+     "Physical damage 160%"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "雙箭",
+     "Twin Arrows"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 65%×2",
+     "Physical damage 65% ×2"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "緩速箭",
+     "Slowing Arrow"
+    ],
+    "mp": 5,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 90%、緩速 3 回合（80%）",
+     "Physical damage 90%, Slow 3 turns (80%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "穿透箭",
+     "Piercing Arrow"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 150%、破甲 2 回合（60%）",
+     "Physical damage 150%, Armor Break 2 turns (60%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "散射",
+     "Spread Shot"
+    ],
+    "mp": 9,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 85%",
+     "Physical damage 85%"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "標記",
+     "Mark"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "破甲 3 回合、弱化 3 回合",
+     "Armor Break 3 turns, Weaken 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "閃避",
+     "Evade"
+    ],
+    "mp": 6,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "加速 3 回合、護盾 1 回合（強度＝魔攻 80%）、先手",
+     "Haste 3 turns, Shield 1 turns (strength = 80% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "毒箭",
+     "Poison Arrow"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 110%（木）、中毒 3 回合",
+     "Physical damage 110% (wood), Poison 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "爆裂箭",
+     "Burst Arrow"
+    ],
+    "mp": 11,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 95%（火）、燃燒 2 回合（30%）",
+     "Physical damage 95% (fire), Burn 2 turns (30%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "迅捷箭",
+     "Swift Arrow"
+    ],
+    "mp": 7,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 120%、先手",
+     "Physical damage 120%, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "箭雨",
+     "Arrow Rain"
+    ],
+    "mp": 13,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 105%",
+     "Physical damage 105%"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "流星箭雨",
+     "Meteor Rain"
+    ],
+    "mp": 18,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 130%（光）",
+     "Physical damage 130% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "破弱點",
+     "Weak Point"
+    ],
+    "mp": 14,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 200%",
+     "Physical damage 200%"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "幻影連射",
+     "Phantom Volley"
+    ],
+    "mp": 18,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 75%×4",
+     "Physical damage 75% ×4"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "天際之箭",
+     "Skyline Arrow"
+    ],
+    "mp": 20,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 260%（光）",
+     "Physical damage 260% (light)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mage",
+  "name": [
+   "魔法師",
+   "Mage"
+  ],
+  "role": [
+   "元素爆發／控制",
+   "Elements and control"
+  ],
+  "blurb": [
+   "元素魔法，擅長打弱點和範圍攻擊。",
+   "Elemental magic that hits weak points and whole groups."
+  ],
+  "weapon": [
+   "魔杖",
+   "Wand"
+  ],
+  "growth": [
+   [
+    "智力",
+    "精神",
+    "靈巧"
+   ],
+   [
+    "INT",
+    "SPR",
+    "DEX"
+   ]
+  ],
+  "catch_bonus": 0,
+  "mentor": {
+   "name": [
+    "艾格妮",
+    "Agnes"
+   ],
+   "title": [
+    "星輝學院院長",
+    "Dean of the Starlight Academy"
+   ],
+   "line": [
+    "啊，你來得正好！實驗室剛剛又炸了一次，完全沒問題！",
+    "Ah, perfect timing! The lab just blew up again. Everything is fine!"
+   ],
+   "place": [
+    "星光王城",
+    "Starlight Capital"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精魔法師",
+     "Specialist"
+    ],
+    "trial": [
+     "四本元素書",
+     "The Four Element Books"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "元素大賢者",
+     "Elemental Sage"
+    ],
+    "trial": [
+     "封印星界裂縫",
+     "Sealing the Astral Rift"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通魔法師",
+     "Master"
+    ],
+    "trial": [
+     "禁書庫的謎題",
+     "The Riddle of the Sealed Stacks"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "火球",
+     "Fireball"
+    ],
+    "mp": 5,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 140%（火）、燃燒 2 回合（25%）",
+     "Magic damage 140% (fire), Burn 2 turns (25%)"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "水彈",
+     "Water Bolt"
+    ],
+    "mp": 5,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 140%（水）",
+     "Magic damage 140% (water)"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "藤蔓",
+     "Vines"
+    ],
+    "mp": 5,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 120%（木）、緩速 2 回合（35%）",
+     "Magic damage 120% (wood), Slow 2 turns (35%)"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "石盾",
+     "Stone Shield"
+    ],
+    "mp": 6,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 100%）、先手",
+     "Shield 2 turns (strength = 100% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "火雨",
+     "Fire Rain"
+    ],
+    "mp": 12,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 95%（火）、燃燒 2 回合（30%）",
+     "Magic damage 95% (fire), Burn 2 turns (30%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "冰封",
+     "Deep Freeze"
+    ],
+    "mp": 10,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 130%（水）、冰凍 1 回合（35%）",
+     "Magic damage 130% (water), Freeze 1 turn (35%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "荊棘",
+     "Thorns"
+    ],
+    "mp": 10,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 135%（木）、束縛 2 回合（60%）",
+     "Magic damage 135% (wood), Bind 2 turns (60%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "岩崩",
+     "Rockfall"
+    ],
+    "mp": 12,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 95%（土）、緩速 2 回合（40%）",
+     "Magic damage 95% (earth), Slow 2 turns (40%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "光束",
+     "Light Beam"
+    ],
+    "mp": 10,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 170%（光）",
+     "Magic damage 170% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "暗影",
+     "Shadow Bolt"
+    ],
+    "mp": 10,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 170%（暗）",
+     "Magic damage 170% (dark)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "魔力護盾",
+     "Mana Ward"
+    ],
+    "mp": 9,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "護盾 3 回合（強度＝魔攻 180%）、先手",
+     "Shield 3 turns (strength = 180% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "元素轉換",
+     "Element Shift"
+    ],
+    "mp": 8,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 3 回合",
+     "Attack Up 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "四季風暴",
+     "Storm of Seasons"
+    ],
+    "mp": 22,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 145%、緩速 2 回合（50%）",
+     "Magic damage 145%, Slow 2 turns (50%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "星界爆發",
+     "Astral Burst"
+    ],
+    "mp": 20,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 260%（光）",
+     "Magic damage 260% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "時滯",
+     "Stasis"
+    ],
+    "mp": 16,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "緩速 3 回合、暈眩 1 回合（30%）",
+     "Slow 3 turns, Stun 1 turn (30%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "元素共鳴",
+     "Elemental Resonance"
+    ],
+    "mp": 18,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 4 回合、加速 3 回合",
+     "Attack Up 4 turns, Haste 3 turns"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "priest",
+  "name": [
+   "牧師",
+   "Priest"
+  ],
+  "role": [
+   "治療／祝福",
+   "Healing and blessings"
+  ],
+  "blurb": [
+   "治療與祝福，隊伍的支柱。",
+   "Healing and blessings: the party's backbone."
+  ],
+  "weapon": [
+   "法杖",
+   "Staff"
+  ],
+  "growth": [
+   [
+    "精神",
+    "智力",
+    "體力"
+   ],
+   [
+    "SPR",
+    "INT",
+    "VIT"
+   ]
+  ],
+  "catch_bonus": 0,
+  "mentor": {
+   "name": [
+    "賽蓮",
+    "Sairen"
+   ],
+   "title": [
+    "花語神殿祭司",
+    "Priestess of the Bloom Temple"
+   ],
+   "line": [
+    "治療不只是讓傷口癒合。……這件事我不會讓步的。",
+    "Healing is more than closing a wound. ...I will not give way on that."
+   ],
+   "place": [
+    "花語村",
+    "Bloom Village"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精牧師",
+     "Specialist"
+    ],
+    "trial": [
+     "黑晶病救治",
+     "Treating the Crystal Sickness"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "星光祭司",
+     "Starlight Priest"
+    ],
+    "trial": [
+     "為燈塔點燈",
+     "Lighting the Lighthouse"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通牧師",
+     "Master"
+    ],
+    "trial": [
+     "四季祈福",
+     "Blessing of the Seasons"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "小治癒",
+     "Minor Heal"
+    ],
+    "mp": 5,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "回復 120%、先手",
+     "Heals 120%, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "光彈",
+     "Light Bolt"
+    ],
+    "mp": 4,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 120%（光）",
+     "Magic damage 120% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "淨化",
+     "Purify"
+    ],
+    "mp": 4,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "解除異常、先手",
+     "Cures ailments, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "祝福",
+     "Bless"
+    ],
+    "mp": 8,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "再生 3 回合",
+     "Regen 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "群療",
+     "Group Heal"
+    ],
+    "mp": 14,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "回復 80%、先手",
+     "Heals 80%, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "回生",
+     "Revive"
+    ],
+    "mp": 16,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "復活倒下的隊友（回復 40%）、先手",
+     "Revives a fallen ally (40% HP), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "再生",
+     "Regeneration"
+    ],
+    "mp": 8,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "再生 4 回合",
+     "Regen 4 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "護盾",
+     "Barrier"
+    ],
+    "mp": 9,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 160%）、先手",
+     "Shield 2 turns (strength = 160% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "解咒",
+     "Dispel"
+    ],
+    "mp": 8,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "解除異常、先手",
+     "Cures ailments, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "聖印",
+     "Holy Seal"
+    ],
+    "mp": 10,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 150%（光）、沉默 2 回合（60%）",
+     "Magic damage 150% (light), Silence 2 turns (60%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "勇氣歌",
+     "Hymn of Courage"
+    ],
+    "mp": 12,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 3 回合、防禦提升 3 回合",
+     "Attack Up 3 turns, Defence Up 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "安撫",
+     "Calm"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "安撫 3 回合、弱化 2 回合",
+     "Soothe 3 turns, Weaken 2 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "星光復甦",
+     "Starlight Revival"
+    ],
+    "mp": 22,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "復活倒下的隊友（回復 100%）、先手",
+     "Revives a fallen ally (100% HP), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "神聖庇護",
+     "Sanctuary"
+    ],
+    "mp": 18,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 140%）、免疫 2 回合、先手",
+     "Shield 2 turns (strength = 140% of Magic), Immune 2 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "生命雨",
+     "Rain of Life"
+    ],
+    "mp": 20,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "回復 140%、再生 3 回合、先手",
+     "Heals 140%, Regen 3 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "黎明祝福",
+     "Dawn Blessing"
+    ],
+    "mp": 18,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 4 回合、防禦提升 4 回合、再生 4 回合",
+     "Attack Up 4 turns, Defence Up 4 turns, Regen 4 turns"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tamer",
+  "name": [
+   "馴獸師",
+   "Beast Tamer"
+  ],
+  "role": [
+   "捕捉培育／戰鬥共鳴",
+   "Catching and fighting with spirits"
+  ],
+  "blurb": [
+   "與星靈並肩作戰，捕捉更容易。",
+   "Fights side by side with spirits, and catches them more easily."
+  ],
+  "weapon": [
+   "哨笛",
+   "Whistle"
+  ],
+  "growth": [
+   [
+    "體力",
+    "精神",
+    "敏捷"
+   ],
+   [
+    "VIT",
+    "SPR",
+    "AGI"
+   ]
+  ],
+  "catch_bonus": 5,
+  "mentor": {
+   "name": [
+    "哈魯",
+    "Haru"
+   ],
+   "title": [
+    "星靈牧場主",
+    "Spirit Rancher"
+   ],
+   "line": [
+    "哈哈哈！你家的夥伴剛剛跟我說，牠今天想吃甜的！",
+    "Ha ha ha! Your partner just told me it wants something sweet today!"
+   ],
+   "place": [
+    "花語村",
+    "Bloom Village"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精馴獸師",
+     "Specialist"
+    ],
+    "trial": [
+     "揭發星靈販子",
+     "Exposing the Trafficker"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "星靈召喚師",
+     "Spirit Summoner"
+    ],
+    "trial": [
+     "雪絨狼群的信任",
+     "Trust of the Snow Wolves"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通馴獸師",
+     "Master"
+    ],
+    "trial": [
+     "星靈群合擊",
+     "The Herd Strikes Together"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "星靈指令",
+     "Spirit Order"
+    ],
+    "mp": 4,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "再生 2 回合",
+     "Regen 2 turns"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "安撫",
+     "Soothe"
+    ],
+    "mp": 4,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "安撫 3 回合",
+     "Soothe 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "寵療",
+     "Pet Heal"
+    ],
+    "mp": 5,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "回復 100%、先手",
+     "Heals 100%, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "束縛",
+     "Bind"
+    ],
+    "mp": 6,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 60%、束縛 2 回合（70%）",
+     "Physical damage 60%, Bind 2 turns (70%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "協同攻擊",
+     "Tandem Strike"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 80%×2",
+     "Physical damage 80% ×2"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "寵物護盾",
+     "Pet Shield"
+    ],
+    "mp": 8,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 200%）、先手",
+     "Shield 2 turns (strength = 200% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "迅速換寵",
+     "Swift Swap"
+    ],
+    "mp": 6,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "加速 3 回合、先手",
+     "Haste 3 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "戰術口令",
+     "Tactical Call"
+    ],
+    "mp": 9,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 3 回合",
+     "Attack Up 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "群體鼓舞",
+     "Group Cheer"
+    ],
+    "mp": 12,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "回復 70%、再生 2 回合、先手",
+     "Heals 70%, Regen 2 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "破甲指令",
+     "Sunder Order"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 110%、破甲 3 回合",
+     "Physical damage 110%, Armor Break 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "羈絆充能",
+     "Bond Charge"
+    ],
+    "mp": 10,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "攻擊提升 3 回合、加速 3 回合",
+     "Attack Up 3 turns, Haste 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "守護召喚",
+     "Guardian Summon"
+    ],
+    "mp": 10,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "回復 160%、解除異常、先手",
+     "Heals 160%, Cures ailments, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "星靈共鳴",
+     "Spirit Resonance"
+    ],
+    "mp": 18,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "攻擊提升 4 回合、防禦提升 4 回合、加速 3 回合",
+     "Attack Up 4 turns, Defence Up 4 turns, Haste 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "萬獸合擊",
+     "All-Beast Assault"
+    ],
+    "mp": 20,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 140%",
+     "Physical damage 140%"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "生命連結",
+     "Life Link"
+    ],
+    "mp": 18,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "回復 130%、再生 3 回合、先手",
+     "Heals 130%, Regen 3 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "守護契約",
+     "Guardian Pact"
+    ],
+    "mp": 16,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "護盾 3 回合（強度＝魔攻 200%）、先手",
+     "Shield 3 turns (strength = 200% of Magic), goes first"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "monk",
+  "name": [
+   "武鬥家",
+   "Martial Artist"
+  ],
+  "role": [
+   "爆發／破防",
+   "Bursts and guard breaks"
+  ],
+  "blurb": [
+   "拳腳連打，越打越強。",
+   "Rapid punches and kicks that hit harder as the fight goes on."
+  ],
+  "weapon": [
+   "拳套",
+   "Gauntlets"
+  ],
+  "growth": [
+   [
+    "力量",
+    "敏捷",
+    "體力"
+   ],
+   [
+    "STR",
+    "AGI",
+    "VIT"
+   ]
+  ],
+  "catch_bonus": 0,
+  "mentor": {
+   "name": [
+    "拉薩",
+    "Rasa"
+   ],
+   "title": [
+    "沙海武館館主",
+    "Master of the Sand Sea Dojo"
+   ],
+   "line": [
+    "哈哈哈哈！聲音太小了！再喊一次！",
+    "Ha ha ha ha! Too quiet! Shout it again!"
+   ],
+   "place": [
+    "綠洲市集",
+    "Oasis Market"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精武鬥家",
+     "Specialist"
+    ],
+    "trial": [
+     "擂台十連戰",
+     "Ten in the Ring"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "蒼龍武神",
+     "Azure Dragon Fist"
+    ],
+    "trial": [
+     "熔岩邊的冥想",
+     "Meditation by the Lava"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通武鬥家",
+     "Master"
+    ],
+    "trial": [
+     "與拉薩全力對打",
+     "All Out Against Rasa"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "拳擊",
+     "Punch"
+    ],
+    "mp": 3,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 130%",
+     "Physical damage 130%"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "踢擊",
+     "Kick"
+    ],
+    "mp": 5,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 110%、暈眩 1 回合（25%）",
+     "Physical damage 110%, Stun 1 turn (25%)"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "蓄力",
+     "Charge Up"
+    ],
+    "mp": 4,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "再生 2 回合",
+     "Regen 2 turns"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "卸力",
+     "Parry"
+    ],
+    "mp": 4,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "護盾 1 回合（強度＝魔攻 100%）、先手",
+     "Shield 1 turns (strength = 100% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "三連拳",
+     "Triple Punch"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 60%×3",
+     "Physical damage 60% ×3"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "震地",
+     "Ground Slam"
+    ],
+    "mp": 10,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 90%（土）、緩速 2 回合（40%）",
+     "Physical damage 90% (earth), Slow 2 turns (40%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "破防拳",
+     "Guard Breaker"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 130%、破甲 3 回合",
+     "Physical damage 130%, Armor Break 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "氣功",
+     "Chi Blast"
+    ],
+    "mp": 9,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 150%（光）",
+     "Magic damage 150% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "反擊",
+     "Counter"
+    ],
+    "mp": 8,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 125%、弱化 2 回合（70%）、先手",
+     "Physical damage 125%, Weaken 2 turns (70%), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "急速步",
+     "Flash Step"
+    ],
+    "mp": 6,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "加速 3 回合、攻擊提升 2 回合",
+     "Haste 3 turns, Attack Up 2 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "昏眩踢",
+     "Stun Kick"
+    ],
+    "mp": 10,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 130%、暈眩 1 回合（50%）",
+     "Physical damage 130%, Stun 1 turn (50%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "聚氣",
+     "Focus"
+    ],
+    "mp": 8,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "攻擊提升 4 回合、再生 3 回合",
+     "Attack Up 4 turns, Regen 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "蒼龍破",
+     "Azure Dragon Break"
+    ],
+    "mp": 18,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 250%（水）",
+     "Physical damage 250% (water)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "八極連擊",
+     "Eight Extremes"
+    ],
+    "mp": 20,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 55%×6",
+     "Physical damage 55% ×6"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "金剛身",
+     "Diamond Body"
+    ],
+    "mp": 14,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "護盾 3 回合（強度＝魔攻 220%）、防禦提升 3 回合、免疫 2 回合、先手",
+     "Shield 3 turns (strength = 220% of Magic), Defence Up 3 turns, Immune 2 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "無雙拳",
+     "Peerless Fist"
+    ],
+    "mp": 18,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "物理傷害 135%",
+     "Physical damage 135%"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "artisan",
+  "name": [
+   "工匠",
+   "Artisan"
+  ],
+  "role": [
+   "爆破／支援",
+   "Bombs and support"
+  ],
+  "blurb": [
+   "機關與道具，削弱敵人、強化隊友。",
+   "Gadgets and devices that weaken foes and strengthen friends."
+  ],
+  "weapon": [
+   "扳手",
+   "Wrench"
+  ],
+  "growth": [
+   [
+    "靈巧",
+    "智力",
+    "體力"
+   ],
+   [
+    "DEX",
+    "INT",
+    "VIT"
+   ]
+  ],
+  "catch_bonus": 0,
+  "mentor": {
+   "name": [
+    "寇妮",
+    "Coni"
+   ],
+   "title": [
+    "天才發明家",
+    "Genius Inventor"
+   ],
+   "line": [
+    "這個螺絲轉三圈半、不對是四圈……啊你等一下喔。",
+    "This screw takes three and a half turns, no, four... oh, hold on a second."
+   ],
+   "place": [
+    "綠洲市集",
+    "Oasis Market"
+   ]
+  },
+  "ranks": [
+   {
+    "lv": 30,
+    "title": [
+     "專精工匠",
+     "Specialist"
+    ],
+    "trial": [
+     "修好抽水機",
+     "Fixing the Pump"
+    ]
+   },
+   {
+    "lv": 60,
+    "title": [
+     "魔導機械師",
+     "Arcane Machinist"
+    ],
+    "trial": [
+     "修復魔導爐",
+     "Restoring the Arcane Furnace"
+    ]
+   },
+   {
+    "lv": 100,
+    "title": [
+     "精通工匠",
+     "Master"
+    ],
+    "trial": [
+     "自己的發明",
+     "An Invention of Your Own"
+    ]
+   }
+  ],
+  "skills": [
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "扳手擊",
+     "Wrench Hit"
+    ],
+    "mp": 3,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "物理傷害 125%",
+     "Physical damage 125%"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "煙霧彈",
+     "Smoke Bomb"
+    ],
+    "mp": 6,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 50%、緩速 2 回合（60%）",
+     "Magic damage 50%, Slow 2 turns (60%)"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "修理包",
+     "Repair Kit"
+    ],
+    "mp": 6,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "回復 90%",
+     "Heals 90%"
+    ]
+   },
+   {
+    "stage": [
+     "一開始",
+     "From the start"
+    ],
+    "tier": 1,
+    "name": [
+     "護甲裝置",
+     "Armor Device"
+    ],
+    "mp": 7,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "護盾 2 回合（強度＝魔攻 90%）、先手",
+     "Shield 2 turns (strength = 90% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.30（專精）",
+     "Lv.30 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "火雷",
+     "Fire Mine"
+    ],
+    "mp": 10,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 90%（火）、燃燒 2 回合",
+     "Magic damage 90% (fire), Burn 2 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.33（專精）",
+     "Lv.33 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "冰雷",
+     "Ice Mine"
+    ],
+    "mp": 10,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 85%（水）、緩速 2 回合（60%）",
+     "Magic damage 85% (water), Slow 2 turns (60%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.36（專精）",
+     "Lv.36 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "黏著雷",
+     "Glue Mine"
+    ],
+    "mp": 9,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 50%、束縛 2 回合（70%）",
+     "Magic damage 50%, Bind 2 turns (70%)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.39（專精）",
+     "Lv.39 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "治療機",
+     "Med Bot"
+    ],
+    "mp": 11,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "回復 70%、再生 3 回合、先手",
+     "Heals 70%, Regen 3 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.42（專精）",
+     "Lv.42 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "誘餌",
+     "Decoy"
+    ],
+    "mp": 8,
+    "target": [
+     "自己",
+     "Self"
+    ],
+    "effect": [
+     "嘲諷 2 回合、護盾 2 回合（強度＝魔攻 200%）、先手",
+     "Taunt 2 turns, Shield 2 turns (strength = 200% of Magic), goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.45（專精）",
+     "Lv.45 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "弱化光束",
+     "Weakening Beam"
+    ],
+    "mp": 9,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 110%（光）、弱化 3 回合、破甲 3 回合",
+     "Magic damage 110% (light), Weaken 3 turns, Armor Break 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.48（專精）",
+     "Lv.48 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "充能",
+     "Overcharge"
+    ],
+    "mp": 8,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "攻擊提升 3 回合、加速 3 回合",
+     "Attack Up 3 turns, Haste 3 turns"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.52（專精）",
+     "Lv.52 (specialist)"
+    ],
+    "tier": 2,
+    "name": [
+     "補給包",
+     "Supply Pack"
+    ],
+    "mp": 10,
+    "target": [
+     "單體隊友",
+     "One ally"
+    ],
+    "effect": [
+     "回復 150%、解除異常、先手",
+     "Heals 150%, Cures ailments, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.60（高階）",
+     "Lv.60 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "星核炮",
+     "Star Core Cannon"
+    ],
+    "mp": 20,
+    "target": [
+     "單體敵人",
+     "One foe"
+    ],
+    "effect": [
+     "魔法傷害 260%（光）",
+     "Magic damage 260% (light)"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.65（高階）",
+     "Lv.65 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "全隊修復",
+     "Full Repair"
+    ],
+    "mp": 20,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "回復 130%、解除異常、先手",
+     "Heals 130%, Cures ailments, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.70（高階）",
+     "Lv.70 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "魔導結界",
+     "Arcane Field"
+    ],
+    "mp": 16,
+    "target": [
+     "全體隊友",
+     "All allies"
+    ],
+    "effect": [
+     "護盾 3 回合（強度＝魔攻 150%）、防禦提升 3 回合、先手",
+     "Shield 3 turns (strength = 150% of Magic), Defence Up 3 turns, goes first"
+    ]
+   },
+   {
+    "stage": [
+     "Lv.80（高階）",
+     "Lv.80 (advanced)"
+    ],
+    "tier": 3,
+    "name": [
+     "超載引爆",
+     "Overload Blast"
+    ],
+    "mp": 22,
+    "target": [
+     "全體敵人",
+     "All foes"
+    ],
+    "effect": [
+     "魔法傷害 145%（火）、燃燒 2 回合（50%）",
+     "Magic damage 145% (fire), Burn 2 turns (50%)"
+    ]
+   }
+  ]
+ }
+]
