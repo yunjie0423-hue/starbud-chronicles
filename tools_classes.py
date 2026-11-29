@@ -105,9 +105,10 @@ def main():
         rows = []
         base = [next(s for s in skills if s["id"] == sid) for sid in c["skills"]]
         extra = sorted([s for s in skills if s.get("class_id") == cid and s.get("unlock_level")], key=lambda s: s["unlock_level"])
-        for s in base + extra:
+        for bi, s in enumerate(base + extra):
             lv = s.get("unlock_level")
-            stage = ["一開始", "From the start"] if not lv else (["Lv.%d（專精）" % lv, "Lv.%d (specialist)" % lv] if s.get("rank") == 2 else ["Lv.%d（高階）" % lv, "Lv.%d (advanced)" % lv])
+            first = ["一開始", "From the start"] if bi < 2 else ["Lv.5（轉職試煉）", "Lv.5 (class trial)"]      # game v55: 2, then 2 more
+            stage = first if not lv else (["Lv.%d（專精）" % lv, "Lv.%d (specialist)" % lv] if s.get("rank") == 2 else ["Lv.%d（高階）" % lv, "Lv.%d (advanced)" % lv])
             rows.append({"stage": stage, "tier": 1 if not lv else int(s.get("rank", 2)), "name": [s["name"], s.get("name_en", s["name"])],
                          "mp": s["mp_cost"], "target": list(TARGET[s["target"]]), "effect": [effect(s, False), effect(s, True)]})
         g = "m" if i % 2 == 0 else "f"

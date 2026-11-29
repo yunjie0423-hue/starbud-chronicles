@@ -19,7 +19,7 @@ T = {
         "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽物語",
         "title": "星芽物語：失落的四季島｜Q 版星靈養成回合制 RPG",
         "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。即將在 App Store 推出。",
-        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("classes.html", "職業"), ("support.html", "支援")],
+        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("support.html", "支援")],
         "logo": "assets/logo_zh.png", "logo_alt": "星芽物語：失落的四季島",
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
@@ -44,7 +44,7 @@ T = {
         "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
         "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
         "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Coming soon to the App Store.",
-        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("classes.html", "Classes"), ("support.html", "Support")],
+        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("support.html", "Support")],
         "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
@@ -244,14 +244,14 @@ def plain(lang, page, title, dated, sections, as_questions):
 
 CLS_T = {
     "zh": {"title": "職業與技能", "desc": "星芽物語的 8 種職業：定位、導師、轉職試煉，以及每個職業的 16 個技能。",
-           "lede": "8 種職業，各有一位導師、三段轉職試煉和 16 個技能。一開始有 4 個技能；Lv.30、Lv.60 通過導師的試煉，再各開放 8 個和 4 個；Lv.100 的試煉頒給你「精通」稱號。下面的數字直接取自遊戲。",
+           "lede": "8 種職業，各有一位導師、三段轉職試煉和 16 個技能。一開始會 2 個技能，Lv.5 通過轉職試煉再學會 2 個；Lv.30、Lv.60 通過導師的試煉，再各開放 8 個和 4 個；Lv.100 的試煉頒給你「精通」稱號。同一招用得越多越熟練，每 50 次威力 +5%，最多 +25%。下面的數字直接取自遊戲。",
            "pick": "選一個職業看看", "weapon": "武器", "growth": "成長最快", "mentor": "導師", "path": "轉職",
            "catch": "捕捉率 +%d 個百分點", "cols": ["開放", "技能", "MP", "對象", "效果"],
            "start": "在晨露村選定職業", "trial": "試煉：%s",
            "gloss_h": "狀態效果", "gloss_lede": "物理傷害看攻擊對防禦，魔法傷害看魔攻對魔防，技能的百分比乘在上面；回復量和護盾強度看施放者的魔攻。括號裡的百分比是附加狀態的機率，沒寫就是一定附加；「先手」的技能會比平常更早出手。",
            "gloss_cols": ["狀態", "效果"], "top": "回到職業列表"},
     "en": {"title": "Classes and Skills", "desc": "The 8 classes of Starbud Chronicles: their roles, mentors, class trials, and all 16 skills of each class.",
-           "lede": "Eight classes, each with a mentor, three class trials and 16 skills. You start with 4 skills; passing your mentor's trials at Lv.30 and Lv.60 opens 8 and then 4 more, and the Lv.100 trial makes you a Master. The numbers below come straight from the game.",
+           "lede": "Eight classes, each with a mentor, three class trials and 16 skills. You start with 2 skills and learn 2 more by passing the class trial at Lv.5; passing your mentor's trials at Lv.30 and Lv.60 opens 8 and then 4 more, and the Lv.100 trial makes you a Master. The more you use a skill, the better you get: every 50 uses add 5% power, up to 25%. The numbers below come straight from the game.",
            "pick": "Pick a class", "weapon": "Weapon", "growth": "Grows fastest", "mentor": "Mentor", "path": "Class path",
            "catch": "+%d percentage points to catch rate", "cols": ["Opens", "Skill", "MP", "Target", "Effect"],
            "start": "Choose your class in Morningdew Village", "trial": "Trial: %s",
@@ -339,6 +339,105 @@ def stamp(text):
     return re.sub(r'((?:\.\./)?)assets/([\w.-]+)(?=["\s])', fix, text)
 
 
+# ---------------------------------------------------------------- the Book of Tales (story_zh.md / story_en.md)
+
+STORY_T = {
+    "zh": {"file": "story_zh.md", "title": "物語之書", "desc": "書靈伊索唸給你聽的童話：一個人帶著一隻小小的星靈，一座島一座島地把四季找回來。星芽物語的完整故事，附插圖。",
+           "kicker": "星芽物語的童話", "lede": "書靈伊索唸給你聽的故事。如果聽累了，就把書闔上；伊索會在這一頁等你。",
+           "toc": "目錄", "end_cta": "想親自走一遍這個故事嗎？", "back": "回到首頁", "top": "回到目錄",
+           "cover_alt": "打開的古書發出柔光，書頁上浮出五座四季的島和雲上的古城，白色的小星靈噗星坐在書頁邊緣",
+           "alts": ["主角坐在花樹下，和會說話的書伊索一起眺望雲海上的古城", "夜晚的森林，主角抱起倒木旁發光的白色小星靈", "春島的溪邊，主角和米露輕聲引導躲在樹根裡的幼獸",
+                    "夏島的火山洞口，主角和凱伊看向被機器困住的赤焰龍王", "秋島的豐收祭，鐘樓前一片停在空中的楓葉", "極光流進冰晶洞，冰鏡裡映出朦朧的花路",
+                    "主角推開古城圖書館的大門，發光的書在裡面等著", "主角、諾克斯和噗星望著停在海平線上的太陽", "望月鎮茶屋的窗前，滿月、熱茶和一封空白的信"],
+           "end_alt": "伊索闔成一本紫金色的古書，噗星蜷在書上睡著"},
+    "en": {"file": "story_en.md", "title": "The Book of Tales", "desc": "The fairy tale Aesop the book spirit reads to you: someone sets out with a small, small spirit and brings the four seasons back, one isle at a time. The whole story of Starbud Chronicles, illustrated.",
+           "kicker": "A Starbud Chronicles fairy tale", "lede": "The story Aesop the book spirit reads to you. If you grow tired of listening, just close the book; Aesop will wait for you on this page.",
+           "toc": "Contents", "end_cta": "Would you like to walk this story yourself?", "back": "Back to the home page", "top": "Back to the contents",
+           "cover_alt": "An open old book glows softly; five season isles and a city above the clouds float up from its pages, and Pop, the little white spirit, sits on its edge",
+           "alts": ["The hero sits under a flowering tree with Aesop, the talking book, looking out at a city above the clouds", "A forest at night: the hero lifts a glowing little white spirit beside a fallen tree", "By a stream on the Spring Isle, the hero and Miru gently coax cubs out from tree roots",
+                    "At the mouth of the volcano on the Summer Isle, the hero and Kai look at the Crimson Dragon King bound by a machine", "The Harvest Festival on the Autumn Isle: a maple leaf hangs still in the air before the clock tower", "The aurora pours into the Crystal Cave; an ice mirror shows a misty path of flowers",
+                    "The hero pushes open the doors of the old city's library, where a glowing book is waiting", "The hero, Nox and Pop watch the sun standing still on the horizon", "By the window of a tea house in Moonview Town: a full moon, hot tea and a blank letter"],
+           "end_alt": "Aesop closed into a purple-and-gold book, with Pop curled up asleep on top"},
+}
+STORY_TONE = ["dusk", "sprout", "spring", "summer", "autumn", "winter", "dusk", "sunrise", "moon"]
+
+
+def _story_parts(path):
+    """[(title, [blocks])]: a block is ("p", text) / ("q", [lines]) / ("hr", "")."""
+    parts, cur, quote = [], None, None
+    with open(os.path.join(ROOT, path), encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    for raw in lines:
+        line = raw.rstrip()
+        if line.startswith("# "):
+            continue
+        if line.startswith("## "):
+            cur = (line[3:].strip(), [])
+            parts.append(cur)
+            quote = None
+            continue
+        if cur is None:
+            continue
+        if line.startswith(">"):
+            body = line[1:].strip()
+            if quote is None:
+                quote = []
+                cur[1].append(("q", quote))
+            if body:
+                quote.append(body)
+            continue
+        quote = None
+        if line == "---":
+            cur[1].append(("hr", ""))
+        elif line:
+            cur[1].append(("p", line))
+    return parts
+
+
+def _inline(text):
+    import re as _re
+    return _re.sub(r"\*(.+?)\*", r"<em>\1</em>", e(text))
+
+
+def story_page(lang):
+    t, k = T[lang], STORY_T[lang]
+    depth = 1 if lang == "en" else 0
+    up = "../" * depth
+    parts = _story_parts(k["file"])
+    title = ("%s | %s" if lang == "en" else "%s｜%s") % (k["title"], t["home"])
+    out = [head(t, lang, title, k["desc"], depth, "story.html").replace('assets/og.jpg">', 'assets/book/cover.jpg">'), '<body class="page story">', bar(t, lang, depth, "story.html")]
+    out.append('<header class="cover"><picture><source media="(max-width: 820px)" srcset="%sassets/book/cover-960.jpg"><img src="%sassets/book/cover.jpg" alt="%s" width="1600" height="900"></picture>'
+               '<div class="cover-text"><p class="kicker">%s</p><h1>%s</h1><p>%s</p></div></header>' % (up, up, e(k["cover_alt"]), e(k["kicker"]), e(k["title"]), e(k["lede"])))
+    out.append('<main><nav class="toc wrap" id="contents" aria-label="%s"><h2>%s</h2><ol>' % (e(k["toc"]), e(k["toc"])))
+    for i, (ttl, _b) in enumerate(parts):
+        out.append('<li><a href="#part%d">%s</a></li>' % (i, e(ttl)))
+    out.append("</ol></nav>")
+    sep = "　" if lang == "zh" else ": "
+    for i, (ttl, blocks) in enumerate(parts):
+        label, _, name = ttl.partition(sep)
+        if not name:
+            label, name = "", ttl
+        tone = STORY_TONE[i] if i < len(STORY_TONE) else "dusk"
+        out.append('<section class="chapter %s" id="part%d"><figure class="plate"><picture><source media="(max-width: 820px)" srcset="%sassets/book/p%d-960.jpg">'
+                   '<img src="%sassets/book/p%d.jpg" alt="%s" width="1600" height="900" loading="lazy"></picture></figure><div class="wrap">' % (
+                       tone, i, up, i, up, i, e(k["alts"][i] if i < len(k["alts"]) else "")))
+        out.append('<h2>%s<span>%s</span></h2>' % (('<small>%s</small>' % e(label)) if label else "", e(name)))
+        for kind, val in blocks:
+            if kind == "p":
+                out.append("<p>%s</p>" % _inline(val))
+            elif kind == "q":
+                out.append("<blockquote>%s</blockquote>" % "".join("<p>%s</p>" % _inline(x) for x in val))
+            else:
+                out.append('<hr>')
+        out.append('<p class="back"><a href="#contents">%s</a></p></div></section>' % e(k["top"]))
+    out.append('<section class="fin wrap"><img src="%sassets/book/end.jpg" alt="%s" width="320" height="320" loading="lazy"><p>%s</p><div class="cta">%s<a class="btn quiet" href="index.html">%s</a></div></section>' % (
+        up, e(k["end_alt"]), e(k["end_cta"]), fb_button(t), e(k["back"])))
+    out.append("</main>")
+    out.append(foot(t, lang, depth, "story.html"))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
 def main():
     os.makedirs(os.path.join(ROOT, "en"), exist_ok=True)
     for lang in ("zh", "en"):
@@ -346,6 +445,7 @@ def main():
         pages = {
             "index.html": index(lang),
             "classes.html": classes_page(lang),
+            "story.html": story_page(lang),
             "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
             "privacy.html": plain(lang, "privacy.html", PRIVACY[lang][0], PRIVACY[lang][1], PRIVACY[lang][2], False),
         }

@@ -222,3 +222,52 @@ p { margin: 0; }
   .facts { grid-template-columns: 1fr; }
   .path { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---- the Book of Tales: a picture book. One painted plate per part, a narrow reading column, the season's colour
+   on each part's title and quotes. */
+.page.story main { padding-top: 0; }
+.page.story main .wrap { width: min(680px, 100% - 40px); }
+.story .cover { position: relative; background: #2a2150; color: #fff; overflow: hidden; }
+.story .cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.story .cover-text {
+  position: absolute; inset: 0 auto 0 0; width: min(46%, 520px); display: flex; flex-direction: column; justify-content: center;
+  padding: 0 clamp(20px, 4vw, 56px); background: linear-gradient(90deg, rgba(34, 24, 74, 0.82), rgba(34, 24, 74, 0.55) 70%, rgba(34, 24, 74, 0));
+}
+.story .cover h1 { font-size: clamp(34px, 5.4vw, 64px); color: #fff; margin: 6px 0 14px; text-shadow: 0 3px 0 rgba(20, 12, 50, 0.5); }
+.story .cover .kicker { font-family: var(--display); color: var(--sun); font-size: clamp(15px, 1.6vw, 19px); }
+.story .cover-text p:last-child { color: #e9e2ff; font-size: clamp(15px, 1.5vw, 18px); max-width: 26em; }
+.story .toc { margin-top: clamp(28px, 4vw, 48px); padding: 22px 26px; background: #fff; border-radius: 22px; border: 2px solid #ece0bf; }
+.story .toc h2 { font-size: 20px; color: var(--ink-soft); margin: 0 0 8px; }
+.story .toc ol { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 28px; }
+.story .toc li { break-inside: avoid; padding: 3px 0; }
+.story .toc a { text-decoration: none; color: var(--ink); }
+.story .toc a:hover { color: var(--sprout-deep); text-decoration: underline; }
+.story .chapter { --tone: var(--dusk); margin-top: clamp(48px, 7vw, 88px); }
+.story .chapter.sprout { --tone: var(--sprout); }
+.story .chapter.spring { --tone: var(--spring); }
+.story .chapter.summer { --tone: var(--summer); }
+.story .chapter.autumn { --tone: var(--autumn); }
+.story .chapter.winter { --tone: var(--winter); }
+.story .chapter.sunrise { --tone: #f2994a; }
+.story .chapter.moon { --tone: #7d8fd8; }
+.story .plate { margin: 0 auto 28px; width: min(1120px, 100% - 40px); }
+.story .plate img { border-radius: 26px; box-shadow: 0 14px 0 -6px color-mix(in srgb, var(--tone) 45%, transparent); }
+.page.story .chapter h2 { margin: 0 0 18px; color: var(--ink); font-size: clamp(26px, 3.4vw, 36px); }
+.story .chapter h2 small { display: block; font-size: 0.5em; color: var(--tone); filter: brightness(0.82); margin-bottom: 4px; letter-spacing: 0.04em; }
+.story .chapter p { font-size: 19px; line-height: 1.95; }
+.story .chapter p + p { margin-top: 14px; }
+.story blockquote { margin: 22px 0; padding: 14px 22px; border-left: 6px solid var(--tone); background: color-mix(in srgb, var(--tone) 12%, #fff); border-radius: 0 16px 16px 0; font-family: var(--display); font-size: 20px; }
+.story blockquote p { font-size: inherit; line-height: 1.7; }
+.story blockquote p + p { margin-top: 6px; }
+.story hr { border: 0; text-align: center; margin: 32px 0; }
+.story hr::after { content: "✦ ✦ ✦"; color: var(--tone); letter-spacing: 0.6em; }
+.story .back { margin-top: 26px; font-size: 15px; }
+.story .fin { text-align: center; margin-top: clamp(56px, 8vw, 96px); }
+.story .fin img { width: 220px; margin: 0 auto 16px; border-radius: 50%; }
+.story .fin p { font-family: var(--display); font-size: 22px; }
+.story .fin .cta { justify-content: center; margin-top: 18px; display: flex; gap: 12px; flex-wrap: wrap; }
+@media (max-width: 820px) {
+  .story .cover-text { position: static; width: auto; padding: 22px 20px 26px; background: #2a2150; }
+  .story .toc ol { columns: 1; }
+  .story .chapter p { font-size: 18px; }
+}
