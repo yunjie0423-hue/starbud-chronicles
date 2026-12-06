@@ -1,4 +1,4 @@
-# 星芽物語 官網 / Starbud Chronicles website
+# 星靈物語 官網 / Starbud Chronicles website
 
 靜態網站，放在 GitHub Pages。繁體中文在根目錄，英文在 `en/`。
 
