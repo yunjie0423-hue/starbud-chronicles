@@ -283,3 +283,10 @@ p { margin: 0; }
 .items details { margin-top: 12px; background: #fff; border-radius: 16px; padding: 4px 4px 0; }
 .items summary { cursor: pointer; padding: 10px 14px; font-weight: 600; }
 .items details .scroll { margin-top: 0; }
+.items .it { display: inline-flex; align-items: center; gap: 10px; }
+.items .it img { width: 40px; height: 40px; flex: none; }
+.items tbody th { white-space: normal; min-width: 10.5em; }
+.page main .pics { list-style: none; padding: 0; margin: 16px 0 6px; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+.page main .pics li + li { margin-top: 0; }
+.pics li { background: #fff; border-radius: 14px; padding: 10px 8px; text-align: center; font-size: 13px; line-height: 1.35; color: var(--ink-soft); }
+.pics img { display: block; margin: 0 auto 6px; }

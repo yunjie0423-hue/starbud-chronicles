@@ -105,6 +105,21 @@ def ball(it):
     return [zh % mul, e % mul]
 
 
+ICON_DIR = os.path.join(ROOT, "assets", "items")
+
+
+def icon(item_id):
+    """The game's own icon, 64 px, for the page."""
+    from PIL import Image
+    src = os.path.join(GAME, "assets", "art", "items", "%s.png" % item_id)
+    if not os.path.exists(src):
+        return ""
+    os.makedirs(ICON_DIR, exist_ok=True)
+    dst = os.path.join(ICON_DIR, "%s.webp" % item_id)
+    Image.open(src).convert("RGBA").resize((64, 64), Image.LANCZOS).save(dst, "WEBP", quality=88, method=6)
+    return item_id
+
+
 def main():
     by = {}
     for it in ITEMS:
@@ -112,9 +127,9 @@ def main():
             continue
         by.setdefault(it["kind"], []).append(it)
     out = {"counts": {k: len(v) for k, v in by.items()}}
-    out["potions"] = [{"name": [i["name"], en(i["name"])], "effect": potion(i), "price": i["price"], "special": bool(i.get("specialty")),
+    out["potions"] = [{"icon": icon(i["id"]), "name": [i["name"], en(i["name"])], "effect": potion(i), "price": i["price"], "special": bool(i.get("specialty")),
                        "region": list(REGION[i["region"]]), "from": sources(i)} for i in by["potion"]]
-    out["balls"] = [{"name": [i["name"], en(i["name"])], "rate": x(i["ball_bp"]), "special": ball(i), "price": i["price"], "from": sources(i)}
+    out["balls"] = [{"icon": icon(i["id"]), "name": [i["name"], en(i["name"])], "rate": x(i["ball_bp"]), "special": ball(i), "price": i["price"], "from": sources(i)}
                     for i in by["ball"]]
     fams = {}
     for p in PETS.values():
@@ -123,13 +138,13 @@ def main():
     for i in sorted(by["food"], key=lambda i: i["bond"]):
         fav = i.get("favourite", "")
         fz = PETS.get(fav + "_a", {}).get("name", "") if fav else ""
-        snacks.append({"name": [i["name"], en(i["name"])], "bond": i["bond"], "fav": [fz + "系列" if fz else "—", (en(fz) + " line") if fz else "—"],
+        snacks.append({"icon": icon(i["id"]), "name": [i["name"], en(i["name"])], "bond": i["bond"], "fav": [fz + "系列" if fz else "—", (en(fz) + " line") if fz else "—"],
                        "price": i["price"], "from": sources(i)})
     out["snacks"] = snacks
     dishes = {}
     for i in by["dish"]:
         b = BUFF[i["buff"]]
-        dishes.setdefault(i["region"], []).append({"name": [i["name"], en(i["name"])],
+        dishes.setdefault(i["region"], []).append({"icon": icon(i["id"]), "name": [i["name"], en(i["name"])],
                                                   "effect": ["%s +%d%%" % (b[0], i["buff_pct"]), "%s +%d%%" % (b[1], i["buff_pct"])],
                                                   "battles": i["battles"], "price": i["price"], "from": sources(i)})
     out["dishes"] = [{"region": list(REGION[r]), "rows": rows} for r, rows in dishes.items()]
@@ -139,7 +154,7 @@ def main():
         if not s:
             continue
         el = ELEM.get(s.get("element", ""), ("無", "None"))
-        books.append({"name": [s["name"], s.get("name_en", s["name"])], "element": list(el), "mp": s["mp_cost"],
+        books.append({"icon": icon(i["id"]), "name": [s["name"], s.get("name_en", s["name"])], "element": list(el), "mp": s["mp_cost"],
                       "effect": [effect(s, False), effect(s, True)], "price": i["price"], "from": sources(i)})
     books.sort(key=lambda b: (b["price"], b["name"][1]))
     out["books"] = books
@@ -158,13 +173,27 @@ def main():
         if "passive" not in i:
             continue
         key, val = table[i["passive"]]
-        out["insights"].append({"name": [i["name"].split("：", 1)[-1], en(i["name"]).split(": ", 1)[-1]],
+        out["insights"].append({"icon": icon(i["id"]), "name": [i["name"].split("：", 1)[-1], en(i["name"]).split(": ", 1)[-1]],
                                 "effect": [PASSIVE[key][0] % val, PASSIVE[key][1] % val], "price": i["price"], "from": sources(i)})
-    out["scrolls"] = [{"name": [i["name"], en(i["name"])], "desc": [i["desc"], i["desc_en"]], "price": i["price"]} for i in by["scroll"]]
+    out["scrolls"] = [{"icon": icon(i["id"]), "name": [i["name"], en(i["name"])], "desc": [i["desc"], i["desc_en"]], "price": i["price"]} for i in by["scroll"]]
     out["mat_types"] = dict(Counter(i["mat_type"] for i in by["material"]))
     out["pet_slots"] = dict(Counter(i["slot"] for i in by["pet_gear"]))
     out["cos_slots"] = dict(Counter(i["cos_slot"] for i in by["cosmetic"]))
     out["collect_sets"] = dict(Counter(i["set"] for i in by["collectible"]))
+    # a few pictures for the sections told in words
+    def pick(kind, n, key=None):
+        rows = [i for i in by[kind] if not i.get("bound")]
+        if key:
+            seen, outp = set(), []
+            for i in rows:
+                if i.get(key) not in seen:
+                    seen.add(i.get(key))
+                    outp.append(i)
+            rows = outp
+        return [{"icon": icon(i["id"]), "name": [i["name"], en(i["name"])]} for i in rows[:n]]
+    tier6 = lambda kind: [i for i in by[kind] if i["id"].endswith("_6")]
+    out["gear_pics"] = [{"icon": icon(i["id"]), "name": [i["name"], en(i["name"])]} for i in (tier6("weapon")[:4] + tier6("armor")[:2] + by["accessory"][4:6])]
+    out["life_pics"] = pick("material", 6, "mat_type") + pick("pet_gear", 2, "slot") + pick("furniture", 2) + pick("cosmetic", 2, "cos_slot")
     with open(os.path.join(ROOT, "items_data.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print({k: len(v) if isinstance(v, list) else v for k, v in out.items() if k != "counts"}, out["counts"])

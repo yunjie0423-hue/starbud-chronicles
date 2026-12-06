@@ -554,7 +554,12 @@ def items_page(lang):
         h = '<div class="scroll"><table><thead><tr>%s</tr></thead><tbody>' % "".join("<th>%s</th>" % e(x) for x in cols)
         body = []
         for r in rows:
-            cells = ['<th scope="row">%s</th>' % e(r[0])]
+            nm = r[0]
+            if isinstance(nm, tuple):                      # (icon id, name): the game's own picture before the name
+                pic = '<img src="%sassets/items/%s.webp" alt="" width="40" height="40" loading="lazy">' % ("../" * depth, nm[0]) if nm[0] else ""
+                cells = ['<th scope="row"><span class="it">%s%s</span></th>' % (pic, e(nm[1]))]
+            else:
+                cells = ['<th scope="row">%s</th>' % e(nm)]
             for v in r[1:]:
                 cells.append('<td class="num">%s</td>' % e(str(v)) if isinstance(v, int) else "<td>%s</td>" % e(v))
             body.append("<tr>%s</tr>" % "".join(cells))
@@ -565,29 +570,32 @@ def items_page(lang):
         out.append('<section class="cls" id="%s"><h2>%s</h2><p>%s</p>%s%s<p class="back"><a href="#list">%s</a></p></section>' % (
             key, e(h), e(p), table(cols, rows), extra, e(k["top"])))
 
-    section("potions", [[r["name"][li] + ("（%s）" % k["special"] if r["special"] and not li else (" (%s)" % k["special"] if r["special"] else "")),
+    section("potions", [[(r["icon"], r["name"][li] + ("（%s）" % k["special"] if r["special"] and not li else (" (%s)" % k["special"] if r["special"] else ""))),
                          r["effect"][li], r["price"], r["from"][li]] for r in d["potions"]])
-    section("balls", [[r["name"][li], r["rate"], r["special"][li], r["price"], r["from"][li]] for r in d["balls"]])
-    section("snacks", [[r["name"][li], "+%d" % r["bond"], r["fav"][li], r["price"], r["from"][li]] for r in d["snacks"]])
+    section("balls", [[(r["icon"], r["name"][li]), r["rate"], r["special"][li], r["price"], r["from"][li]] for r in d["balls"]])
+    section("snacks", [[(r["icon"], r["name"][li]), "+%d" % r["bond"], r["fav"][li], r["price"], r["from"][li]] for r in d["snacks"]])
     h, p, cols = k["dishes"]
     parts = []
     for g in d["dishes"]:
         parts.append('<details><summary>%s（%d）</summary>%s</details>' % (e(g["region"][li]), len(g["rows"]), table(cols, [
-            [r["name"][li], r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])) if not li else
+            [(r["icon"], r["name"][li]), r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])) if not li else
             '<details><summary>%s (%d)</summary>%s</details>' % (e(g["region"][li]), len(g["rows"]), table(cols, [
-            [r["name"][li], r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])))
+            [(r["icon"], r["name"][li]), r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])))
     out.append('<section class="cls" id="dishes"><h2>%s</h2><p>%s</p>%s<p class="back"><a href="#list">%s</a></p></section>' % (e(h), e(p), "".join(parts), e(k["top"])))
-    section("books", [[r["name"][li], r["element"][li], r["mp"], r["effect"][li], r["price"]] for r in d["books"]])
-    section("insights", [[r["name"][li], r["effect"][li], r["price"], r["from"][li]] for r in d["insights"]])
-    section("scrolls", [[r["name"][li], r["desc"][li], r["price"]] for r in d["scrolls"]])
+    section("books", [[(r["icon"], r["name"][li]), r["element"][li], r["mp"], r["effect"][li], r["price"]] for r in d["books"]])
+    section("insights", [[(r["icon"], r["name"][li]), r["effect"][li], r["price"], r["from"][li]] for r in d["insights"]])
+    section("scrolls", [[(r["icon"], r["name"][li]), r["desc"][li], r["price"]] for r in d["scrolls"]])
     gp = k["gear_p"]
     paras = [gp[0] % (c["weapon"], c["armor"], c["accessory"])] + gp[1:]
-    out.append('<section class="cls" id="gear"><h2>%s</h2>%s<p class="back"><a href="#list">%s</a></p></section>' % (
-        e(k["gear"][0]), "".join("<p>%s</p>" % e(x) for x in paras), e(k["top"])))
+    def strip(pics):
+        return '<ul class="pics">%s</ul>' % "".join('<li><img src="%sassets/items/%s.webp" alt="" width="64" height="64" loading="lazy"><span>%s</span></li>' % (
+            "../" * depth, p["icon"], e(p["name"][li])) for p in pics if p["icon"])
+    out.append('<section class="cls" id="gear"><h2>%s</h2>%s%s<p class="back"><a href="#list">%s</a></p></section>' % (
+        e(k["gear"][0]), strip(d["gear_pics"]), "".join("<p>%s</p>" % e(x) for x in paras), e(k["top"])))
     lp = k["life_p"]
     paras = [lp[0] % c["material"], lp[1] % c["pet_gear"], lp[2] % (c["furniture"], c["cosmetic"]), lp[3] % c["collectible"], lp[4] % c["key"]]
-    out.append('<section class="cls" id="life"><h2>%s</h2>%s<p class="back"><a href="#list">%s</a></p></section>' % (
-        e(k["life"][0]), "".join("<p>%s</p>" % e(x) for x in paras), e(k["top"])))
+    out.append('<section class="cls" id="life"><h2>%s</h2>%s%s<p class="back"><a href="#list">%s</a></p></section>' % (
+        e(k["life"][0]), strip(d["life_pics"]), "".join("<p>%s</p>" % e(x) for x in paras), e(k["top"])))
     out.append("</div></main>")
     out.append(foot(t, lang, depth, "items.html"))
     out.append("</body>\n</html>\n")

@@ -18,6 +18,7 @@
  },
  "potions": [
   {
+   "icon": "potion_s",
    "name": [
     "小回復藥",
     "Small Potion"
@@ -38,6 +39,7 @@
    ]
   },
   {
+   "icon": "potion_m",
    "name": [
     "回復藥",
     "Potion"
@@ -58,6 +60,7 @@
    ]
   },
   {
+   "icon": "ether_s",
    "name": [
     "小魔力水",
     "Small Ether"
@@ -78,6 +81,7 @@
    ]
   },
   {
+   "icon": "revive_leaf",
    "name": [
     "復甦葉",
     "Revive Leaf"
@@ -98,6 +102,7 @@
    ]
   },
   {
+   "icon": "antidote",
    "name": [
     "解毒草",
     "Antidote Herb"
@@ -118,6 +123,7 @@
    ]
   },
   {
+   "icon": "potion_l",
    "name": [
     "大回復藥",
     "Large Potion"
@@ -138,6 +144,7 @@
    ]
   },
   {
+   "icon": "potion_xl",
    "name": [
     "特效回復藥",
     "Super Potion"
@@ -158,6 +165,7 @@
    ]
   },
   {
+   "icon": "potion_max",
    "name": [
     "星露回復藥",
     "Stardew Potion"
@@ -178,6 +186,7 @@
    ]
   },
   {
+   "icon": "ether_m",
    "name": [
     "魔力水",
     "Ether"
@@ -198,6 +207,7 @@
    ]
   },
   {
+   "icon": "ether_l",
    "name": [
     "大魔力水",
     "Large Ether"
@@ -218,6 +228,7 @@
    ]
   },
   {
+   "icon": "ether_xl",
    "name": [
     "特效魔力水",
     "Super Ether"
@@ -238,6 +249,7 @@
    ]
   },
   {
+   "icon": "ether_max",
    "name": [
     "星露魔力水",
     "Stardew Ether"
@@ -258,6 +270,7 @@
    ]
   },
   {
+   "icon": "revive_flower",
    "name": [
     "復甦花",
     "Revive Flower"
@@ -278,6 +291,7 @@
    ]
   },
   {
+   "icon": "revive_star",
    "name": [
     "復甦星露",
     "Revive Stardew"
@@ -298,6 +312,7 @@
    ]
   },
   {
+   "icon": "cure_burn",
    "name": [
     "清涼薄荷",
     "Cooling Mint"
@@ -318,6 +333,7 @@
    ]
   },
   {
+   "icon": "cure_freeze",
    "name": [
     "暖暖薑茶",
     "Warm Ginger Tea"
@@ -338,6 +354,7 @@
    ]
   },
   {
+   "icon": "cure_sleep",
    "name": [
     "醒神鈴",
     "Waking Bell"
@@ -358,6 +375,7 @@
    ]
   },
   {
+   "icon": "cure_silence",
    "name": [
     "清喉糖",
     "Throat Drop"
@@ -378,6 +396,7 @@
    ]
   },
   {
+   "icon": "cure_bind",
    "name": [
     "鬆綁油",
     "Loosening Oil"
@@ -398,6 +417,7 @@
    ]
   },
   {
+   "icon": "cure_all",
    "name": [
     "萬靈藥",
     "Panacea"
@@ -418,6 +438,7 @@
    ]
   },
   {
+   "icon": "sp_dew_tea",
    "name": [
     "晨露花茶",
     "Morningdew Flower Tea"
@@ -438,6 +459,7 @@
    ]
   },
   {
+   "icon": "sp_honey_water",
    "name": [
     "花蜜水",
     "Nectar Water"
@@ -458,6 +480,7 @@
    ]
   },
   {
+   "icon": "sp_petal_jelly",
    "name": [
     "花瓣凍",
     "Petal Jelly"
@@ -478,6 +501,7 @@
    ]
   },
   {
+   "icon": "sp_cactus_water",
    "name": [
     "仙人掌水",
     "Cactus Water"
@@ -498,6 +522,7 @@
    ]
   },
   {
+   "icon": "sp_spice_soup",
    "name": [
     "香料熱湯",
     "Spiced Hot Soup"
@@ -518,6 +543,7 @@
    ]
   },
   {
+   "icon": "sp_maple_syrup",
    "name": [
     "金楓糖漿",
     "Golden Maple Syrup"
@@ -538,6 +564,7 @@
    ]
   },
   {
+   "icon": "sp_chestnut_tea",
    "name": [
     "栗子茶",
     "Chestnut Tea"
@@ -558,6 +585,7 @@
    ]
   },
   {
+   "icon": "sp_snow_milk",
    "name": [
     "雪月熱牛奶",
     "Snowmoon Hot Milk"
@@ -578,6 +606,7 @@
    ]
   },
   {
+   "icon": "sp_aurora_drop",
    "name": [
     "極光露",
     "Aurora Dew"
@@ -598,6 +627,7 @@
    ]
   },
   {
+   "icon": "sp_star_nectar",
    "name": [
     "星輝蜜露",
     "Stargleam Nectar"
@@ -618,6 +648,7 @@
    ]
   },
   {
+   "icon": "sp_sun_tea",
    "name": [
     "朝霞柑橘茶",
     "Dawnglow Citrus Tea"
@@ -638,6 +669,7 @@
    ]
   },
   {
+   "icon": "sp_sun_nectar",
    "name": [
     "日出蜜露",
     "Sunrise Nectar"
@@ -658,6 +690,7 @@
    ]
   },
   {
+   "icon": "sp_moon_tea",
    "name": [
     "月見茶",
     "Moon-viewing Tea"
@@ -678,6 +711,7 @@
    ]
   },
   {
+   "icon": "sp_moon_nectar",
    "name": [
     "月光甘露",
     "Moonlight Nectar"
@@ -700,6 +734,7 @@
  ],
  "balls": [
   {
+   "icon": "ball_basic",
    "name": [
     "星靈球",
     "Spirit Ball"
@@ -716,6 +751,7 @@
    ]
   },
   {
+   "icon": "ball_great",
    "name": [
     "高級星靈球",
     "Great Spirit Ball"
@@ -732,6 +768,7 @@
    ]
   },
   {
+   "icon": "ball_ultra",
    "name": [
     "特級星靈球",
     "Ultra Spirit Ball"
@@ -748,6 +785,7 @@
    ]
   },
   {
+   "icon": "ball_forest",
    "name": [
     "森林球",
     "Forest Ball"
@@ -764,6 +802,7 @@
    ]
   },
   {
+   "icon": "ball_tide",
    "name": [
     "潮汐球",
     "Tide Ball"
@@ -780,6 +819,7 @@
    ]
   },
   {
+   "icon": "ball_night",
    "name": [
     "夜光球",
     "Night Glow Ball"
@@ -796,6 +836,7 @@
    ]
   },
   {
+   "icon": "ball_quick",
    "name": [
     "迅捷球",
     "Swift Ball"
@@ -812,6 +853,7 @@
    ]
   },
   {
+   "icon": "ball_bond",
    "name": [
     "羈絆球",
     "Bond Ball"
@@ -830,6 +872,7 @@
  ],
  "snacks": [
   {
+   "icon": "snack_berry",
    "name": [
     "星莓零食",
     "Starberry Snack"
@@ -846,6 +889,7 @@
    ]
   },
   {
+   "icon": "snack_2",
    "name": [
     "花蜜零食",
     "Nectar Snack"
@@ -862,6 +906,7 @@
    ]
   },
   {
+   "icon": "snack_3",
    "name": [
     "嫩葉零食",
     "Tender Leaf Snack"
@@ -878,6 +923,7 @@
    ]
   },
   {
+   "icon": "snack_4",
    "name": [
     "堅果零食",
     "Nut Snack"
@@ -894,6 +940,7 @@
    ]
   },
   {
+   "icon": "snack_5",
    "name": [
     "小魚乾零食",
     "Dried Fish Snack"
@@ -910,6 +957,7 @@
    ]
   },
   {
+   "icon": "snack_6",
    "name": [
     "辣椒零食",
     "Chili Snack"
@@ -926,6 +974,7 @@
    ]
   },
   {
+   "icon": "snack_7",
    "name": [
     "礦鹽零食",
     "Rock Salt Snack"
@@ -942,6 +991,7 @@
    ]
   },
   {
+   "icon": "snack_8",
    "name": [
     "奶酪零食",
     "Cheese Snack"
@@ -958,6 +1008,7 @@
    ]
   },
   {
+   "icon": "snack_9",
    "name": [
     "蜂巢零食",
     "Honeycomb Snack"
@@ -974,6 +1025,7 @@
    ]
   },
   {
+   "icon": "snack_10",
    "name": [
     "椰子零食",
     "Coconut Snack"
@@ -990,6 +1042,7 @@
    ]
   },
   {
+   "icon": "snack_11",
    "name": [
     "仙人掌果零食",
     "Cactus Fruit Snack"
@@ -1006,6 +1059,7 @@
    ]
   },
   {
+   "icon": "snack_12",
    "name": [
     "栗子零食",
     "Chestnut Snack"
@@ -1022,6 +1076,7 @@
    ]
   },
   {
+   "icon": "snack_13",
    "name": [
     "南瓜籽零食",
     "Pumpkin Seed Snack"
@@ -1038,6 +1093,7 @@
    ]
   },
   {
+   "icon": "snack_14",
    "name": [
     "楓糖零食",
     "Maple Sugar Snack"
@@ -1054,6 +1110,7 @@
    ]
   },
   {
+   "icon": "snack_15",
    "name": [
     "雪莓零食",
     "Snowberry Snack"
@@ -1070,6 +1127,7 @@
    ]
   },
   {
+   "icon": "snack_16",
    "name": [
     "冰魚零食",
     "Ice Fish Snack"
@@ -1086,6 +1144,7 @@
    ]
   },
   {
+   "icon": "snack_17",
    "name": [
     "月光果零食",
     "Moonfruit Snack"
@@ -1102,6 +1161,7 @@
    ]
   },
   {
+   "icon": "snack_18",
    "name": [
     "星塵糖零食",
     "Stardust Candy Snack"
@@ -1118,6 +1178,7 @@
    ]
   },
   {
+   "icon": "snack_19",
    "name": [
     "機油糖零食",
     "Oil Candy Snack"
@@ -1134,6 +1195,7 @@
    ]
   },
   {
+   "icon": "snack_20",
    "name": [
     "古代餅零食",
     "Ancient Biscuit Snack"
@@ -1158,6 +1220,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_central_1",
      "name": [
       "野菜湯",
       "Wild Greens Soup"
@@ -1174,6 +1237,7 @@
      ]
     },
     {
+     "icon": "dish_central_2",
      "name": [
       "烤麵包",
       "Toasted Bread"
@@ -1190,6 +1254,7 @@
      ]
     },
     {
+     "icon": "dish_central_3",
      "name": [
       "蘑菇燉飯",
       "Mushroom Risotto"
@@ -1206,6 +1271,7 @@
      ]
     },
     {
+     "icon": "dish_central_4",
      "name": [
       "水果沙拉",
       "Fruit Salad"
@@ -1222,6 +1288,7 @@
      ]
     },
     {
+     "icon": "dish_central_5",
      "name": [
       "奶油濃湯",
       "Cream Soup"
@@ -1238,6 +1305,7 @@
      ]
     },
     {
+     "icon": "dish_central_6",
      "name": [
       "烤魚",
       "Grilled Fish"
@@ -1254,6 +1322,7 @@
      ]
     },
     {
+     "icon": "dish_central_7",
      "name": [
       "蛋包飯",
       "Omelette Rice"
@@ -1270,6 +1339,7 @@
      ]
     },
     {
+     "icon": "dish_central_8",
      "name": [
       "蔬菜捲",
       "Vegetable Roll"
@@ -1286,6 +1356,7 @@
      ]
     },
     {
+     "icon": "dish_central_9",
      "name": [
       "燉肉",
       "Stew"
@@ -1302,6 +1373,7 @@
      ]
     },
     {
+     "icon": "dish_central_10",
      "name": [
       "莓果派",
       "Berry Pie"
@@ -1326,6 +1398,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_spring_1",
      "name": [
       "花蜜鬆餅",
       "Nectar Pancakes"
@@ -1342,6 +1415,7 @@
      ]
     },
     {
+     "icon": "dish_spring_2",
      "name": [
       "嫩芽沙拉",
       "Sprout Salad"
@@ -1358,6 +1432,7 @@
      ]
     },
     {
+     "icon": "dish_spring_3",
      "name": [
       "花瓣果凍",
       "Petal Jelly Dessert"
@@ -1374,6 +1449,7 @@
      ]
     },
     {
+     "icon": "dish_spring_4",
      "name": [
       "蜂蜜烤雞",
       "Honey Roast Chicken"
@@ -1390,6 +1466,7 @@
      ]
     },
     {
+     "icon": "dish_spring_5",
      "name": [
       "春筍湯",
       "Spring Bamboo Soup"
@@ -1406,6 +1483,7 @@
      ]
     },
     {
+     "icon": "dish_spring_6",
      "name": [
       "香草烤魚",
       "Herb Grilled Fish"
@@ -1422,6 +1500,7 @@
      ]
     },
     {
+     "icon": "dish_spring_7",
      "name": [
       "櫻花糰子",
       "Blossom Dumplings"
@@ -1438,6 +1517,7 @@
      ]
     },
     {
+     "icon": "dish_spring_8",
      "name": [
       "藤莓塔",
       "Vineberry Tart"
@@ -1454,6 +1534,7 @@
      ]
     },
     {
+     "icon": "dish_spring_9",
      "name": [
       "野菇炊飯",
       "Wild Mushroom Rice"
@@ -1470,6 +1551,7 @@
      ]
     },
     {
+     "icon": "dish_spring_10",
      "name": [
       "薄荷涼茶",
       "Mint Iced Tea"
@@ -1494,6 +1576,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_summer_1",
      "name": [
       "香料咖哩",
       "Spice Curry"
@@ -1510,6 +1593,7 @@
      ]
     },
     {
+     "icon": "dish_summer_2",
      "name": [
       "仙人掌冰",
       "Cactus Ice"
@@ -1526,6 +1610,7 @@
      ]
     },
     {
+     "icon": "dish_summer_3",
      "name": [
       "椰子飯",
       "Coconut Rice"
@@ -1542,6 +1627,7 @@
      ]
     },
     {
+     "icon": "dish_summer_4",
      "name": [
       "烤駝肉串",
       "Grilled Skewers"
@@ -1558,6 +1644,7 @@
      ]
     },
     {
+     "icon": "dish_summer_5",
      "name": [
       "綠洲水果盤",
       "Oasis Fruit Platter"
@@ -1574,6 +1661,7 @@
      ]
     },
     {
+     "icon": "dish_summer_6",
      "name": [
       "辣味沙蠍湯",
       "Spicy Sand Soup"
@@ -1590,6 +1678,7 @@
      ]
     },
     {
+     "icon": "dish_summer_7",
      "name": [
       "芒果刨冰",
       "Mango Shaved Ice"
@@ -1606,6 +1695,7 @@
      ]
     },
     {
+     "icon": "dish_summer_8",
      "name": [
       "炭烤玉米",
       "Charcoal Corn"
@@ -1622,6 +1712,7 @@
      ]
     },
     {
+     "icon": "dish_summer_9",
      "name": [
       "沙漠薄餅",
       "Desert Flatbread"
@@ -1638,6 +1729,7 @@
      ]
     },
     {
+     "icon": "dish_summer_10",
      "name": [
       "熔岩烤肉",
       "Lava Barbecue"
@@ -1662,6 +1754,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_autumn_1",
      "name": [
       "楓糖烤栗",
       "Maple Roast Chestnuts"
@@ -1678,6 +1771,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_2",
      "name": [
       "南瓜濃湯",
       "Pumpkin Soup"
@@ -1694,6 +1788,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_3",
      "name": [
       "蘑菇派",
       "Mushroom Pie"
@@ -1710,6 +1805,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_4",
      "name": [
       "烤地瓜",
       "Baked Sweet Potato"
@@ -1726,6 +1822,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_5",
      "name": [
       "豐收燉菜",
       "Harvest Stew"
@@ -1742,6 +1839,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_6",
      "name": [
       "蘋果酒凍",
       "Apple Cider Jelly"
@@ -1758,6 +1856,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_7",
      "name": [
       "堅果麵包",
       "Nut Bread"
@@ -1774,6 +1873,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_8",
      "name": [
       "栗子蒙布朗",
       "Chestnut Mont Blanc"
@@ -1790,6 +1890,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_9",
      "name": [
       "鐘樓三明治",
       "Clocktower Sandwich"
@@ -1806,6 +1907,7 @@
      ]
     },
     {
+     "icon": "dish_autumn_10",
      "name": [
       "齒輪餅乾",
       "Gear Cookies"
@@ -1830,6 +1932,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_winter_1",
      "name": [
       "雪月火鍋",
       "Snowmoon Hot Pot"
@@ -1846,6 +1949,7 @@
      ]
     },
     {
+     "icon": "dish_winter_2",
      "name": [
       "熱可可",
       "Hot Cocoa"
@@ -1862,6 +1966,7 @@
      ]
     },
     {
+     "icon": "dish_winter_3",
      "name": [
       "燉雪兔鍋",
       "Snowfield Stew Pot"
@@ -1878,6 +1983,7 @@
      ]
     },
     {
+     "icon": "dish_winter_4",
      "name": [
       "冰釣魚湯",
       "Ice-fishing Soup"
@@ -1894,6 +2000,7 @@
      ]
     },
     {
+     "icon": "dish_winter_5",
      "name": [
       "烤年糕",
       "Grilled Rice Cake"
@@ -1910,6 +2017,7 @@
      ]
     },
     {
+     "icon": "dish_winter_6",
      "name": [
       "薑汁麵",
       "Ginger Noodles"
@@ -1926,6 +2034,7 @@
      ]
     },
     {
+     "icon": "dish_winter_7",
      "name": [
       "奶油燉菜",
       "Cream Stew"
@@ -1942,6 +2051,7 @@
      ]
     },
     {
+     "icon": "dish_winter_8",
      "name": [
       "極光雪酪",
       "Aurora Sorbet"
@@ -1958,6 +2068,7 @@
      ]
     },
     {
+     "icon": "dish_winter_9",
      "name": [
       "溫泉蛋",
       "Hot Spring Eggs"
@@ -1974,6 +2085,7 @@
      ]
     },
     {
+     "icon": "dish_winter_10",
      "name": [
       "毛皮暖湯",
       "Warming Soup"
@@ -1998,6 +2110,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_lost_1",
      "name": [
       "星光凍",
       "Starlight Jelly"
@@ -2014,6 +2127,7 @@
      ]
     },
     {
+     "icon": "dish_lost_2",
      "name": [
       "古城乾糧",
       "Old City Rations"
@@ -2030,6 +2144,7 @@
      ]
     },
     {
+     "icon": "dish_lost_3",
      "name": [
       "浮空果醬",
       "Floating Jam"
@@ -2046,6 +2161,7 @@
      ]
     },
     {
+     "icon": "dish_lost_4",
      "name": [
       "星塵蛋糕",
       "Stardust Cake"
@@ -2062,6 +2178,7 @@
      ]
     },
     {
+     "icon": "dish_lost_5",
      "name": [
       "航道魚乾",
       "Route Dried Fish"
@@ -2078,6 +2195,7 @@
      ]
     },
     {
+     "icon": "dish_lost_6",
      "name": [
       "記憶濃湯",
       "Memory Soup"
@@ -2094,6 +2212,7 @@
      ]
     },
     {
+     "icon": "dish_lost_7",
      "name": [
       "書靈茶點",
       "Book Spirit Tea Cakes"
@@ -2110,6 +2229,7 @@
      ]
     },
     {
+     "icon": "dish_lost_8",
      "name": [
       "能量棒",
       "Energy Bar"
@@ -2126,6 +2246,7 @@
      ]
     },
     {
+     "icon": "dish_lost_9",
      "name": [
       "永夜燉菜",
       "Endless Night Stew"
@@ -2142,6 +2263,7 @@
      ]
     },
     {
+     "icon": "dish_lost_10",
      "name": [
       "重逢大餐",
       "Reunion Feast"
@@ -2166,6 +2288,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_sun_1",
      "name": [
       "朝市海鮮丼",
       "Morning-market Seafood Bowl"
@@ -2182,6 +2305,7 @@
      ]
     },
     {
+     "icon": "dish_sun_2",
      "name": [
       "鹽烤旭鯛",
       "Salt-grilled Sunrise Bream"
@@ -2198,6 +2322,7 @@
      ]
     },
     {
+     "icon": "dish_sun_3",
      "name": [
       "山茶花糕",
       "Camellia Cake"
@@ -2214,6 +2339,7 @@
      ]
     },
     {
+     "icon": "dish_sun_4",
      "name": [
       "金柑果凍",
       "Kumquat Jelly"
@@ -2230,6 +2356,7 @@
      ]
     },
     {
+     "icon": "dish_sun_5",
      "name": [
       "椰香飯糰",
       "Coconut Rice Ball"
@@ -2246,6 +2373,7 @@
      ]
     },
     {
+     "icon": "dish_sun_6",
      "name": [
       "日出蛋包飯",
       "Sunrise Omelette Rice"
@@ -2262,6 +2390,7 @@
      ]
     },
     {
+     "icon": "dish_sun_7",
      "name": [
       "貝殼味噌湯",
       "Shell Miso Soup"
@@ -2278,6 +2407,7 @@
      ]
     },
     {
+     "icon": "dish_sun_8",
      "name": [
       "曙光刨冰",
       "Daybreak Shaved Ice"
@@ -2302,6 +2432,7 @@
    ],
    "rows": [
     {
+     "icon": "dish_moon_1",
      "name": [
       "月見糰子",
       "Moon Dumplings"
@@ -2318,6 +2449,7 @@
      ]
     },
     {
+     "icon": "dish_moon_2",
      "name": [
       "月見蕎麥麵",
       "Moon-viewing Soba"
@@ -2334,6 +2466,7 @@
      ]
     },
     {
+     "icon": "dish_moon_3",
      "name": [
       "竹筒飯",
       "Bamboo-tube Rice"
@@ -2350,6 +2483,7 @@
      ]
     },
     {
+     "icon": "dish_moon_4",
      "name": [
       "兔子麻糬",
       "Rabbit Mochi"
@@ -2366,6 +2500,7 @@
      ]
     },
     {
+     "icon": "dish_moon_5",
      "name": [
       "芒草茶凍",
       "Pampas Tea Jelly"
@@ -2382,6 +2517,7 @@
      ]
     },
     {
+     "icon": "dish_moon_6",
      "name": [
       "銀杏茶碗蒸",
       "Ginkgo Egg Custard"
@@ -2398,6 +2534,7 @@
      ]
     },
     {
+     "icon": "dish_moon_7",
      "name": [
       "潮蟹味噌鍋",
       "Tide-crab Miso Pot"
@@ -2414,6 +2551,7 @@
      ]
     },
     {
+     "icon": "dish_moon_8",
      "name": [
       "月光羊羹",
       "Moonlight Yokan"
@@ -2434,6 +2572,7 @@
  ],
  "books": [
   {
+   "icon": "book_p_ember",
    "name": [
     "火花",
     "Ember"
@@ -2454,6 +2593,7 @@
    ]
   },
   {
+   "icon": "book_p_ice_shard",
    "name": [
     "冰刺",
     "Ice Shard"
@@ -2474,6 +2614,7 @@
    ]
   },
   {
+   "icon": "book_p_quake",
    "name": [
     "地鳴",
     "Quake"
@@ -2494,6 +2635,7 @@
    ]
   },
   {
+   "icon": "book_p_sand",
    "name": [
     "揚沙",
     "Sand Throw"
@@ -2514,6 +2656,7 @@
    ]
   },
   {
+   "icon": "book_p_flash",
    "name": [
     "閃光",
     "Flash"
@@ -2534,6 +2677,7 @@
    ]
   },
   {
+   "icon": "book_p_holy_guard",
    "name": [
     "光盾",
     "Light Guard"
@@ -2554,6 +2698,7 @@
    ]
   },
   {
+   "icon": "book_p_star_rain",
    "name": [
     "星雨",
     "Star Rain"
@@ -2574,6 +2719,7 @@
    ]
   },
   {
+   "icon": "book_p_shadow_ball",
    "name": [
     "影球",
     "Shadow Ball"
@@ -2594,6 +2740,7 @@
    ]
   },
   {
+   "icon": "book_p_curse",
    "name": [
     "低語",
     "Whisper"
@@ -2614,6 +2761,7 @@
    ]
   },
   {
+   "icon": "book_p_night_veil",
    "name": [
     "夜幕",
     "Night Veil"
@@ -2634,6 +2782,7 @@
    ]
   },
   {
+   "icon": "book_p_moon_heal",
    "name": [
     "月光",
     "Moonlight"
@@ -2654,6 +2803,7 @@
    ]
   },
   {
+   "icon": "book_p_cheer",
    "name": [
     "打氣",
     "Cheer"
@@ -2674,6 +2824,7 @@
    ]
   },
   {
+   "icon": "book_p_gear_spin",
    "name": [
     "齒輪旋擊",
     "Gear Spin"
@@ -2694,6 +2845,7 @@
    ]
   },
   {
+   "icon": "book_p_wing_slash",
    "name": [
     "翼斬",
     "Wing Slash"
@@ -2714,6 +2866,7 @@
    ]
   },
   {
+   "icon": "book_p_lava",
    "name": [
     "熔岩噴發",
     "Lava Burst"
@@ -2734,6 +2887,7 @@
    ]
   },
   {
+   "icon": "book_p_frost_breath",
    "name": [
     "寒息",
     "Frost Breath"
@@ -2754,6 +2908,7 @@
    ]
   },
   {
+   "icon": "book_p_fire_bite",
    "name": [
     "火焰咬",
     "Flame Bite"
@@ -2774,6 +2929,7 @@
    ]
   },
   {
+   "icon": "book_p_flame_wing",
    "name": [
     "烈焰翼",
     "Blaze Wing"
@@ -2794,6 +2950,7 @@
    ]
   },
   {
+   "icon": "book_p_bubble",
    "name": [
     "泡泡",
     "Bubble"
@@ -2814,6 +2971,7 @@
    ]
   },
   {
+   "icon": "book_p_shell",
    "name": [
     "縮殼",
     "Withdraw"
@@ -2834,6 +2992,7 @@
    ]
   },
   {
+   "icon": "book_p_tidal",
    "name": [
     "潮汐",
     "Tidal Wave"
@@ -2854,6 +3013,7 @@
    ]
   },
   {
+   "icon": "book_p_leaf",
    "name": [
     "葉刃",
     "Leaf Blade"
@@ -2874,6 +3034,7 @@
    ]
   },
   {
+   "icon": "book_p_dew_heal",
    "name": [
     "朝露",
     "Morning Dew"
@@ -2894,6 +3055,7 @@
    ]
   },
   {
+   "icon": "book_p_vine_whip",
    "name": [
     "藤鞭",
     "Vine Whip"
@@ -2914,6 +3076,7 @@
    ]
   },
   {
+   "icon": "book_p_body_slam",
    "name": [
     "猛撞",
     "Body Slam"
@@ -2934,6 +3097,7 @@
    ]
   },
   {
+   "icon": "book_p_moss_guard",
    "name": [
     "苔盾",
     "Moss Guard"
@@ -2954,6 +3118,7 @@
    ]
   },
   {
+   "icon": "book_p_rock",
    "name": [
     "落石",
     "Rock Drop"
@@ -2974,6 +3139,7 @@
    ]
   },
   {
+   "icon": "book_p_hop_kick",
    "name": [
     "跳踢",
     "Hop Kick"
@@ -2994,6 +3160,7 @@
    ]
   },
   {
+   "icon": "book_p_lullaby",
    "name": [
     "搖籃曲",
     "Lullaby"
@@ -3014,6 +3181,7 @@
    ]
   },
   {
+   "icon": "book_p_gust",
    "name": [
     "旋風",
     "Gust"
@@ -3034,6 +3202,7 @@
    ]
   },
   {
+   "icon": "book_p_spore",
    "name": [
     "孢子",
     "Spore"
@@ -3054,6 +3223,7 @@
    ]
   },
   {
+   "icon": "book_p_sting",
    "name": [
     "蜂針",
     "Sting"
@@ -3074,6 +3244,7 @@
    ]
   },
   {
+   "icon": "book_p_dark_claw",
    "name": [
     "黑晶爪",
     "Dark Crystal Claw"
@@ -3096,6 +3267,7 @@
  ],
  "insights": [
   {
+   "icon": "book_passive_1",
    "name": [
     "強攻",
     "Power Strike"
@@ -3111,6 +3283,7 @@
    ]
   },
   {
+   "icon": "book_passive_2",
    "name": [
     "堅守",
     "Stand Firm"
@@ -3126,6 +3299,7 @@
    ]
   },
   {
+   "icon": "book_passive_3",
    "name": [
     "疾風",
     "Gale"
@@ -3141,6 +3315,7 @@
    ]
   },
   {
+   "icon": "book_passive_4",
    "name": [
     "睿智",
     "Wisdom"
@@ -3156,6 +3331,7 @@
    ]
   },
   {
+   "icon": "book_passive_5",
    "name": [
     "祝福",
     "Blessing"
@@ -3171,6 +3347,7 @@
    ]
   },
   {
+   "icon": "book_passive_6",
    "name": [
     "馴服",
     "Taming"
@@ -3186,6 +3363,7 @@
    ]
   },
   {
+   "icon": "book_passive_7",
    "name": [
     "鬥志",
     "Fighting Spirit"
@@ -3201,6 +3379,7 @@
    ]
   },
   {
+   "icon": "book_passive_8",
    "name": [
     "巧手",
     "Deft Hands"
@@ -3216,6 +3395,7 @@
    ]
   },
   {
+   "icon": "book_passive_9",
    "name": [
     "專注",
     "Focus"
@@ -3231,6 +3411,7 @@
    ]
   },
   {
+   "icon": "book_passive_10",
    "name": [
     "韌性",
     "Tenacity"
@@ -3246,6 +3427,7 @@
    ]
   },
   {
+   "icon": "book_passive_11",
    "name": [
     "暴擊",
     "Critical"
@@ -3261,6 +3443,7 @@
    ]
   },
   {
+   "icon": "book_passive_12",
    "name": [
     "閃避",
     "Evasion"
@@ -3276,6 +3459,7 @@
    ]
   },
   {
+   "icon": "book_passive_13",
    "name": [
     "回魔",
     "Mana Flow"
@@ -3291,6 +3475,7 @@
    ]
   },
   {
+   "icon": "book_passive_14",
    "name": [
     "回血",
     "Vitality"
@@ -3306,6 +3491,7 @@
    ]
   },
   {
+   "icon": "book_passive_15",
    "name": [
     "破甲",
     "Armor Break"
@@ -3321,6 +3507,7 @@
    ]
   },
   {
+   "icon": "book_passive_16",
    "name": [
     "鎮靜",
     "Calm"
@@ -3336,6 +3523,7 @@
    ]
   },
   {
+   "icon": "book_passive_17",
    "name": [
     "尋寶",
     "Treasure Sense"
@@ -3351,6 +3539,7 @@
    ]
   },
   {
+   "icon": "book_passive_18",
    "name": [
     "採集",
     "Gathering"
@@ -3366,6 +3555,7 @@
    ]
   },
   {
+   "icon": "book_passive_19",
    "name": [
     "料理",
     "Cooking"
@@ -3381,6 +3571,7 @@
    ]
   },
   {
+   "icon": "book_passive_20",
    "name": [
     "鍛造",
     "Smithing"
@@ -3396,6 +3587,7 @@
    ]
   },
   {
+   "icon": "book_passive_21",
    "name": [
     "親和",
     "Affinity"
@@ -3411,6 +3603,7 @@
    ]
   },
   {
+   "icon": "book_passive_22",
    "name": [
     "夜視",
     "Night Sight"
@@ -3426,6 +3619,7 @@
    ]
   },
   {
+   "icon": "book_passive_23",
    "name": [
     "耐寒",
     "Cold Resistance"
@@ -3441,6 +3635,7 @@
    ]
   },
   {
+   "icon": "book_passive_24",
    "name": [
     "耐熱",
     "Heat Resistance"
@@ -3456,6 +3651,7 @@
    ]
   },
   {
+   "icon": "book_passive_25",
    "name": [
     "先攻",
     "First Strike"
@@ -3471,6 +3667,7 @@
    ]
   },
   {
+   "icon": "book_passive_26",
    "name": [
     "護衛",
     "Guard"
@@ -3486,6 +3683,7 @@
    ]
   },
   {
+   "icon": "book_passive_27",
    "name": [
     "連擊",
     "Combo"
@@ -3503,6 +3701,7 @@
  ],
  "scrolls": [
   {
+   "icon": "scroll_repel",
    "name": [
     "避戰卷軸",
     "Repel Scroll"
@@ -3514,6 +3713,7 @@
    "price": 150
   },
   {
+   "icon": "scroll_double",
    "name": [
     "加倍卷",
     "Double Scroll"
@@ -3550,5 +3750,149 @@
   "song": 15,
   "view": 20,
   "photo": 15
- }
+ },
+ "gear_pics": [
+  {
+   "icon": "w_sword_6",
+   "name": [
+    "楓木劍",
+    "Maple Sword"
+   ]
+  },
+  {
+   "icon": "w_lance_6",
+   "name": [
+    "楓木騎槍",
+    "Maple Lance"
+   ]
+  },
+  {
+   "icon": "w_bow_6",
+   "name": [
+    "楓木弓",
+    "Maple Bow"
+   ]
+  },
+  {
+   "icon": "w_wand_6",
+   "name": [
+    "楓木魔杖",
+    "Maple Wand"
+   ]
+  },
+  {
+   "icon": "a_head_heavy_6",
+   "name": [
+    "楓木頭盔",
+    "Maple Helmet"
+   ]
+  },
+  {
+   "icon": "a_head_medium_6",
+   "name": [
+    "楓木皮帽",
+    "Maple Leather Cap"
+   ]
+  },
+  {
+   "icon": "acc_ring_3",
+   "name": [
+    "花藤戒指",
+    "Vine Ring"
+   ]
+  },
+  {
+   "icon": "acc_ring_4",
+   "name": [
+    "黃銅戒指",
+    "Brass Ring"
+   ]
+  }
+ ],
+ "life_pics": [
+  {
+   "icon": "mat_dew_grass",
+   "name": [
+    "晨露草",
+    "Morningdew Grass"
+   ]
+  },
+  {
+   "icon": "mat_soft_wool",
+   "name": [
+    "柔軟絨毛",
+    "Soft Fluff"
+   ]
+  },
+  {
+   "icon": "evo_crystal",
+   "name": [
+    "進化結晶",
+    "Evolution Crystal"
+   ]
+  },
+  {
+   "icon": "mat_central_1",
+   "name": [
+    "晨露礦石",
+    "Morningdew Ore"
+   ]
+  },
+  {
+   "icon": "mat_central_5",
+   "name": [
+    "晨露木材",
+    "Morningdew Timber"
+   ]
+  },
+  {
+   "icon": "mat_central_12",
+   "name": [
+    "晨露鮮魚",
+    "Morningdew Fresh Fish"
+   ]
+  },
+  {
+   "icon": "pg_collar_1",
+   "name": [
+    "見習項圈",
+    "Novice Collar"
+   ]
+  },
+  {
+   "icon": "pg_pet_charm_1",
+   "name": [
+    "見習星靈護符",
+    "Novice Spirit Charm"
+   ]
+  },
+  {
+   "icon": "furn_spring_1",
+   "name": [
+    "花藤椅子",
+    "Vine Chair"
+   ]
+  },
+  {
+   "icon": "furn_spring_2",
+   "name": [
+    "花藤桌子",
+    "Vine Table"
+   ]
+  },
+  {
+   "icon": "cos_hat_1",
+   "name": [
+    "草編帽",
+    "Straw Hat"
+   ]
+  },
+  {
+   "icon": "cos_back_1",
+   "name": [
+    "小背包",
+    "Small Backpack"
+   ]
+  }
+ ]
 }
