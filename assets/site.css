@@ -56,6 +56,23 @@ p { margin: 0; }
 .page .bar { position: static; background: var(--ink); }
 .page .bar nav a { background: rgba(255, 255, 255, 0.14); color: #fff; }
 .page .bar nav a:hover { background: rgba(255, 255, 255, 0.28); }
+.bar .langs { position: relative; font-family: var(--display); font-size: 16px; }
+.bar .langs summary {
+  list-style: none; cursor: pointer; color: var(--ink); background: rgba(255, 248, 228, 0.92);
+  padding: 6px 14px; border-radius: 999px; white-space: nowrap;
+}
+.bar .langs summary::-webkit-details-marker { display: none; }
+.bar .langs summary::before { content: "🌐 "; }
+.bar .langs[open] summary, .bar .langs summary:hover { background: #fff; }
+.bar .langs div {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; display: grid; gap: 2px; min-width: 9em;
+  background: #fff; border-radius: 14px; padding: 6px; box-shadow: 0 10px 28px rgba(51, 41, 90, 0.28);
+}
+.bar nav .langs div a { background: none; color: var(--ink); border-radius: 10px; padding: 7px 12px; }
+.bar nav .langs div a:hover, .bar nav .langs div a[aria-current] { background: #f3edff; }
+.page .bar .langs summary { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.page .bar .langs[open] summary, .page .bar .langs summary:hover { background: rgba(255, 255, 255, 0.28); }
+.bar .langs summary:focus-visible { outline: 3px solid #ffd76a; outline-offset: 2px; }
 
 /* ---- hero: the key art, the game's own logo standing in its sky */
 .hero { position: relative; background: #cdb7ee; overflow: hidden; }

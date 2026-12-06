@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Writes the whole site (Traditional Chinese at the root, English under en/) from the words below.
+"""Writes the whole site from the words below: Traditional Chinese at the root, then zh-cn/, en/, ja/ and ko/.
+
+Japanese and Korean page text is in i18n_jako.py; Simplified Chinese is made from the Traditional with the game's
+own table, and the class and item data get Japanese and Korean from site_terms.py.
 
     python3 build.py            then open index.html
 
@@ -7,9 +10,28 @@ FB_URL is the fan page; while it is empty the buttons say the page is on its way
 STORE_URL is the App Store page; while it is empty the site says "coming soon".
 """
 import html
+import json
 import os
 
+import i18n_jako as JK
+from l10n_port import Table
+from site_terms import Site, walk
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
+LANGS = ["zh", "zh-cn", "en", "ja", "ko"]
+LANG_DIR = {"zh": "", "zh-cn": "zh-cn/", "en": "en/", "ja": "ja/", "ko": "ko/"}
+LANG_NAME = {"zh": "繁體中文", "zh-cn": "简体中文", "en": "English", "ja": "日本語", "ko": "한국어"}
+LANG_TAG = {"zh": "zh-Hant-TW", "zh-cn": "zh-Hans", "en": "en", "ja": "ja", "ko": "ko"}
+LI = {"zh": 0, "en": 1, "ja": 2, "ko": 3, "zh-cn": 4}      # index into the [zh, en, ja, ko, zh-cn] data pairs
+
+
+def depth_of(lang):
+    return 0 if lang == "zh" else 1
+
+
+def west(lang):
+    """Half-width punctuation and spaces (English, Korean); the others use full-width marks."""
+    return lang in ("en", "ko")
 FB_URL = "https://www.facebook.com/profile.php?id=61596832208574"
 STORE_URL = ""
 UPDATED = {"zh": "2026 年 12 月 6 日", "en": "6 December 2026"}
@@ -139,7 +161,7 @@ PRIVACY = {
         ("附近好友連線", ["用同一個 Wi-Fi、手機熱點或藍牙和身邊的朋友一起玩時，遊戲資料（例如你取的角色名稱、隊伍和戰鬥指令）只在參加的裝置之間直接傳送，不會經過我們。", "為此，本遊戲會向系統要求「區域網路」和「藍牙」的權限，這兩個權限只用在這個功能。"]),
         ("遠距連線（要不要用由你決定）", ["用房間代碼和不在身邊的朋友連線時，本遊戲會使用第三方服務 Epic Online Services（Epic Games, Inc.）來找到房間並建立連線。", "使用這個功能時，遊戲會在該服務上以一組匿名的裝置識別碼登入（不需要帳號，不含你的姓名或電子信箱），並傳送房間代碼、你取的角色名稱所組成的房間名稱，以及建立連線必需的網路資訊（例如 IP 位址）。遊戲資料在玩家的裝置之間傳送；直接連不上時，會經由 Epic 的中繼伺服器轉送。", '隊伍語音（可在設定裡關掉）：在遠距連線的房間裡，你按住說話（或選擇一直開著麥克風）時，麥克風的聲音會經由 Epic Online Services 即時傳給同一個房間的隊友。遊戲不錄音、不保存聲音；第一次使用時，系統會先問你是否允許使用麥克風。', '使用遠距連線時，Epic Online Services 也可能依它的隱私權政策，收集使用情形與效能資料用於分析。', 'Epic Games 如何處理這些資料，請見 <a href="%s" rel="noopener">Epic Games 隱私權政策</a>。不使用遠距連線，就不會有任何資料送到這個服務。' % EPIC]),
         ("Game Center", ['成就由 Apple 的 Game Center 處理，適用 <a href="%s" rel="noopener">Apple 的隱私權政策</a>。你可以在裝置的設定裡關閉 Game Center。' % APPLE]),
-        ("相機、麥克風、相簿和位置", ["本遊戲不使用相機、麥克風、相簿，也不取得你的位置。遊戲裡的「相機」拍的是遊戲畫面，照片只存在遊戲自己的資料夾裡。"]),
+        ("相機、麥克風、相簿和位置", ["本遊戲不使用相機和相簿，也不取得你的位置；麥克風只用在上面說的隊伍語音。遊戲裡的「相機」拍的是遊戲畫面，照片只存在遊戲自己的資料夾裡。"]),
         ("兒童", ["本遊戲不向任何人收集個人資料，兒童也一樣。"]),
         ("這個網站", ["這個網站不使用 Cookie，也沒有放任何追蹤程式。網站放在 GitHub Pages 上，GitHub 可能會像一般網站主機一樣記錄來訪的 IP 位址。"]),
         ("政策的更動與聯絡方式", ["這份政策有更動時，我們會更新這一頁和上面的日期。有任何問題，請到粉絲頁留言或傳訊息給我們。"]),
@@ -150,7 +172,7 @@ PRIVACY = {
         ("Playing with friends nearby", ["When you play with friends on the same Wi-Fi, a phone hotspot or Bluetooth, game data (such as the name you gave your hero, your party and your battle commands) travels directly between the devices taking part. It does not pass through us.", "For this the game asks the system for Local Network and Bluetooth permission. Both are used for this feature only."]),
         ("Linking by room code (your choice)", ["When you use a room code to link with friends who are far away, the game uses a third-party service, Epic Online Services (Epic Games, Inc.), to find the room and set up the link.", "While you use this feature, the game signs in to that service with an anonymous device identifier (no account, and nothing that contains your name or email address) and sends the room code, a room name made from the name you gave your hero, and the network information needed to connect, such as your IP address. Game data travels between the players' devices; when a direct link is not possible it is relayed through Epic's servers.", 'Party voice (can be turned off in Settings): in a far-away room, while you hold to talk (or if you choose to keep the microphone on), your microphone is sent live through Epic Online Services to the players in the same room. The game does not record or keep any voice; the first time, your device asks whether the game may use the microphone.', 'While you use room codes, Epic Online Services may also collect usage and performance data for analytics under its own privacy policy.', 'How Epic Games handles this data is described in the <a href="%s" rel="noopener">Epic Games Privacy Policy</a>. If you do not use room codes, nothing is sent to this service.' % EPIC]),
         ("Game Center", ['Achievements are handled by Apple\'s Game Center under <a href="%s" rel="noopener">Apple\'s privacy policy</a>. You can turn Game Center off in your device settings.' % APPLE]),
-        ("Camera, microphone, photos and location", ["The game does not use the camera, the microphone or your photo library, and does not read your location. The in-game “camera” takes pictures of the game itself, and they stay in the game's own folder."]),
+        ("Camera, microphone, photos and location", ["The game does not use the camera or your photo library, and does not read your location; the microphone is used only for party voice, described above. The in-game “camera” takes pictures of the game itself, and they stay in the game's own folder."]),
         ("Children", ["The game collects personal data from no one, children included."]),
         ("This website", ["This website uses no cookies and carries no tracking scripts. It is hosted on GitHub Pages, and GitHub may log visitors' IP addresses as any web host does."]),
         ("Changes and contact", ["When this policy changes we will update this page and the date above. If you have any questions, leave a comment or send us a message on the Facebook page."]),
@@ -190,16 +212,24 @@ def head(t, lang, title, desc, depth, page):
 
 def bar(t, lang, depth, page):
     up = "../" * depth
-    other_label, other_base = t["other"]
-    other = other_base + ("" if page == "index.html" else page)
     links = []
     for href, label in t["nav"]:
         if href.startswith("#") and page != "index.html":
             href = "index.html" + href
         links.append('<a href="%s">%s</a>' % (href, e(label)))
-    links.append('<a href="%s" lang="%s">%s</a>' % (other, "zh-Hant-TW" if lang == "en" else "en", e(other_label)))
+    links.append(lang_menu(lang, depth, page))
     return ('<header class="bar"><a class="home" href="%s"><img src="%sassets/favicon.png" alt="" width="40" height="40"><span>%s</span></a>'
-            '<nav aria-label="%s">%s</nav></header>') % ("index.html" if page != "index.html" else "#top", up, e(t["home"]), "Site" if lang == "en" else "網站", "".join(links))
+            '<nav aria-label="%s">%s</nav></header>') % ("index.html" if page != "index.html" else "#top", up, e(t["home"]), t.get("site", "Site"), "".join(links))
+
+
+def lang_href(lang, to, page):
+    href = "../" * depth_of(lang) + LANG_DIR[to] + ("" if page == "index.html" else page)
+    return href or "index.html"
+
+
+def lang_menu(lang, depth, page):
+    items = "".join('<a href="%s" lang="%s"%s>%s</a>' % (lang_href(lang, l, page), LANG_TAG[l], ' aria-current="page"' if l == lang else "", LANG_NAME[l]) for l in LANGS)
+    return '<details class="langs"><summary>%s</summary><div>%s</div></details>' % (e(LANG_NAME[lang]), items)
 
 
 def fb_button(t, cls="btn"):
@@ -212,15 +242,14 @@ def foot(t, lang, depth, page):
     links = "".join('<a href="%s">%s</a>' % (h, e(l)) for h, l in t["foot_nav"])
     if FB_URL:
         links += '<a href="%s" rel="noopener">Facebook</a>' % FB_URL
-    other_label, other_base = t["other"]
-    links += '<a href="%s">%s</a>' % (other_base + ("" if page == "index.html" else page), e(other_label))
+    links += "".join('<a href="%s" lang="%s">%s</a>' % (lang_href(lang, l, page), LANG_TAG[l], LANG_NAME[l]) for l in LANGS if l != lang)
     return '<footer class="foot"><div class="wrap"><div>%s<small>%s</small></div><nav aria-label="%s">%s</nav></div></footer>' % (
-        e(t["foot"]), e(t["foot_small"]), "Footer" if lang == "en" else "頁尾", links)
+        e(t["foot"]), e(t["foot_small"]), t.get("footer", "Footer"), links)
 
 
 def index(lang):
     t = T[lang]
-    depth = 1 if lang == "en" else 0
+    depth = depth_of(lang)
     up = "../" * depth
     out = [head(t, lang, t["title"], t["desc"], depth, "index.html"), '<body id="top">']
     out.append('<div class="hero">%s' % bar(t, lang, depth, "index.html"))
@@ -267,8 +296,8 @@ def index(lang):
 
 def plain(lang, page, title, dated, sections, as_questions):
     t = T[lang]
-    depth = 1 if lang == "en" else 0
-    out = [head(t, lang, "%s｜%s" % (title, t["home"]) if lang == "zh" else "%s | %s" % (title, t["home"]), sections[0][1][0][:150] if not as_questions else title, depth, page),
+    depth = depth_of(lang)
+    out = [head(t, lang, "%s | %s" % (title, t["home"]) if west(lang) else "%s｜%s" % (title, t["home"]), sections[0][1][0][:150] if not as_questions else title, depth, page),
            '<body class="page">', bar(t, lang, depth, page), '<main><div class="wrap"><h1>%s</h1>' % e(title)]
     if dated:
         out.append('<p class="dated">%s%s</p>' % (e(dated), e(UPDATED[lang])))
@@ -320,12 +349,12 @@ GLOSS = [
 def classes_page(lang):
     import json as _json
     t, k = T[lang], CLS_T[lang]
-    li = 1 if lang == "en" else 0
-    depth = 1 if lang == "en" else 0
+    li = LI[lang]
+    depth = depth_of(lang)
     up = "../" * depth
     with open(os.path.join(ROOT, "classes_data.json"), encoding="utf-8") as f:
-        data = _json.load(f)
-    title = ("%s | %s" if lang == "en" else "%s｜%s") % (k["title"], t["home"])
+        data = load_data(f)
+    title = ("%s | %s" if west(lang) else "%s｜%s") % (k["title"], t["home"])
     out = [head(t, lang, title, k["desc"], depth, "classes.html"), '<body class="page classes">', bar(t, lang, depth, "classes.html"),
            '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"]))]
     out.append('<nav class="picker" aria-label="%s">' % e(k["pick"]))
@@ -338,14 +367,14 @@ def classes_page(lang):
         out.append('<section class="cls" id="%s"><header><img src="%sassets/classes/%s.png" alt="" width="168" height="168" loading="lazy">'
                    '<div><h2>%s</h2><p class="role">%s</p><p>%s</p></div></header>' % (c["id"], up, c["id"], e(name), e(c["role"][li]), e(c["blurb"][li])))
         m = c["mentor"]
-        mentor = ("%s, %s (%s)" if lang == "en" else "%s（%s，%s）") % (m["name"][li], m["title"][li], m["place"][li])
-        growth = (" > " if lang == "en" else "＞").join(c["growth"][li])
+        mentor = ("%s, %s (%s)" if west(lang) else ("%s（%s、%s）" if lang == "ja" else "%s（%s，%s）")) % (m["name"][li], m["title"][li], m["place"][li])
+        growth = (" > " if west(lang) else "＞").join(c["growth"][li])
         if c["catch_bonus"]:
-            growth += ("; " if lang == "en" else "；") + k["catch"] % c["catch_bonus"]
+            growth += ("; " if west(lang) else "；") + k["catch"] % c["catch_bonus"]
         out.append('<dl class="facts"><div><dt>%s</dt><dd>%s</dd></div><div><dt>%s</dt><dd>%s</dd></div><div><dt>%s</dt><dd>%s</dd></div></dl>' % (
             e(k["weapon"]), e(c["weapon"][li]), e(k["growth"]), e(growth), e(k["mentor"]), e(mentor)))
         if m["line"][li]:
-            out.append('<blockquote>%s</blockquote>' % e(("“%s”" if lang == "en" else "「%s」") % m["line"][li]))
+            out.append('<blockquote>%s</blockquote>' % e(("“%s”" if west(lang) else "「%s」") % m["line"][li]))
         steps = ['<li><b>Lv.5</b>%s</li>' % e(k["start"])]
         for r in c["ranks"]:
             ttl = r["title"][li]
@@ -360,8 +389,8 @@ def classes_page(lang):
         out.append('</tbody></table></div><p class="back"><a href="#list">%s</a></p></section>' % e(k["top"]))
     out.append('<section class="gloss" id="status"><h2>%s</h2><p>%s</p><div class="scroll"><table><thead><tr>%s</tr></thead><tbody>' % (
         e(k["gloss_h"]), e(k["gloss_lede"]), "".join("<th>%s</th>" % e(h) for h in k["gloss_cols"])))
-    for g in GLOSS:
-        out.append('<tr><th scope="row">%s</th><td>%s</td></tr>' % (e(g[2] if lang == "en" else g[0]), e(g[3] if lang == "en" else g[1])))
+    for g0, g1 in GLOSS_L[lang]:
+        out.append('<tr><th scope="row">%s</th><td>%s</td></tr>' % (e(g0), e(g1)))
     out.append("</tbody></table></div></section></div></main>")
     out.append(foot(t, lang, depth, "classes.html"))
     out.append("</body>\n</html>\n")
@@ -443,10 +472,12 @@ def _inline(text):
 
 def story_page(lang):
     t, k = T[lang], STORY_T[lang]
-    depth = 1 if lang == "en" else 0
+    depth = depth_of(lang)
     up = "../" * depth
     parts = _story_parts(k["file"])
-    title = ("%s | %s" if lang == "en" else "%s｜%s") % (k["title"], t["home"])
+    if lang == "zh-cn":
+        parts = [(CN(ttl), [(kind, [CN(x) for x in v] if isinstance(v, list) else CN(v)) for kind, v in bl]) for ttl, bl in parts]
+    title = ("%s | %s" if west(lang) else "%s｜%s") % (k["title"], t["home"])
     out = [head(t, lang, title, k["desc"], depth, "story.html").replace('assets/og.jpg">', 'assets/book/cover.jpg">'), '<body class="page story">', bar(t, lang, depth, "story.html")]
     out.append('<header class="cover"><picture><source media="(max-width: 820px)" srcset="%sassets/book/cover-960.jpg"><img src="%sassets/book/cover.jpg" alt="%s" width="1600" height="900"></picture>'
                '<div class="cover-text"><p class="kicker">%s</p><h1>%s</h1><p>%s</p></div></header>' % (up, up, e(k["cover_alt"]), e(k["kicker"]), e(k["title"]), e(k["lede"])))
@@ -454,7 +485,7 @@ def story_page(lang):
     for i, (ttl, _b) in enumerate(parts):
         out.append('<li><a href="#part%d">%s</a></li>' % (i, e(ttl)))
     out.append("</ol></nav>")
-    sep = "　" if lang == "zh" else ": "
+    sep = ": " if west(lang) else "　"
     for i, (ttl, blocks) in enumerate(parts):
         label, _, name = ttl.partition(sep)
         if not name:
@@ -539,12 +570,12 @@ ITM_T = {
 def items_page(lang):
     import json as _json
     t, k = T[lang], ITM_T[lang]
-    li = 1 if lang == "en" else 0
-    depth = 1 if lang == "en" else 0
+    li = LI[lang]
+    depth = depth_of(lang)
     with open(os.path.join(ROOT, "items_data.json"), encoding="utf-8") as f:
-        d = _json.load(f)
+        d = load_data(f)
     c = d["counts"]
-    title = ("%s | %s" if lang == "en" else "%s｜%s") % (k["title"], t["home"])
+    title = ("%s | %s" if west(lang) else "%s｜%s") % (k["title"], t["home"])
     secs = ["potions", "balls", "snacks", "dishes", "books", "insights", "scrolls", "gear", "life"]
     out = [head(t, lang, title, k["desc"], depth, "items.html"), '<body class="page classes items">', bar(t, lang, depth, "items.html"),
            '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"]))]
@@ -570,7 +601,7 @@ def items_page(lang):
         out.append('<section class="cls" id="%s"><h2>%s</h2><p>%s</p>%s%s<p class="back"><a href="#list">%s</a></p></section>' % (
             key, e(h), e(p), table(cols, rows), extra, e(k["top"])))
 
-    section("potions", [[(r["icon"], r["name"][li] + ("（%s）" % k["special"] if r["special"] and not li else (" (%s)" % k["special"] if r["special"] else ""))),
+    section("potions", [[(r["icon"], r["name"][li] + ("（%s）" % k["special"] if r["special"] and not west(lang) else (" (%s)" % k["special"] if r["special"] else ""))),
                          r["effect"][li], r["price"], r["from"][li]] for r in d["potions"]])
     section("balls", [[(r["icon"], r["name"][li]), r["rate"], r["special"][li], r["price"], r["from"][li]] for r in d["balls"]])
     section("snacks", [[(r["icon"], r["name"][li]), "+%d" % r["bond"], r["fav"][li], r["price"], r["from"][li]] for r in d["snacks"]])
@@ -578,7 +609,7 @@ def items_page(lang):
     parts = []
     for g in d["dishes"]:
         parts.append('<details><summary>%s（%d）</summary>%s</details>' % (e(g["region"][li]), len(g["rows"]), table(cols, [
-            [(r["icon"], r["name"][li]), r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])) if not li else
+            [(r["icon"], r["name"][li]), r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])) if not west(lang) else
             '<details><summary>%s (%d)</summary>%s</details>' % (e(g["region"][li]), len(g["rows"]), table(cols, [
             [(r["icon"], r["name"][li]), r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])))
     out.append('<section class="cls" id="dishes"><h2>%s</h2><p>%s</p>%s<p class="back"><a href="#list">%s</a></p></section>' % (e(h), e(p), "".join(parts), e(k["top"])))
@@ -602,10 +633,51 @@ def items_page(lang):
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------- the other languages
+
+CN = Table("zh-cn")
+_SITE = {"ja": Site("ja"), "ko": Site("ko")}
+_DATA = {}
+
+
+def _conv(o):
+    if isinstance(o, str):
+        return CN(o)
+    if isinstance(o, tuple):
+        return tuple(_conv(x) for x in o)
+    if isinstance(o, list):
+        return [_conv(x) for x in o]
+    if isinstance(o, dict):
+        return {k: _conv(v) for k, v in o.items()}
+    return o
+
+
+def load_data(f):
+    """The class or item data with every [zh, en] pair made [zh, en, ja, ko, zh-cn]."""
+    name = f.name
+    if name not in _DATA:
+        _DATA[name] = walk(json.load(f), [_SITE["ja"], _SITE["ko"], lambda zh, en: CN(zh)])
+    return _DATA[name]
+
+
+T["zh"]["site"], T["zh"]["footer"] = "網站", "頁尾"
+T["en"]["site"], T["en"]["footer"] = "Site", "Footer"
+for _d in (T, SUPPORT, FAQ, PRIVACY, CLS_T, STORY_T, ITM_T):
+    _d["zh-cn"] = _conv(_d["zh"])
+T["zh-cn"]["lang"] = "zh-Hans"
+T["zh-cn"]["logo"] = "../assets/logo_zh.png"
+STORY_T["zh-cn"]["file"] = "story_zh.md"
+UPDATED["zh-cn"] = UPDATED["zh"]
+for _src, _dst in ((JK.T, T), (JK.SUPPORT, SUPPORT), (JK.FAQ, FAQ), (JK.PRIVACY, PRIVACY), (JK.CLS_T, CLS_T), (JK.STORY_T, STORY_T), (JK.ITM_T, ITM_T), (JK.UPDATED, UPDATED)):
+    _dst.update(_src)
+GLOSS_L = {"zh": [(g[0], g[1]) for g in GLOSS], "en": [(g[2], g[3]) for g in GLOSS], "ja": JK.GLOSS["ja"], "ko": JK.GLOSS["ko"]}
+GLOSS_L["zh-cn"] = _conv(GLOSS_L["zh"])
+
+
 def main():
-    os.makedirs(os.path.join(ROOT, "en"), exist_ok=True)
-    for lang in ("zh", "en"):
-        base = os.path.join(ROOT, "en") if lang == "en" else ROOT
+    for lang in LANGS:
+        base = os.path.join(ROOT, LANG_DIR[lang])
+        os.makedirs(base, exist_ok=True)
         pages = {
             "index.html": index(lang),
             "classes.html": classes_page(lang),

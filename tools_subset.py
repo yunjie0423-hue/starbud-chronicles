@@ -5,7 +5,7 @@
 import glob, os, re, subprocess, sys
 root = os.path.dirname(os.path.abspath(__file__))
 txt = set()
-for f in glob.glob(root + '/*.html') + glob.glob(root + '/en/*.html'):
+for f in glob.glob(root + '/*.html') + glob.glob(root + '/*/*.html'):
     t = re.sub(r'<script.*?</script>', '', open(f, encoding='utf-8').read(), flags=re.S)
     txt |= set(re.sub(r'<[^>]+>', '', t))
 txt |= set('0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz.,:;!?()[]「」《》、。，：；！？（）｜—-+&\'"‹›©% ')
