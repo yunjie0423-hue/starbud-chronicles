@@ -270,6 +270,12 @@ def index(lang):
     for img, cap in t["album"]:
         out.append('<figure><img src="%sassets/%s" alt="%s" width="1280" height="720" loading="lazy"><figcaption>%s</figcaption></figure>' % (up, img, e(cap), e(cap)))
     out.append("</div></section>")
+    vid = FILM_FILE[lang]
+    if os.path.exists(os.path.join(ROOT, "assets", "video", vid + ".mp4")):
+        h, p = FILM_T[lang]
+        out.append('<section class="film" id="film"><div class="wrap"><h2>%s</h2><p>%s</p>'
+                   '<video controls preload="none" playsinline poster="%sassets/video/%s.jpg" width="1280" height="720">'
+                   '<source src="%sassets/video/%s.mp4" type="video/mp4"></video></div></section>' % (e(h), e(p), up, vid, up, vid))
     out.append('<section class="rest"><div class="wrap"><h2>%s</h2><ul>%s</ul></div></section>' % (e(t["rest_h"]), "".join("<li>%s</li>" % e(x) for x in t["rest"])))
     out.append("</main>")
     out.append(foot(t, lang, depth, "index.html"))
@@ -672,6 +678,19 @@ for _src, _dst in ((JK.T, T), (JK.SUPPORT, SUPPORT), (JK.FAQ, FAQ), (JK.PRIVACY,
     _dst.update(_src)
 GLOSS_L = {"zh": [(g[0], g[1]) for g in GLOSS], "en": [(g[2], g[3]) for g in GLOSS], "ja": JK.GLOSS["ja"], "ko": JK.GLOSS["ko"]}
 GLOSS_L["zh-cn"] = _conv(GLOSS_L["zh"])
+
+
+FILM_FILE = {"zh": "intro_zh-Hant", "zh-cn": "intro_zh-Hans", "en": "intro_en", "ja": "intro_ja", "ko": "intro_ko"}
+FILM_T = {
+    "zh": ("一分鐘看遊戲", "騎著星靈走過四季、回合制戰鬥、家寵和稀有的蓬蓬雲，都是遊戲裡實際錄下來的畫面。"),
+    "en": ("The game in a minute", "Riding through the seasons, turn-based battles, house pets and the rare Puffcloud, all recorded from real play."),
+    "ja": ("1分でわかる星芽の物語", "星霊に乗って四季をめぐる旅、ターン制バトル、家ペット、レア星霊モコモコグモ。すべて実際のプレイ画面です。"),
+    "ko": ("1분 만에 보는 별싹 이야기", "성령을 타고 사계를 여행하고, 턴제 전투, 반려동물, 희귀 성령 몽실구름까지. 모두 실제 플레이 화면입니다."),
+}
+FILM_T["zh-cn"] = _conv(FILM_T["zh"])
+for _l, _w in (("zh", "影片"), ("zh-cn", "视频"), ("en", "Video"), ("ja", "動画"), ("ko", "영상")):
+    if os.path.exists(os.path.join(ROOT, "assets", "video", FILM_FILE[_l] + ".mp4")):
+        T[_l]["nav"].insert(2, ("#film", _w))
 
 
 def main():
