@@ -89,7 +89,7 @@ BALL_NOTE = {
     "element": ("對%s屬性的星靈 %s", "%s against %s spirits"),
     "time": ("在夜晚 %s（皓月島整天都算夜晚）", "%s at night (all day on the Bright Moon Isle)"),
     "round": ("戰鬥的第 1 回合丟出 %s", "%s when thrown in the first round"),
-    "bond": ("出戰星靈的親密度 500 以上時 %s", "%s when your spirit's bond is 500 or more"),
+    "bond": ("你在場上的星靈親密度達到 500 以上（最高 1000）時 %s", "%s when one of your spirits in the battle has a bond of 500 or more (out of 1000)"),
 }
 
 

@@ -818,8 +818,8 @@
    ],
    "rate": "×1",
    "special": [
-    "出戰星靈的親密度 500 以上時 ×2",
-    "×2 when your spirit's bond is 500 or more"
+    "你在場上的星靈親密度達到 500 以上（最高 1000）時 ×2",
+    "×2 when one of your spirits in the battle has a bond of 500 or more (out of 1000)"
    ],
    "price": 400,
    "from": [
