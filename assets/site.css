@@ -271,3 +271,15 @@ p { margin: 0; }
   .story .toc ol { columns: 1; }
   .story .chapter p { font-size: 18px; }
 }
+
+/* items page */
+.page main .toc ul { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.page main .toc li + li { margin-top: 0; }
+.toc a { display: inline-block; padding: 6px 14px; border-radius: 999px; background: #fff; text-decoration: none; font-size: 15px; }
+.toc a:hover { background: var(--sprout); color: #fff; }
+.items .cls h2 { font-size: clamp(24px, 3vw, 30px); margin-top: 8px; }
+.items .cls > p { max-width: 46em; margin-top: 8px; }
+.items .cls td:first-child { white-space: normal; color: inherit; font-size: 15px; }
+.items details { margin-top: 12px; background: #fff; border-radius: 16px; padding: 4px 4px 0; }
+.items summary { cursor: pointer; padding: 10px 14px; font-weight: 600; }
+.items details .scroll { margin-top: 0; }

@@ -12,14 +12,14 @@ import os
 ROOT = os.path.dirname(os.path.abspath(__file__))
 FB_URL = "https://www.facebook.com/profile.php?id=61596832208574"
 STORE_URL = ""
-UPDATED = {"zh": "2026 年 11 月 28 日", "en": "28 November 2026"}
+UPDATED = {"zh": "2026 年 12 月 6 日", "en": "6 December 2026"}
 
 T = {
     "zh": {
         "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽物語",
         "title": "星芽物語：失落的四季島｜Q 版星靈養成回合制 RPG",
         "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。即將在 App Store 推出。",
-        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
+        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("items.html", "道具"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
         "logo": "assets/logo_zh.png", "logo_alt": "星芽物語：失落的四季島",
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
@@ -31,12 +31,12 @@ T = {
             ("spring", "春", "在路上遇見星靈", "超過 150 隻星靈住在草原、沙海和雪原上。用星靈球收服牠們，餵食、相處，看著牠們一段一段進化。運氣好的話，還會遇到顏色不一樣的稀有個體。", "shot-spring.jpg", "丟出星靈球的那一刻", "戰鬥中丟出星靈球：櫻花樹下的草地上，一顆紅色的球飛向野生星靈"),
             ("summer", "夏", "選一條自己的路", "劍士、騎士、弓箭手、魔法師、牧師、馴獸師、武鬥家、工匠，8 種職業各有導師和轉職試煉。戰鬥是回合制的：你和星靈並肩出招，屬性相剋會決定勝負。", "shot-summer.jpg", "夏島的沙海", "沙海：主角帶著火龍星靈走在沙丘上，遠處有旅人和野生星靈"),
             ("autumn", "秋", "冒險之外的日子", "料理、製藥、鍛造、裁縫、工藝、釣魚，想做什麼就做什麼。你還有一座自己的牧場：種田、孵蛋、擺家具，留在倉庫的星靈也會出門打工。", "shot-autumn.jpg", "秋島的金楓村", "金楓村：石板路、枯山水庭園和滿地的紅葉，村民站在路邊"),
-            ("winter", "冬", "和朋友一起走", "最多 4 個人一起探索、合作挑戰頭目、友誼對戰、交換道具和星靈。在同一個 Wi-Fi、手機熱點或藍牙範圍內就能連；朋友不在身邊，就用房間代碼遠距連線。不用註冊帳號。", "shot-winter.jpg", "冬島的極地雪原", "極地雪原：主角帶著火龍星靈走在雪地上，旁邊有雪人、寶箱和別的旅人"),
+            ("winter", "冬", "和朋友一起走", "最多 4 個人一起探索、合作挑戰頭目、友誼對戰、交換道具和星靈。在同一個 Wi-Fi、手機熱點或藍牙範圍內就能連；朋友不在身邊，就用房間代碼遠距連線。不用註冊帳號；遠距連線時還能開隊伍語音，邊玩邊聊。", "shot-winter.jpg", "冬島的極地雪原", "極地雪原：主角帶著火龍星靈走在雪地上，旁邊有雪人、寶箱和別的旅人"),
         ],
         "album_h": "再多看幾張", "prev": "上一張", "next": "下一張",
         "album": [("shot-capital.jpg", "星光王城的市集，路上都是別的旅人"), ("shot-battle.jpg", "技能命中的那一下"), ("shot-ranch.jpg", "自己的牧場"), ("shot-village.jpg", "晨露村，米露和奧托村長都住在這裡"), ("shot-starter.jpg", "第一位夥伴，三選一"), ("shot-dex.jpg", "星靈圖鑑")],
         "rest_h": "還有這些",
-        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 40 個 Game Center 成就", "一次買斷：沒有廣告，沒有 App 內購買", "繁體中文和英文", "iPhone 與 iPad，iOS 16 以上"],
+        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 40 個 Game Center 成就", "一次買斷：沒有廣告，沒有 App 內購買", "繁體中文、简体中文、English、日本語、한국어，五種語言都有配音", "先在 iPhone 與 iPad 推出（iOS 16 以上），Android 和電腦版（Steam）準備中"],
         "foot_nav": [("faq.html", "遊戲問答"), ("support.html", "支援與常見問題"), ("privacy.html", "隱私權政策")],
         "foot": "© 2026 星芽物語製作團隊", "foot_small": "畫面為開發中版本，上架時可能有些不同。",
     },
@@ -44,7 +44,7 @@ T = {
         "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
         "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
         "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Coming soon to the App Store.",
-        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("faq.html", "Questions"), ("support.html", "Support")],
+        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("items.html", "Items"), ("faq.html", "Questions"), ("support.html", "Support")],
         "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
@@ -56,12 +56,12 @@ T = {
             ("spring", "Spring", "Meet spirits on the road", "Over 150 spirits live on the meadows, dunes and snowfields. Catch them, feed them, spend time with them, and watch them evolve stage by stage. With luck you will meet a rare one in different colours.", "shot-spring.jpg", "The moment a spirit ball is thrown", "A spirit ball in mid-air during a battle, flying at a wild spirit on a meadow under cherry trees"),
             ("summer", "Summer", "Choose your own path", "Swordsman, Knight, Archer, Mage, Priest, Tamer, Monk and Artisan: 8 classes, each with a mentor and trials to advance. Battles are turn-based. You and your spirit act side by side, and elements decide who has the edge.", "shot-summer.jpg", "The Sand Sea on the Summer Isle", "The Sand Sea: the hero walks the dunes with a fire dragon spirit, travellers and wild spirits in the distance"),
             ("autumn", "Autumn", "A life beyond adventure", "Cook, brew, smith, tailor, craft and fish, whichever you feel like. You also get a ranch of your own: farm it, hatch eggs, furnish it, and let the spirits in storage go out to work.", "shot-autumn.jpg", "Golden Maple Village on the Autumn Isle", "Golden Maple Village: stone paths, a raked garden and red leaves everywhere, villagers standing by the road"),
-            ("winter", "Winter", "Travel with friends", "Up to 4 players explore together, take on bosses in co-op, have friendly matches and trade items and spirits. Connect on the same Wi-Fi, a phone hotspot or Bluetooth, or use a room code when your friends are far away. No account to register.", "shot-winter.jpg", "The Polar Snowfield on the Winter Isle", "The Polar Snowfield: the hero walks through the snow with a fire dragon spirit, past a snowman, chests and other travellers"),
+            ("winter", "Winter", "Travel with friends", "Up to 4 players explore together, take on bosses in co-op, have friendly matches and trade items and spirits. Connect on the same Wi-Fi, a phone hotspot or Bluetooth, or use a room code when your friends are far away. No account to register, and in far-away play the party can talk by voice as they go.", "shot-winter.jpg", "The Polar Snowfield on the Winter Isle", "The Polar Snowfield: the hero walks through the snow with a fire dragon spirit, past a snowman, chests and other travellers"),
         ],
         "album_h": "A few more", "prev": "Previous", "next": "Next",
         "album": [("shot-capital.jpg", "The market in Starlight Capital, with other travellers on the road"), ("shot-battle.jpg", "A skill landing"), ("shot-ranch.jpg", "Your own ranch"), ("shot-village.jpg", "Morningdew Village, home of Miru and Mayor Otto"), ("shot-starter.jpg", "Your first partner, one of three"), ("shot-dex.jpg", "The spirit dex")],
         "rest_h": "And also",
-        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 40 Game Center achievements", "Pay once: no ads, no in-app purchases", "Traditional Chinese and English", "iPhone and iPad, iOS 16 or later"],
+        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 40 Game Center achievements", "Pay once: no ads, no in-app purchases", "Five languages, all voiced: Traditional and Simplified Chinese, English, Japanese and Korean", "iPhone and iPad first (iOS 16 or later); Android and a computer version on Steam are on the way"],
         "foot_nav": [("faq.html", "Game questions"), ("support.html", "Support and questions"), ("privacy.html", "Privacy policy")],
         "foot": "© 2026 The Starbud Chronicles team", "foot_small": "Pictures are from a build in development and may differ at release.",
     },
@@ -137,7 +137,7 @@ PRIVACY = {
         ("簡單說", ["《星芽物語：失落的四季島》（以下稱「本遊戲」）沒有帳號系統、沒有廣告、沒有分析或追蹤工具。我們不收集、不保存、也不販售你的個人資料，我們自己也沒有伺服器。"]),
         ("存檔", ["遊戲進度只存在你的裝置上，不會傳給我們。刪除 App 會一起刪掉存檔。"]),
         ("附近好友連線", ["用同一個 Wi-Fi、手機熱點或藍牙和身邊的朋友一起玩時，遊戲資料（例如你取的角色名稱、隊伍和戰鬥指令）只在參加的裝置之間直接傳送，不會經過我們。", "為此，本遊戲會向系統要求「區域網路」和「藍牙」的權限，這兩個權限只用在這個功能。"]),
-        ("遠距連線（要不要用由你決定）", ["用房間代碼和不在身邊的朋友連線時，本遊戲會使用第三方服務 Epic Online Services（Epic Games, Inc.）來找到房間並建立連線。", "使用這個功能時，遊戲會在該服務上以一組匿名的裝置識別碼登入（不需要帳號，不含你的姓名或電子信箱），並傳送房間代碼、你取的角色名稱所組成的房間名稱，以及建立連線必需的網路資訊（例如 IP 位址）。遊戲資料在玩家的裝置之間傳送；直接連不上時，會經由 Epic 的中繼伺服器轉送。", '使用遠距連線時，Epic Online Services 也可能依它的隱私權政策，收集使用情形與效能資料用於分析。', 'Epic Games 如何處理這些資料，請見 <a href="%s" rel="noopener">Epic Games 隱私權政策</a>。不使用遠距連線，就不會有任何資料送到這個服務。' % EPIC]),
+        ("遠距連線（要不要用由你決定）", ["用房間代碼和不在身邊的朋友連線時，本遊戲會使用第三方服務 Epic Online Services（Epic Games, Inc.）來找到房間並建立連線。", "使用這個功能時，遊戲會在該服務上以一組匿名的裝置識別碼登入（不需要帳號，不含你的姓名或電子信箱），並傳送房間代碼、你取的角色名稱所組成的房間名稱，以及建立連線必需的網路資訊（例如 IP 位址）。遊戲資料在玩家的裝置之間傳送；直接連不上時，會經由 Epic 的中繼伺服器轉送。", '隊伍語音（可在設定裡關掉）：在遠距連線的房間裡，你按住說話（或選擇一直開著麥克風）時，麥克風的聲音會經由 Epic Online Services 即時傳給同一個房間的隊友。遊戲不錄音、不保存聲音；第一次使用時，系統會先問你是否允許使用麥克風。', '使用遠距連線時，Epic Online Services 也可能依它的隱私權政策，收集使用情形與效能資料用於分析。', 'Epic Games 如何處理這些資料，請見 <a href="%s" rel="noopener">Epic Games 隱私權政策</a>。不使用遠距連線，就不會有任何資料送到這個服務。' % EPIC]),
         ("Game Center", ['成就由 Apple 的 Game Center 處理，適用 <a href="%s" rel="noopener">Apple 的隱私權政策</a>。你可以在裝置的設定裡關閉 Game Center。' % APPLE]),
         ("相機、麥克風、相簿和位置", ["本遊戲不使用相機、麥克風、相簿，也不取得你的位置。遊戲裡的「相機」拍的是遊戲畫面，照片只存在遊戲自己的資料夾裡。"]),
         ("兒童", ["本遊戲不向任何人收集個人資料，兒童也一樣。"]),
@@ -148,7 +148,7 @@ PRIVACY = {
         ("In short", ["Starbud Chronicles: The Lost Isles of the Four Seasons (“the game”) has no accounts, no ads and no analytics or tracking tools. We do not collect, keep or sell your personal data, and we run no servers of our own."]),
         ("Your save", ["Your progress is kept only on your device and is never sent to us. Deleting the app deletes the save with it."]),
         ("Playing with friends nearby", ["When you play with friends on the same Wi-Fi, a phone hotspot or Bluetooth, game data (such as the name you gave your hero, your party and your battle commands) travels directly between the devices taking part. It does not pass through us.", "For this the game asks the system for Local Network and Bluetooth permission. Both are used for this feature only."]),
-        ("Linking by room code (your choice)", ["When you use a room code to link with friends who are far away, the game uses a third-party service, Epic Online Services (Epic Games, Inc.), to find the room and set up the link.", "While you use this feature, the game signs in to that service with an anonymous device identifier (no account, and nothing that contains your name or email address) and sends the room code, a room name made from the name you gave your hero, and the network information needed to connect, such as your IP address. Game data travels between the players' devices; when a direct link is not possible it is relayed through Epic's servers.", 'While you use room codes, Epic Online Services may also collect usage and performance data for analytics under its own privacy policy.', 'How Epic Games handles this data is described in the <a href="%s" rel="noopener">Epic Games Privacy Policy</a>. If you do not use room codes, nothing is sent to this service.' % EPIC]),
+        ("Linking by room code (your choice)", ["When you use a room code to link with friends who are far away, the game uses a third-party service, Epic Online Services (Epic Games, Inc.), to find the room and set up the link.", "While you use this feature, the game signs in to that service with an anonymous device identifier (no account, and nothing that contains your name or email address) and sends the room code, a room name made from the name you gave your hero, and the network information needed to connect, such as your IP address. Game data travels between the players' devices; when a direct link is not possible it is relayed through Epic's servers.", 'Party voice (can be turned off in Settings): in a far-away room, while you hold to talk (or if you choose to keep the microphone on), your microphone is sent live through Epic Online Services to the players in the same room. The game does not record or keep any voice; the first time, your device asks whether the game may use the microphone.', 'While you use room codes, Epic Online Services may also collect usage and performance data for analytics under its own privacy policy.', 'How Epic Games handles this data is described in the <a href="%s" rel="noopener">Epic Games Privacy Policy</a>. If you do not use room codes, nothing is sent to this service.' % EPIC]),
         ("Game Center", ['Achievements are handled by Apple\'s Game Center under <a href="%s" rel="noopener">Apple\'s privacy policy</a>. You can turn Game Center off in your device settings.' % APPLE]),
         ("Camera, microphone, photos and location", ["The game does not use the camera, the microphone or your photo library, and does not read your location. The in-game “camera” takes pictures of the game itself, and they stay in the game's own folder."]),
         ("Children", ["The game collects personal data from no one, children included."]),
@@ -480,6 +480,120 @@ def story_page(lang):
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------- the items page (data: tools_items.py)
+
+ITM_T = {
+    "zh": {"title": "道具說明", "desc": "星芽物語的道具：回復藥、星靈球、零食、料理、技能書、心得書、卷軸、裝備與生活道具，數字直接取自遊戲。",
+           "lede": "冒險中會用到的道具都在這裡。藥水、星靈球、零食和料理在各島的商店都買得到，很多也能自己做；技能書和心得書在秋島金楓村的書店。下面的數字直接取自遊戲。",
+           "toc": "這一頁有", "price": "價格", "from": "哪裡拿", "region": "地區",
+           "potions": ("回復道具", "戰鬥中和地圖上都能用。HP、MP 的數字是固定回復量；寫著「特產」的是各島的特色飲料，同時回復又治狀態。夥伴倒下時，用復甦類道具讓牠站起來。", ["道具", "效果", "價格", "哪裡拿"]),
+           "special": "特產",
+           "balls": ("星靈球", "戰鬥中對野生星靈丟出。捕捉率會乘上球的倍率；野生星靈的 HP 越低、身上有睡眠或束縛之類的狀態，越好抓。特殊球平常和普通的星靈球一樣，條件成立時倍率加倍：選球時球的下面會變綠色、打勾，丟出去還會跳出「效果發揮！」。", ["球", "捕捉率", "條件成立時", "價格", "哪裡拿"]),
+           "snacks": ("星靈零食", "在選單的星靈頁「餵食」。增加親密度；親密度高的星靈戰鬥時表現更好、心情也比較好。每種零食都有最愛它的星靈系列，餵給牠們效果更好。", ["零食", "親密度", "最愛的星靈", "價格", "哪裡拿"]),
+           "dishes": ("料理", "吃下去之後的幾場戰鬥裡效果都在（同時只能有一種料理效果）。在食堂買，或在料理台用素材自己做；各島有各島的菜。", ["料理", "效果", "持續", "價格", "哪裡拿"]),
+           "battles": "%d 場戰鬥",
+           "books": ("技能書", "教星靈學會一招新技能。星靈最多會 4 招（Lv.60 第二形態可以 6 招），學新招會換掉最後一招；被換掉的招式之後可以在星靈頁重新想起來。", ["技能", "屬性", "MP", "效果", "價格"]),
+           "insights": ("心得書", "主角讀了之後永久得到一項加成，每一本只能學一次。", ["心得", "效果", "價格", "哪裡拿"]),
+           "scrolls": ("卷軸", "在道具店買，在地圖上使用。", ["卷軸", "效果", "價格"]),
+           "gear": ("裝備", None, None),
+           "gear_p": ["武器 %d 種、防具 %d 種（頭、身體、手、腳）、飾品 %d 種。每件裝備都有需要的等級，武器和防具也有限定的職業。",
+                      "打倒野生星靈和頭目掉下來的裝備，可能比商店賣的更好：普通、精良（能力 ×1.08）、稀有（×1.15）、史詩（×1.25），Lv.90 的八把武器是傳說。",
+                      "同一系列穿 3 件、5 件、6 件，所有能力再加 5%、10%、15%。",
+                      "強化：在鐵匠用星芽碎片和金幣強化，每 +1 所有能力 +3%，最高 +10。+5 以前一定成功，之後可能失敗，失敗只會用掉碎片，等級不會掉。用不到的裝備可以分解成星芽碎片。",
+                      "選單的裝備頁有「一鍵換上最強」。"],
+           "life": ("生活道具", None, None),
+           "life_p": ["素材 %d 種：藥草、掉落物、礦石、木材、魚貝和稀有素材，用來製作藥水、料理、裝備和家具。地圖上的採集點、釣魚和戰鬥都拿得到。",
+                      "星靈用品 %d 種：項圈、護符和小飾品，裝在星靈身上加能力，有的還帶屬性。",
+                      "家具 %d 種，擺在自己的牧場；時裝 %d 種（帽子、背飾、披風、坐騎外觀），只改變外觀。",
+                      "收藏品 %d 件：記憶碎片、風景、歌和照片，收齊一組就能在收集冊領獎勵。",
+                      "重要道具 %d 種：任務的信件、通行證和鑰匙，不能賣也不能丟。"],
+           "top": "回到目錄"},
+    "en": {"title": "Items", "desc": "The items of Starbud Chronicles: potions, spirit balls, snacks, dishes, skill books, insight books, scrolls, equipment and life items, with numbers straight from the game.",
+           "lede": "Everything you will use on the road. Potions, spirit balls, snacks and dishes are sold in the shops of every isle, and many can be made yourself; skill books and insight books are at the bookshop in Golden Maple Village on the Autumn Isle. The numbers below come straight from the game.",
+           "toc": "On this page", "price": "Price", "from": "Where to get it", "region": "Isle",
+           "potions": ("Restoratives", "Usable in battle and on the map. HP and MP figures are fixed amounts. The ones marked Specialty are each isle's own drinks, which restore and cure at once. Use a revival item to get a fallen partner back on its feet.", ["Item", "Effect", "Price", "Where to get it"]),
+           "special": "Specialty",
+           "balls": ("Spirit balls", "Thrown at a wild spirit in battle. The catch rate is multiplied by the ball's rate; the lower the wild spirit's HP, and with a status such as Sleep or Bind on it, the easier it is. A special ball works like a plain spirit ball, and doubles when its condition is met: in the ball list it turns green with a tick, and the throw shows “Ball bonus!”", ["Ball", "Catch rate", "When its condition is met", "Price", "Where to get it"]),
+           "snacks": ("Spirit snacks", "Fed from the Spirits page of the menu. They raise bond; a spirit with a high bond does better in battle and stays in a better mood. Each snack has a spirit line that loves it, and works better on them.", ["Snack", "Bond", "Loved by", "Price", "Where to get it"]),
+           "dishes": ("Dishes", "Their effect lasts for the next few battles (one dish at a time). Buy them at a diner or cook them yourself from materials; every isle has its own food.", ["Dish", "Effect", "Lasts", "Price", "Where to get it"]),
+           "battles": "%d battles",
+           "books": ("Skill books", "Teach a spirit a new move. A spirit knows up to 4 moves (6 in its Lv.60 second form); a new move replaces the last one, and a replaced move can be remembered again from the Spirits page.", ["Skill", "Element", "MP", "Effect", "Price"]),
+           "insights": ("Insight books", "The hero reads one and keeps its bonus for good. Each can be learned once.", ["Insight", "Effect", "Price", "Where to get it"]),
+           "scrolls": ("Scrolls", "Sold at item shops and used on the map.", ["Scroll", "Effect", "Price"]),
+           "gear": ("Equipment", None, None),
+           "gear_p": ["%d weapons, %d pieces of armour (head, body, hands, feet) and %d accessories. Every piece has a level to wear it, and weapons and armour are for certain classes.",
+                      "Pieces dropped by wild spirits and bosses can be better than the shop's: Common, Fine (stats ×1.08), Rare (×1.15) and Epic (×1.25). The eight Lv.90 weapons are Legendary.",
+                      "Wear 3, 5 or 6 pieces of one series for another 5%, 10% or 15% on every stat.",
+                      "Strengthening: at a blacksmith, Starbud shards and gold strengthen a piece; each +1 adds 3% to every stat, up to +10. Up to +5 it always works; after that it can fail, which costs the shards but never lowers the level. Pieces you no longer need can be taken apart into Starbud shards.",
+                      "The Gear page of the menu has a one-tap Equip best."],
+           "life": ("Life items", None, None),
+           "life_p": ["%d materials: herbs, drops, ores, wood, fish and rare finds, for making potions, dishes, gear and furniture. Gathering spots on the map, fishing and battles all give them.",
+                      "%d spirit items: collars, charms and trinkets worn by spirits for extra stats, some with an element.",
+                      "%d pieces of furniture for your ranch, and %d outfits (hats, back pieces, capes and mount looks) that change only how you look.",
+                      "%d keepsakes: memory fragments, views, songs and photos. Complete a set for a reward from the collection book.",
+                      "%d key items: letters, passes and keys for quests. They cannot be sold or thrown away."],
+           "top": "Back to the contents"},
+}
+
+
+def items_page(lang):
+    import json as _json
+    t, k = T[lang], ITM_T[lang]
+    li = 1 if lang == "en" else 0
+    depth = 1 if lang == "en" else 0
+    with open(os.path.join(ROOT, "items_data.json"), encoding="utf-8") as f:
+        d = _json.load(f)
+    c = d["counts"]
+    title = ("%s | %s" if lang == "en" else "%s｜%s") % (k["title"], t["home"])
+    secs = ["potions", "balls", "snacks", "dishes", "books", "insights", "scrolls", "gear", "life"]
+    out = [head(t, lang, title, k["desc"], depth, "items.html"), '<body class="page classes items">', bar(t, lang, depth, "items.html"),
+           '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"]))]
+    out.append('<nav class="toc" aria-label="%s"><ul>%s</ul></nav>' % (e(k["toc"]), "".join('<li><a href="#%s">%s</a></li>' % (s, e(k[s][0])) for s in secs)))
+
+    def table(cols, rows):
+        h = '<div class="scroll"><table><thead><tr>%s</tr></thead><tbody>' % "".join("<th>%s</th>" % e(x) for x in cols)
+        body = []
+        for r in rows:
+            cells = ['<th scope="row">%s</th>' % e(r[0])]
+            for v in r[1:]:
+                cells.append('<td class="num">%s</td>' % e(str(v)) if isinstance(v, int) else "<td>%s</td>" % e(v))
+            body.append("<tr>%s</tr>" % "".join(cells))
+        return h + "".join(body) + "</tbody></table></div>"
+
+    def section(key, rows, extra=""):
+        h, p, cols = k[key]
+        out.append('<section class="cls" id="%s"><h2>%s</h2><p>%s</p>%s%s<p class="back"><a href="#list">%s</a></p></section>' % (
+            key, e(h), e(p), table(cols, rows), extra, e(k["top"])))
+
+    section("potions", [[r["name"][li] + ("（%s）" % k["special"] if r["special"] and not li else (" (%s)" % k["special"] if r["special"] else "")),
+                         r["effect"][li], r["price"], r["from"][li]] for r in d["potions"]])
+    section("balls", [[r["name"][li], r["rate"], r["special"][li], r["price"], r["from"][li]] for r in d["balls"]])
+    section("snacks", [[r["name"][li], "+%d" % r["bond"], r["fav"][li], r["price"], r["from"][li]] for r in d["snacks"]])
+    h, p, cols = k["dishes"]
+    parts = []
+    for g in d["dishes"]:
+        parts.append('<details><summary>%s（%d）</summary>%s</details>' % (e(g["region"][li]), len(g["rows"]), table(cols, [
+            [r["name"][li], r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])) if not li else
+            '<details><summary>%s (%d)</summary>%s</details>' % (e(g["region"][li]), len(g["rows"]), table(cols, [
+            [r["name"][li], r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])))
+    out.append('<section class="cls" id="dishes"><h2>%s</h2><p>%s</p>%s<p class="back"><a href="#list">%s</a></p></section>' % (e(h), e(p), "".join(parts), e(k["top"])))
+    section("books", [[r["name"][li], r["element"][li], r["mp"], r["effect"][li], r["price"]] for r in d["books"]])
+    section("insights", [[r["name"][li], r["effect"][li], r["price"], r["from"][li]] for r in d["insights"]])
+    section("scrolls", [[r["name"][li], r["desc"][li], r["price"]] for r in d["scrolls"]])
+    gp = k["gear_p"]
+    paras = [gp[0] % (c["weapon"], c["armor"], c["accessory"])] + gp[1:]
+    out.append('<section class="cls" id="gear"><h2>%s</h2>%s<p class="back"><a href="#list">%s</a></p></section>' % (
+        e(k["gear"][0]), "".join("<p>%s</p>" % e(x) for x in paras), e(k["top"])))
+    lp = k["life_p"]
+    paras = [lp[0] % c["material"], lp[1] % c["pet_gear"], lp[2] % (c["furniture"], c["cosmetic"]), lp[3] % c["collectible"], lp[4] % c["key"]]
+    out.append('<section class="cls" id="life"><h2>%s</h2>%s<p class="back"><a href="#list">%s</a></p></section>' % (
+        e(k["life"][0]), "".join("<p>%s</p>" % e(x) for x in paras), e(k["top"])))
+    out.append("</div></main>")
+    out.append(foot(t, lang, depth, "items.html"))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
 def main():
     os.makedirs(os.path.join(ROOT, "en"), exist_ok=True)
     for lang in ("zh", "en"):
@@ -487,6 +601,7 @@ def main():
         pages = {
             "index.html": index(lang),
             "classes.html": classes_page(lang),
+            "items.html": items_page(lang),
             "story.html": story_page(lang),
             "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
             "faq.html": plain(lang, "faq.html", FAQ[lang][0], "", FAQ[lang][1], True),
