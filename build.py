@@ -41,7 +41,7 @@ T = {
         "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽の物語",
         "title": "星芽の物語：失落的四季島｜Q 版星靈養成回合制 RPG",
         "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。即將在 App Store 推出。",
-        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("items.html", "道具"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
+        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("items.html", "道具"), ("quests.html", "任務"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
         "logo": "assets/logo_zh.png", "logo_alt": "星芽の物語：失落的四季島",
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
@@ -66,7 +66,7 @@ T = {
         "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
         "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
         "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Coming soon to the App Store.",
-        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("items.html", "Items"), ("faq.html", "Questions"), ("support.html", "Support")],
+        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("items.html", "Items"), ("quests.html", "Quests"), ("faq.html", "Questions"), ("support.html", "Support")],
         "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
@@ -639,6 +639,93 @@ def items_page(lang):
     return "\n".join(out)
 
 
+QST_T = {
+    "zh": {"title": "任務攻略", "desc": "星芽の物語全部的分支委託與轉職試煉：誰會給、在哪裡、要做什麼、拿到什麼，附遊戲裡的人物和地點圖片。",
+           "lede": "分支委託是村子和城鎮裡的人拜託你的事，跟主線分開，可以照自己的步調完成。這裡依照島嶼和地點，列出全部 %d 個委託（另有 %d 個二周目才有的委託），以及 8 個職業各 3 階的轉職試煉。找到委託人、跟他說話就能接。",
+           "toc": "依島嶼", "giver": "委託人", "turn_in": "完成後回報給 %s", "lv": "Lv.%d 以上", "after": "先完成「%s」", "again": "二周目",
+           "goals": "要做的事", "rewards": "報酬", "gold": "%d 金幣", "xp": "經驗 %d", "top": "回到上面", "at": "%s的委託",
+           "trials": "轉職試煉", "trials_lede": "Lv.30、60、100 時，可以找自己職業的導師接受試煉，通過後職業升階，能力和技能都會變強。每個職業只會看到自己的試煉。",
+           "mentor": "導師在%s", "n": "%d 個委託"},
+    "en": {"title": "Quest guide", "desc": "Every side request and class trial in Starbud Chronicles: who gives it, where, what to do and what you get, with pictures from the game.",
+           "lede": "Side requests are favours the people of the villages and towns ask of you, apart from the main story, to finish at your own pace. Here are all %d of them by isle and place (plus %d that appear only on a second journey), and the three class trials of each of the 8 classes. Find the person and talk to them to take a request.",
+           "toc": "By isle", "giver": "Given by", "turn_in": "Report to %s when done", "lv": "Lv.%d and up", "after": "After “%s”", "again": "Second journey",
+           "goals": "To do", "rewards": "Rewards", "gold": "%d gold", "xp": "%d EXP", "top": "Back to the top", "at": "Requests in %s",
+           "trials": "Class trials", "trials_lede": "At Lv.30, 60 and 100, your class's mentor offers a trial. Pass it and your class moves up a rank, with stronger stats and skills. Each class sees only its own trials.",
+           "mentor": "Mentor in %s", "n": "%d requests"},
+    "ja": {"title": "クエスト攻略", "desc": "星芽の物語のサブ依頼と転職試験をすべて紹介。依頼人、場所、内容、報酬を、ゲームの人物と場所の画像つきで。",
+           "lede": "サブ依頼は、村や町の人たちからのお願いごと。メインストーリーとは別に、自分のペースで進められます。ここでは島と場所ごとに全%d件の依頼（2周目だけの依頼が別に%d件）と、8つの職業それぞれ3段階の転職試験をまとめました。依頼人を見つけて話しかけると受けられます。",
+           "toc": "島ごと", "giver": "依頼人", "turn_in": "完了したら%sに報告", "lv": "Lv.%d以上", "after": "「%s」のあと", "again": "2周目",
+           "goals": "やること", "rewards": "報酬", "gold": "%dゴールド", "xp": "経験値 %d", "top": "上へ戻る", "at": "%sの依頼",
+           "trials": "転職試験", "trials_lede": "Lv.30・60・100になると、自分の職業の師匠から試験を受けられます。合格すると職業のランクが上がり、能力とスキルが強くなります。試験は自分の職業のものだけが表示されます。",
+           "mentor": "師匠は%sに", "n": "依頼 %d件"},
+    "ko": {"title": "퀘스트 공략", "desc": "별싹 이야기의 모든 서브 의뢰와 전직 시험. 누가 주는지, 어디서, 무엇을 하고 무엇을 받는지 게임 속 인물과 장소 이미지와 함께 정리했습니다.",
+           "lede": "서브 의뢰는 마을과 도시 사람들이 부탁하는 일입니다. 메인 스토리와 별개로 자기 페이스대로 진행할 수 있습니다. 여기서는 섬과 장소별로 의뢰 %d개 전부(2회차에만 나오는 의뢰 %d개 별도)와, 8개 직업의 3단계 전직 시험을 정리했습니다. 의뢰인을 찾아 말을 걸면 받을 수 있습니다.",
+           "toc": "섬별", "giver": "의뢰인", "turn_in": "완료 후 %s에게 보고", "lv": "Lv.%d 이상", "after": "「%s」 완료 후", "again": "2회차",
+           "goals": "할 일", "rewards": "보상", "gold": "%d 골드", "xp": "경험치 %d", "top": "위로", "at": "%s의 의뢰",
+           "trials": "전직 시험", "trials_lede": "Lv.30, 60, 100이 되면 자기 직업의 스승에게 시험을 받을 수 있습니다. 합격하면 직업 등급이 오르고 능력치와 스킬이 강해집니다. 시험은 자기 직업의 것만 보입니다.",
+           "mentor": "스승: %s", "n": "의뢰 %d개"},
+}
+
+
+def quests_page(lang):
+    t, k = T[lang], QST_T[lang]
+    li = LI[lang]
+    depth = depth_of(lang)
+    up = "../" * depth
+    with open(os.path.join(ROOT, "quests_data.json"), encoding="utf-8") as f:
+        d = load_data(f)
+    obj = (lambda o: CN(o["zh"])) if lang == "zh-cn" else (lambda o: o[lang])
+    q_ = ("“%s”" if west(lang) else "「%s」")
+    title = ("%s | %s" if west(lang) else "%s｜%s") % (k["title"], t["home"])
+    c = d["counts"]
+    out = [head(t, lang, title, k["desc"], depth, "quests.html"), '<body class="page classes quests">', bar(t, lang, depth, "quests.html"),
+           '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"] % (c["side"], c["again"])))]
+    toc = ['<li><a href="#%s">%s</a></li>' % (r["id"], e(r["name"][li])) for r in d["regions"]] + ['<li><a href="#trials">%s</a></li>' % e(k["trials"])]
+    out.append('<nav class="toc" aria-label="%s"><ul>%s</ul></nav>' % (e(k["toc"]), "".join(toc)))
+
+    def card(q, trial=False):
+        meta = ['<span>%s</span>' % e(k["lv"] % q["level"])]
+        if q["after"] and not trial:
+            meta.append('<span>%s</span>' % e(k["after"] % q["after"][li]))
+        if q["again"]:
+            meta.append('<span class="again">%s</span>' % e(k["again"]))
+        pic = '<img src="%sassets/quests/%s" alt="" width="80" height="120" loading="lazy">' % (up, q["giver"]["pic"]) if q["giver"]["pic"] else ""
+        goals = "".join("<li>%s</li>" % e(obj(o)) for o in q["objectives"])
+        if q.get("turn_in"):
+            goals += '<li class="report">%s</li>' % e(k["turn_in"] % q["turn_in"][li])
+        rw = []
+        if q["gold"]:
+            rw.append('<li>%s</li>' % e(k["gold"] % q["gold"]))
+        if q["xp"]:
+            rw.append('<li>%s</li>' % e(k["xp"] % q["xp"]))
+        for it in q["items"]:
+            ic = '<img src="%sassets/items/%s.webp" alt="" width="32" height="32" loading="lazy">' % (up, it["icon"]) if it["icon"] else ""
+            rw.append('<li class="it">%s%s%s</li>' % (ic, e(it["name"][li]), " ×%d" % it["qty"] if it["qty"] > 1 else ""))
+        intro = '<p class="say">%s</p>' % e(q_ % q["intro"][li]) if q["intro"][li] else ""
+        return ('<article class="quest" id="%s"><div class="who">%s<span>%s<b>%s</b></span></div><div class="body"><h4>%s</h4><p class="meta">%s</p>%s'
+                '<div class="cols"><div><h5>%s</h5><ul class="goals">%s</ul></div><div><h5>%s</h5><ul class="rw">%s</ul></div></div></div></article>') % (
+            q["id"], pic, e(k["giver"]), e(q["giver"]["name"][li]), e(q["name"][li]), "".join(meta), intro, e(k["goals"]), goals, e(k["rewards"]), "".join(rw))
+
+    for r in d["regions"]:
+        out.append('<section class="cls isle" id="%s"><h2>%s</h2>' % (r["id"], e(r["name"][li])))
+        for g in r["groups"]:
+            fig = '<img src="%sassets/quests/%s" alt="" width="720" height="405" loading="lazy">' % (up, g["pic"]) if g["pic"] else ""
+            out.append('<div class="place"><figure>%s<figcaption><b>%s</b><span>%s</span></figcaption></figure>' % (
+                fig, e(k["at"] % g["name"][li]), e(k["n"] % len(g["quests"]))))
+            out.append('<div class="quests-list">%s</div></div>' % "".join(card(q) for q in g["quests"]))
+        out.append('<p class="back"><a href="#list">%s</a></p></section>' % e(k["top"]))
+    out.append('<section class="cls isle" id="trials"><h2>%s</h2><p class="lede2">%s</p>' % (e(k["trials"]), e(k["trials_lede"])))
+    for tc in d["trials"]:
+        out.append('<div class="place trial"><h3><img src="%sassets/classes/%s.png" alt="" width="56" height="56" loading="lazy">%s<small>%s</small></h3>' % (
+            up, tc["class"], e(tc["name"][li]), e(k["mentor"] % tc["where"][li])))
+        out.append('<div class="quests-list">%s</div></div>' % "".join(card(q, True) for q in tc["quests"]))
+    out.append('<p class="back"><a href="#list">%s</a></p></section>' % e(k["top"]))
+    out.append("</div></main>")
+    out.append(foot(t, lang, depth, "quests.html"))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
 # ---------------------------------------------------------------- the other languages
 
 CN = Table("zh-cn")
@@ -668,7 +755,7 @@ def load_data(f):
 
 T["zh"]["site"], T["zh"]["footer"] = "網站", "頁尾"
 T["en"]["site"], T["en"]["footer"] = "Site", "Footer"
-for _d in (T, SUPPORT, FAQ, PRIVACY, CLS_T, STORY_T, ITM_T):
+for _d in (T, SUPPORT, FAQ, PRIVACY, CLS_T, STORY_T, ITM_T, QST_T):
     _d["zh-cn"] = _conv(_d["zh"])
 T["zh-cn"]["lang"] = "zh-Hans"
 T["zh-cn"]["logo"] = "../assets/logo_zh.png"
@@ -701,6 +788,7 @@ def main():
             "index.html": index(lang),
             "classes.html": classes_page(lang),
             "items.html": items_page(lang),
+            "quests.html": quests_page(lang),
             "story.html": story_page(lang),
             "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
             "faq.html": plain(lang, "faq.html", FAQ[lang][0], "", FAQ[lang][1], True),
