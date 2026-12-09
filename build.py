@@ -41,7 +41,7 @@ T = {
         "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽の物語",
         "title": "星芽の物語：失落的四季島｜Q 版星靈養成回合制 RPG",
         "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。即將在 App Store 推出。",
-        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("items.html", "道具"), ("quests.html", "任務"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
+        "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("items.html", "道具"), ("quests.html", "任務"), ("multiplayer.html", "連線教學"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
         "logo": "assets/logo_zh.png", "logo_alt": "星芽の物語：失落的四季島",
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
@@ -66,7 +66,7 @@ T = {
         "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
         "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
         "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Coming soon to the App Store.",
-        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("items.html", "Items"), ("quests.html", "Quests"), ("faq.html", "Questions"), ("support.html", "Support")],
+        "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("items.html", "Items"), ("quests.html", "Quests"), ("multiplayer.html", "Play together"), ("faq.html", "Questions"), ("support.html", "Support")],
         "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
@@ -726,6 +726,34 @@ def quests_page(lang):
     return "\n".join(out)
 
 
+from link_guide import LINK_T
+
+
+def link_page(lang):
+    t, k = T[lang], LINK_T[lang]
+    depth = depth_of(lang)
+    up = "../" * depth
+    title = ("%s | %s" if west(lang) else "%s｜%s") % (k["title"], t["home"])
+    out = [head(t, lang, title, k["desc"], depth, "multiplayer.html"), '<body class="page guide">', bar(t, lang, depth, "multiplayer.html"),
+           '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"]))]
+    out.append('<nav class="toc" aria-label="%s"><ul>%s</ul></nav>' % (e(k["title"]), "".join('<li><a href="#%s">%s</a></li>' % (sid, e(h)) for sid, h, *_ in k["sections"])))
+    out.append('<section class="ways"><h2>%s</h2><div class="way-list">%s</div></section>' % (e(k["ways_h"]), "".join(
+        '<div class="way"><h3>%s</h3><p class="for">%s</p><p>%s</p></div>' % (e(n), e(f), e(d)) for n, f, d in k["ways"])))
+    for sid, h, intro, steps, pics in k["sections"]:
+        out.append('<section class="step-sec" id="%s"><h2>%s</h2>' % (sid, e(h)))
+        if intro:
+            out.append('<p class="lede2">%s</p>' % e(intro))
+        out.append('<ol class="steps">%s</ol>' % "".join("<li>%s</li>" % e(x) for x in steps))
+        if pics:
+            out.append('<div class="shots n%d">%s</div>' % (len(pics), "".join(
+                '<figure><img src="%sassets/link/%s/%s" alt="%s" loading="lazy"><figcaption>%s</figcaption></figure>' % (up, lang, f, e(c), e(c)) for f, c in pics)))
+        out.append('<p class="back"><a href="#list">%s</a></p></section>' % e(k["top"]))
+    out.append("</div></main>")
+    out.append(foot(t, lang, depth, "multiplayer.html"))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
 # ---------------------------------------------------------------- the other languages
 
 CN = Table("zh-cn")
@@ -755,7 +783,7 @@ def load_data(f):
 
 T["zh"]["site"], T["zh"]["footer"] = "網站", "頁尾"
 T["en"]["site"], T["en"]["footer"] = "Site", "Footer"
-for _d in (T, SUPPORT, FAQ, PRIVACY, CLS_T, STORY_T, ITM_T, QST_T):
+for _d in (T, SUPPORT, FAQ, PRIVACY, CLS_T, STORY_T, ITM_T, QST_T, LINK_T):
     _d["zh-cn"] = _conv(_d["zh"])
 T["zh-cn"]["lang"] = "zh-Hans"
 T["zh-cn"]["logo"] = "../assets/logo_zh.png"
@@ -789,6 +817,7 @@ def main():
             "classes.html": classes_page(lang),
             "items.html": items_page(lang),
             "quests.html": quests_page(lang),
+            "multiplayer.html": link_page(lang),
             "story.html": story_page(lang),
             "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
             "faq.html": plain(lang, "faq.html", FAQ[lang][0], "", FAQ[lang][1], True),
