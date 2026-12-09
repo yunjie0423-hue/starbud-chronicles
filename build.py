@@ -217,9 +217,14 @@ def bar(t, lang, depth, page):
         if href.startswith("#") and page != "index.html":
             href = "index.html" + href
         links.append('<a href="%s">%s</a>' % (href, e(label)))
-    links.append(lang_menu(lang, depth, page))
+    # on a phone the page links fold into one 「選單」 button (no script: a <details>), next to the language menu
+    menu = '<details class="menu"><summary>%s</summary><div>%s</div></details>' % (MENU_WORD[lang], "".join(links))
     return ('<header class="bar"><a class="home" href="%s"><img src="%sassets/favicon.png" alt="" width="40" height="40"><span>%s</span></a>'
-            '<nav aria-label="%s">%s</nav></header>') % ("index.html" if page != "index.html" else "#top", up, e(t["home"]), t.get("site", "Site"), "".join(links))
+            '<nav aria-label="%s"><span class="links">%s</span>%s%s</nav></header>') % (
+        "index.html" if page != "index.html" else "#top", up, e(t["home"]), t.get("site", "Site"), "".join(links), menu, lang_menu(lang, depth, page))
+
+
+MENU_WORD = {"zh": "選單", "zh-cn": "菜单", "en": "Menu", "ja": "メニュー", "ko": "메뉴"}
 
 
 def lang_href(lang, to, page):
