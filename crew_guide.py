@@ -1,0 +1,208 @@
+"""星靈打工 / The gathering crew: the text of crew.html in each language (zh-cn is converted from zh).
+
+Same shape as link_guide.py: a lede, a block of cards (here the five jobs), then sections of
+(id, heading, intro, steps, pictures); a picture is (file in assets/crew/<lang>/, caption).
+"""
+
+CREW_T = {
+    "zh": {
+        "nav": "星靈打工",
+        "title": "星靈打工：星靈採集隊",
+        "desc": "星芽の物語的星靈採集隊怎麼玩：寄放在牧場的星靈會去釣魚、挖礦、伐木、採藥和種藥，關掉遊戲也會繼續工作，最多 8 小時。找牧場隊長米卡派工、收成果，附遊戲畫面。",
+        "lede": "寄放在牧場的星靈不用閒著。讓牠們加入「星靈採集隊」，去島上釣魚、挖礦、伐木、採藥，或在牧場的藥草田種藥。帶回來的素材會放在牠們的箱子裡，等你回牧場收。關掉遊戲時大家也會繼續工作，最多 8 小時。",
+        "ways_h": "五種工作",
+        "ways": [("釣魚", "專長：水屬性", "去島上釣魚和貝類，偶爾釣到稀有魚。"),
+                 ("挖礦", "專長：土屬性", "敲石頭帶回礦石，鍛造用得到。"),
+                 ("伐木", "專長：木屬性", "砍樹帶回木材，做家具和裝備用得到。"),
+                 ("採藥", "專長：光屬性", "免費到島上採，帶回那座島的藥草。"),
+                 ("種藥", "專長：木屬性", "在牧場的藥草田種：拿 1 顆藥草當種子，收成 3 顆同一種，用來量產想要的藥草。")],
+        "sections": [
+            ("what", "牧場變熱鬧了", "牧場上有釣魚碼頭、礦場、伐木區和藥草田。出去工作的星靈會待在自己的工作區，頭上寫著去了哪座島；休息中的星靈在中間的草地上走來走去。", [
+                "先在「星靈小屋」把星靈寄放到牧場，寄放的星靈才能加入採集隊。",
+                "採集隊一開始最多 3 隻。到王城的星靈用品店買「工具棚」和「釣魚台」放進牧場，各多 1 隻，最多 5 隻。",
+                "上學中的星靈不能同時去打工。"],
+             [("01_ranch.webp", "牧場隊長米卡、工作區和休息的星靈"), ("03_dock.webp", "去夏島釣魚中的星靈站在釣魚碼頭")]),
+            ("mika", "找牧場隊長米卡", "第一次跟米卡說話，她會介紹採集隊。之後找她就能派工和收成果。", [
+                "「看看採集隊」：打開採集隊的頁面，看誰在做什麼、箱子裝了多少。",
+                "「收取成果」：把大家箱子裡的素材一次收進背包。",
+                "「交給我安排」：米卡會把休息中的星靈派去做牠最擅長的工作，去最遠的島。",
+                "「採集隊是什麼？」：再聽一次說明。"],
+             [("04_mika.webp", "第一次見到米卡"), ("09_full.webp", "箱子快滿時，米卡會提醒你")]),
+            ("send", "自己派星靈去打工", "也可以在「牧場管理 › 星靈採集隊」自己挑工作和島。", [
+                "在休息的星靈旁按「派去採集」。",
+                "選工作：星靈擅長的工作排在最前面，標著「★專長，快一半」。",
+                "選島：越後面的島，帶回的素材越好；路線開通的島才能去。選「種藥」時改成選種子。",
+                "工作中的星靈可以「換工作」、「換島」（種藥是「換種子」），或「叫回來」，叫回來時箱子裡的東西會一起交給你。"],
+             [("05_crew_page.webp", "星靈採集隊頁面：誰在哪裡做什麼"), ("06_job_pick.webp", "選工作，專長的排最前面"), ("07_isle_pick.webp", "選要去哪座島")]),
+            ("zones", "走到工作區也能派工", "走到釣魚碼頭、礦場、伐木區或藥草田旁邊，會出現「派工」按鈕。", [
+                "按下去會告訴你誰在這裡工作、箱子裡有幾個素材。",
+                "可以直接派星靈來做這份工作，擅長的排在最前面。",
+                "藥草田可以選「在這裡種藥（用種子量產）」或「派去島上採藥（免費）」。",
+                "有人種藥時，藥草田的作物會慢慢長大，長滿就代表可以收了。"],
+             [("02_field.webp", "藥草田：有人種藥時作物會長大"), ("08_zone.webp", "走到藥草田，按「派工」")]),
+            ("collect", "收成果", "", [
+                "每隻星靈每 10 分鐘帶回 1 個素材，做專長的工作快一半。",
+                "每隻的箱子最多裝 20 個，滿了就會停下來等你收。",
+                "進牧場時如果箱子裡有東西，米卡會提醒你來收。",
+                "關掉遊戲時大家也會繼續工作，最多算 8 小時。"],
+             [("10_collect.webp", "一次全部收進背包"), ("11_auto.webp", "「交給我安排」：米卡幫你派工")]),
+            ("tips", "小提醒", "", [
+                "想做藥水卻缺藥草：派光屬性的星靈去採藥，或用種藥量產缺的那一種。",
+                "鍛造缺礦石或木材：派土屬性去挖礦、木屬性去伐木。",
+                "睡前把箱子收乾淨，讓大家整晚打工，起床再來收。",
+                "種藥每次用掉 1 顆種子，背包裡的種子用完就會停。"],
+             []),
+        ],
+        "top": "回到上面",
+    },
+    "en": {
+        "nav": "Gathering crew",
+        "title": "The gathering crew",
+        "desc": "How the gathering crew works in Starbud Chronicles: spirits staying at the ranch go fishing, mining, logging, picking and farming herbs, and keep working while the game is closed, up to 8 hours. Talk to Mika at the ranch to send them out and collect, with pictures from the game.",
+        "lede": "Spirits staying at the ranch don't have to sit around. Put them in the gathering crew and they go fishing, mining, logging and picking herbs on the isles, or farm herbs in the ranch's herb field. What they find waits in their boxes until you come back. They keep working while the game is closed, for up to 8 hours.",
+        "ways_h": "Five jobs",
+        "ways": [("Fishing", "Best at it: Water", "Fish and shells from the isles, sometimes a rare fish."),
+                 ("Mining", "Best at it: Earth", "Ore from the rocks, for smithing."),
+                 ("Logging", "Best at it: Wood", "Wood from the trees, for furniture and gear."),
+                 ("Herb picking", "Best at it: Light", "Free: herbs from the isle it is sent to."),
+                 ("Herb farming", "Best at it: Wood", "In the ranch's herb field: one herb as seed grows into three of the same, to make more of the herb you need.")],
+        "sections": [
+            ("what", "A busy ranch", "The ranch has a fishing dock, a quarry, a wood lot and a herb field. Spirits at work stand at their job's place with the isle they went to over their heads; the ones resting wander the meadow in the middle.", [
+                "Leave spirits at the ranch first, at the Spirit House. Only spirits staying at the ranch can join the crew.",
+                "The crew starts with room for 3. A Tool Shed and a Fishing Dock from the spirit shop in the capital, placed at the ranch, add one each: up to 5.",
+                "A spirit at school can't go out gathering at the same time."],
+             [("01_ranch.webp", "Mika, the work places and the spirits resting"), ("03_dock.webp", "A spirit fishing on Summer Isle, at the fishing dock")]),
+            ("mika", "Talk to Mika, the crew leader", "The first time, Mika tells you about the crew. After that she sends spirits out and hands over what they bring back.", [
+                "“See the crew”: who is doing what, and how full each box is.",
+                "“Collect finds”: everything in every box goes into your bag at once.",
+                "“Leave it to me”: Mika sends every resting spirit to the job it is best at, on the farthest isle open.",
+                "“What is the crew?”: hear it again."],
+             [("04_mika.webp", "Meeting Mika"), ("09_full.webp", "Mika says when the boxes are nearly full")]),
+            ("send", "Send spirits yourself", "You can also choose the job and the isle in Ranch Board › Gathering crew.", [
+                "Press “Send to gather” next to a resting spirit.",
+                "Pick the job: the ones it is good at come first, marked “★ Specialty, 1.5× faster”.",
+                "Pick the isle: later isles bring back better finds; only isles whose route is open can be chosen. For herb farming you pick the seed instead.",
+                "A spirit at work can change job, change isle (change seed when farming), or be called back; what is in its box comes back with it."],
+             [("05_crew_page.webp", "The crew page: who works where"), ("06_job_pick.webp", "Picking the job, specialties first"), ("07_isle_pick.webp", "Picking the isle")]),
+            ("zones", "Walk up to a work place", "Next to the fishing dock, the quarry, the wood lot or the herb field, an Assign button appears.", [
+                "It tells you who works there and how many finds are in the boxes.",
+                "Send a spirit to that job right there; the ones good at it come first.",
+                "At the herb field: “Farm herbs here (seed makes more)” or “Send to pick herbs on an isle (free)”.",
+                "While someone farms, the crop in the herb field grows; a full field means there is a harvest to collect."],
+             [("02_field.webp", "The herb field: the crop grows while someone farms"), ("08_zone.webp", "At the herb field, press Assign")]),
+            ("collect", "Collecting", "", [
+                "Each spirit brings back 1 find every 10 minutes, half again as fast at a job it is good at.",
+                "A box holds up to 20; when it is full the spirit waits for you.",
+                "Arriving at the ranch with finds waiting, Mika reminds you.",
+                "They keep working while the game is closed, counted up to 8 hours."],
+             [("10_collect.webp", "Everything into the bag at once"), ("11_auto.webp", "“Leave it to me”: Mika sends them out")]),
+            ("tips", "Tips", "", [
+                "Short of herbs for potions: send a Light spirit to pick herbs, or farm more of the one you need.",
+                "Short of ore or wood for smithing: Earth spirits mine, Wood spirits log.",
+                "Empty the boxes before bed and let the crew work all night.",
+                "Farming uses 1 seed each time; it stops when the seeds in your bag run out."],
+             []),
+        ],
+        "top": "Back to top",
+    },
+    "ja": {
+        "nav": "星霊のおしごと",
+        "title": "星霊のおしごと：星霊採集隊",
+        "desc": "星芽の物語の星霊採集隊の遊び方。牧場に預けた星霊が釣り・採掘・木こり・薬草摘み・薬草栽培に出かけ、ゲームを閉じている間も最大 8 時間働きます。牧場の隊長ミカに話しかけて仕事を頼み、成果を受け取る方法をゲーム画面つきで紹介します。",
+        "lede": "牧場に預けた星霊は、ただ休んでいるだけではありません。「星霊採集隊」に入れると、島へ釣り・採掘・木こり・薬草摘みに出かけたり、牧場の薬草畑で薬草を育てたりします。持ち帰った素材は箱に入れて、あなたが牧場に戻るまで待っています。ゲームを閉じている間も最大 8 時間働きます。",
+        "ways_h": "5 つの仕事",
+        "ways": [("釣り", "得意：水属性", "島で魚や貝を釣ってきます。たまに珍しい魚も。"),
+                 ("採掘", "得意：土属性", "岩を砕いて鉱石を持ち帰ります。鍛冶に使えます。"),
+                 ("木こり", "得意：木属性", "木を切って木材を持ち帰ります。家具や装備に使えます。"),
+                 ("薬草摘み", "得意：光属性", "無料で島へ行き、その島の薬草を持ち帰ります。"),
+                 ("薬草栽培", "得意：木属性", "牧場の薬草畑で育てます。薬草 1 つを種にして同じものを 3 つ収穫。欲しい薬草を増やせます。")],
+        "sections": [
+            ("what", "にぎやかになった牧場", "牧場には釣り桟橋、採掘場、木こり場、薬草畑があります。仕事中の星霊は自分の仕事場にいて、頭の上に行き先の島が出ます。休んでいる星霊は真ん中の草地を歩き回ります。", [
+                "まず「星霊の小屋」で星霊を牧場に預けましょう。預けた星霊だけが採集隊に入れます。",
+                "採集隊は最初 3 匹まで。王都の星霊用品店で「道具小屋」と「釣り台」を買って牧場に置くと 1 匹ずつ増え、最大 5 匹になります。",
+                "学校に通っている星霊は、同時におしごとには行けません。"],
+             [("01_ranch.webp", "隊長ミカ、仕事場、休んでいる星霊"), ("03_dock.webp", "夏の島で釣り中の星霊は釣り桟橋に")]),
+            ("mika", "牧場の隊長ミカに話しかける", "初めて話しかけると、ミカが採集隊について教えてくれます。その後は仕事を頼んだり、成果を受け取ったりできます。", [
+                "「採集隊を見る」：誰が何をしていて、箱にどれだけ入っているかがわかります。",
+                "「成果を受け取る」：みんなの箱の素材をまとめてバッグへ。",
+                "「おまかせする」：休んでいる星霊を、それぞれ一番得意な仕事に、一番遠い島へ送り出してくれます。",
+                "「採集隊って何？」：説明をもう一度聞けます。"],
+             [("04_mika.webp", "ミカとの出会い"), ("09_full.webp", "箱がいっぱいになりそうだとミカが教えてくれます")]),
+            ("send", "自分で星霊を送り出す", "「牧場管理 › 星霊採集隊」から、仕事と島を自分で選ぶこともできます。", [
+                "休んでいる星霊の横の「採集に出す」を押します。",
+                "仕事を選ぶ：得意な仕事が一番上に「★得意、1.5倍速」と表示されます。",
+                "島を選ぶ：後の島ほどいい素材が取れます。航路が開いた島だけ選べます。薬草栽培なら種を選びます。",
+                "仕事中の星霊は「仕事を変える」「島を変える」（栽培なら「種を変える」）「呼び戻す」ができます。呼び戻すと箱の中身も一緒に受け取れます。"],
+             [("05_crew_page.webp", "星霊採集隊の画面：誰がどこで何をしているか"), ("06_job_pick.webp", "仕事を選ぶ。得意な仕事が先頭に"), ("07_isle_pick.webp", "行き先の島を選ぶ")]),
+            ("zones", "仕事場に行っても頼めます", "釣り桟橋、採掘場、木こり場、薬草畑のそばに行くと「仕事」ボタンが出ます。", [
+                "押すと、そこで誰が働いていて、箱に素材がいくつあるかがわかります。",
+                "その場で星霊にその仕事を頼めます。得意な星霊が先頭です。",
+                "薬草畑では「ここで薬草を育てる（種で増やす）」か「島へ薬草摘みに行かせる（無料）」を選べます。",
+                "誰かが栽培していると薬草畑の作物が育ち、育ちきったら収穫できる合図です。"],
+             [("02_field.webp", "薬草畑：栽培中は作物が育ちます"), ("08_zone.webp", "薬草畑で「仕事」を押す")]),
+            ("collect", "成果を受け取る", "", [
+                "星霊は 1 匹につき 10 分ごとに素材を 1 個持ち帰ります。得意な仕事なら 1.5 倍速。",
+                "箱は 1 匹 20 個まで。いっぱいになると受け取るまで待っています。",
+                "牧場に入ったとき箱に素材があれば、ミカが知らせてくれます。",
+                "ゲームを閉じている間も、最大 8 時間分働きます。"],
+             [("10_collect.webp", "まとめてバッグへ"), ("11_auto.webp", "「おまかせする」：ミカが仕事を割り振り")]),
+            ("tips", "ちょっとしたコツ", "", [
+                "薬を作りたいのに薬草が足りない：光属性の星霊を薬草摘みに出すか、足りない薬草を栽培で増やしましょう。",
+                "鍛冶で鉱石や木材が足りない：土属性は採掘、木属性は木こりへ。",
+                "寝る前に箱を空にしておけば、ひと晩しっかり働いてくれます。",
+                "薬草栽培は毎回種を 1 つ使います。バッグの種がなくなると止まります。"],
+             []),
+        ],
+        "top": "上へ戻る",
+    },
+    "ko": {
+        "nav": "성령 아르바이트",
+        "title": "성령 아르바이트: 별령 채집대",
+        "desc": "별싹 이야기의 별령 채집대 사용법. 목장에 맡긴 성령이 낚시, 채굴, 벌목, 약초 채집, 약초 재배를 하러 나가고, 게임을 끈 동안에도 최대 8시간 일합니다. 목장 대장 미카에게 말을 걸어 일을 맡기고 성과를 받는 방법을 게임 화면과 함께 소개합니다.",
+        "lede": "목장에 맡긴 성령은 그냥 쉬기만 하지 않습니다. 「별령 채집대」에 넣으면 섬으로 낚시, 채굴, 벌목, 약초 채집을 나가거나 목장의 약초 농장에서 약초를 키웁니다. 가져온 소재는 상자에 담아 두고 당신이 목장에 돌아올 때까지 기다립니다. 게임을 끈 동안에도 최대 8시간 일합니다.",
+        "ways_h": "다섯 가지 일",
+        "ways": [("낚시", "특기: 물 속성", "섬에서 물고기와 조개를 낚아 옵니다. 가끔 희귀한 물고기도."),
+                 ("채굴", "특기: 땅 속성", "바위를 깨서 광석을 가져옵니다. 대장일에 씁니다."),
+                 ("벌목", "특기: 나무 속성", "나무를 베어 목재를 가져옵니다. 가구와 장비에 씁니다."),
+                 ("약초 채집", "특기: 빛 속성", "무료로 섬에 가서 그 섬의 약초를 가져옵니다."),
+                 ("약초 재배", "특기: 나무 속성", "목장의 약초 농장에서 키웁니다. 약초 1개를 씨앗으로 같은 약초 3개를 수확해, 원하는 약초를 늘릴 수 있습니다.")],
+        "sections": [
+            ("what", "북적이는 목장", "목장에는 낚시 부두, 채굴장, 벌목장, 약초 농장이 있습니다. 일하는 성령은 자기 일터에 있고 머리 위에 간 섬이 표시됩니다. 쉬는 성령은 가운데 풀밭을 돌아다닙니다.", [
+                "먼저 「성령 오두막」에서 성령을 목장에 맡기세요. 맡긴 성령만 채집대에 들어갈 수 있습니다.",
+                "채집대는 처음에 3마리까지입니다. 왕성의 성령 용품점에서 「공구 창고」와 「낚시터」를 사서 목장에 두면 한 마리씩 늘어 최대 5마리가 됩니다.",
+                "학교에 다니는 성령은 동시에 아르바이트를 할 수 없습니다."],
+             [("01_ranch.webp", "대장 미카, 일터, 쉬는 성령들"), ("03_dock.webp", "여름 섬에서 낚시 중인 성령은 낚시 부두에")]),
+            ("mika", "목장 대장 미카에게 말 걸기", "처음 말을 걸면 미카가 채집대를 소개해 줍니다. 그다음부터는 일을 맡기고 성과를 받을 수 있습니다.", [
+                "「채집대 보기」: 누가 무엇을 하고 있는지, 상자가 얼마나 찼는지 볼 수 있습니다.",
+                "「성과 받기」: 모두의 상자에 든 소재를 한 번에 가방으로.",
+                "「맡길게」: 쉬는 성령을 각자 가장 잘하는 일로, 가장 먼 섬에 보내 줍니다.",
+                "「채집대가 뭐야?」: 설명을 다시 들을 수 있습니다."],
+             [("04_mika.webp", "미카와의 첫 만남"), ("09_full.webp", "상자가 거의 차면 미카가 알려 줍니다")]),
+            ("send", "직접 성령 보내기", "「목장 관리 › 별령 채집대」에서 일과 섬을 직접 고를 수도 있습니다.", [
+                "쉬는 성령 옆의 「채집 보내기」를 누릅니다.",
+                "일 고르기: 잘하는 일이 맨 위에 「★ 특기, 1.5배 빠름」으로 표시됩니다.",
+                "섬 고르기: 뒤쪽 섬일수록 좋은 소재가 나옵니다. 항로가 열린 섬만 고를 수 있습니다. 약초 재배는 씨앗을 고릅니다.",
+                "일하는 성령은 「일 바꾸기」, 「섬 바꾸기」(재배는 「씨앗 바꾸기」), 「불러오기」를 할 수 있습니다. 불러오면 상자 안의 소재도 함께 받습니다."],
+             [("05_crew_page.webp", "별령 채집대 화면: 누가 어디서 무엇을"), ("06_job_pick.webp", "일 고르기, 특기가 맨 앞"), ("07_isle_pick.webp", "갈 섬 고르기")]),
+            ("zones", "일터에 가서 맡기기", "낚시 부두, 채굴장, 벌목장, 약초 농장 옆에 가면 「배치」 버튼이 나옵니다.", [
+                "누르면 누가 여기서 일하고 상자에 소재가 몇 개 있는지 알려 줍니다.",
+                "그 자리에서 성령에게 그 일을 맡길 수 있습니다. 잘하는 성령이 맨 앞입니다.",
+                "약초 농장에서는 「여기서 약초 키우기(씨앗으로 늘리기)」와 「섬으로 약초 캐러 보내기(무료)」 중에서 고릅니다.",
+                "누군가 재배 중이면 약초 농장의 작물이 자라고, 다 자라면 수확할 때라는 뜻입니다."],
+             [("02_field.webp", "약초 농장: 재배 중에는 작물이 자랍니다"), ("08_zone.webp", "약초 농장에서 「배치」")]),
+            ("collect", "성과 받기", "", [
+                "성령은 한 마리당 10분마다 소재를 1개 가져옵니다. 특기 일은 1.5배 빠릅니다.",
+                "상자는 한 마리당 20개까지. 가득 차면 받을 때까지 기다립니다.",
+                "목장에 들어왔을 때 상자에 소재가 있으면 미카가 알려 줍니다.",
+                "게임을 끈 동안에도 최대 8시간만큼 일합니다."],
+             [("10_collect.webp", "한 번에 가방으로"), ("11_auto.webp", "「맡길게」: 미카가 알아서 배치")]),
+            ("tips", "작은 팁", "", [
+                "물약을 만들려는데 약초가 모자라면: 빛 속성 성령을 약초 채집에 보내거나, 모자란 약초를 재배로 늘리세요.",
+                "대장일에 광석이나 목재가 모자라면: 땅 속성은 채굴, 나무 속성은 벌목으로.",
+                "자기 전에 상자를 비워 두면 밤새 일해 줍니다.",
+                "약초 재배는 매번 씨앗을 1개 씁니다. 가방의 씨앗이 다 떨어지면 멈춥니다."],
+             []),
+        ],
+        "top": "위로",
+    },
+}
