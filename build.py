@@ -58,7 +58,7 @@ T = {
         "album_h": "再多看幾張", "prev": "上一張", "next": "下一張",
         "album": [("shot-capital.jpg", "星光王城的市集，路上都是別的旅人"), ("shot-battle.jpg", "技能命中的那一下"), ("shot-ranch.jpg", "自己的牧場"), ("shot-village.jpg", "晨露村，米露和奧托村長都住在這裡"), ("shot-starter.jpg", "第一位夥伴，三選一"), ("shot-dex.jpg", "星靈圖鑑")],
         "rest_h": "還有這些",
-        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 40 個 Game Center 成就", "一次買斷：沒有廣告，沒有 App 內購買", "繁體中文、简体中文、English、日本語、한국어，五種語言都有配音", "先在 iPhone 與 iPad 推出（iOS 16 以上），Android 和電腦版（Steam）準備中"],
+        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 45 個 Game Center 成就", "一次買斷：沒有廣告，沒有 App 內購買", "繁體中文、简体中文、English、日本語、한국어，五種語言都有配音", "先在 iPhone 與 iPad 推出（iOS 16 以上），Android 和電腦版（Steam）準備中"],
         "foot_nav": [("faq.html", "遊戲問答"), ("support.html", "支援與常見問題"), ("privacy.html", "隱私權政策")],
         "foot": "© 2026 星芽の物語製作團隊", "foot_small": "畫面為開發中版本，上架時可能有些不同。",
     },
@@ -83,7 +83,7 @@ T = {
         "album_h": "A few more", "prev": "Previous", "next": "Next",
         "album": [("shot-capital.jpg", "The market in Starlight Capital, with other travellers on the road"), ("shot-battle.jpg", "A skill landing"), ("shot-ranch.jpg", "Your own ranch"), ("shot-village.jpg", "Morningdew Village, home of Miru and Mayor Otto"), ("shot-starter.jpg", "Your first partner, one of three"), ("shot-dex.jpg", "The spirit dex")],
         "rest_h": "And also",
-        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 40 Game Center achievements", "Pay once: no ads, no in-app purchases", "Five languages, all voiced: Traditional and Simplified Chinese, English, Japanese and Korean", "iPhone and iPad first (iOS 16 or later); Android and a computer version on Steam are on the way"],
+        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 45 Game Center achievements", "Pay once: no ads, no in-app purchases", "Five languages, all voiced: Traditional and Simplified Chinese, English, Japanese and Korean", "iPhone and iPad first (iOS 16 or later); Android and a computer version on Steam are on the way"],
         "foot_nav": [("faq.html", "Game questions"), ("support.html", "Support and questions"), ("privacy.html", "Privacy policy")],
         "foot": "© 2026 The Starbud Chronicles team", "foot_small": "Pictures are from a build in development and may differ at release.",
     },
@@ -788,6 +788,135 @@ def crew_page(lang):
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------- guide pages (December 2026: guides.py)
+
+from guides import DEX_T, WORLD_T, RAISE_T, LIFE_T, FAQ_MORE, NAV_MORE
+
+ISLE_IDS = ["central", "spring", "summer", "autumn", "winter", "lost", "sun", "moon"]
+EL_IDS = ["fire", "water", "wood", "earth", "metal", "light", "dark"]
+
+
+def _title(t, k, lang):
+    return ("%s | %s" if west(lang) else "%s｜%s") % (k["title"], t["home"])
+
+
+def spirits_page(lang):
+    t, k = T[lang], DEX_T[lang]
+    li = LI[lang]
+    depth = depth_of(lang)
+    up = "../" * depth
+    with open(os.path.join(ROOT, "spirits_data.json"), encoding="utf-8") as f:
+        d = load_data(f)
+    with open(os.path.join(ROOT, "world_data.json"), encoding="utf-8") as f:
+        w = load_data(f)
+    isle_name = {i["id"]: i["name"][li] for i in w["isles"]}
+    c = d["counts"]
+    out = [head(t, lang, _title(t, k, lang), k["desc"], depth, "spirits.html"), '<body class="page classes dex">', bar(t, lang, depth, "spirits.html"),
+           '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"] % (c["guide"], c["rare"], c["hidden"])))]
+    el_name = {}
+    for sp in d["spirits"]:
+        el_name[sp["el"]] = sp["element"][li]
+    btn = lambda f, label, on="": '<button type="button" data-f="%s"%s>%s</button>' % (f, ' aria-pressed="true"' if on else ' aria-pressed="false"', e(label))
+    out.append('<div class="filters" role="group"><div><b>%s</b>%s%s</div><div><b>%s</b>%s%s</div><p class="count" aria-live="polite" data-tpl="%s"></p></div>' % (
+        e(k["isle"]), btn("all", k["all"], 1), "".join(btn("isle:" + i, isle_name[i]) for i in ISLE_IDS),
+        e(k["element"]), btn("el:all", k["all"], 1) + btn("el:rare", k["rare"]), "".join(btn("el:" + x, el_name.get(x, x)) for x in EL_IDS), e(k["count"])))
+    cards = []
+    sep = " · " if west(lang) else "・"
+    for sp in d["spirits"]:
+        isles = list(sp["isles"]) + [a[1] for a in sp["ambush"]]
+        tags = ['<span class="el %s">%s</span>' % (sp["el"], e(sp["element"][li])), '<span>%s</span>' % e(k["roles"][sp["role"]])]
+        if sp["rare"]:
+            tags.append('<span class="rare">%s</span>' % e(k["rare"]))
+        if sp["ride"]:
+            tags.append('<span>%s</span>' % e(k["ride"]))
+        lines = []
+        for pl in sp["places"]:
+            lines.append("<li>%s%s%s　%s</li>" % (e(pl["isle"][li]), sep, e(pl["map"][li]), e(k["wild"] % pl["lv"])))
+        for kind, _rg, nm in sp["ambush"]:
+            lines.append("<li>%s</li>" % e(k[kind] % nm[li]))
+        if sp["starter"]:
+            lines.append("<li>%s</li>" % e(k["starter"]))
+        if not lines:
+            lines.append("<li>%s</li>" % e(k["from"] % sp["from"][li] if sp["from"] else k["evolve_only"]))
+        elif sp["from"]:
+            lines.append("<li>%s</li>" % e(k["from"] % sp["from"][li]))
+        evo = ""
+        if sp["evo"]:
+            v = sp["evo"]
+            extra = [k["bond"] % v["bond"]] if v["bond"] else []
+            if v["item"]:
+                extra.append(k["item"] % v["item"][li])
+            evo = k["evo"].format(lv=v["lv"], to=v["to"][li]) + (("（%s）" if not west(lang) else " (%s)") % ("、".join(extra) if not west(lang) else ", ".join(extra)) if extra else "")
+        elif sp["prime"]:
+            evo = k["prime"].format(lv=sp["prime"]["lv"], to=sp["prime"]["name"][li])
+        pic = '<img src="%sassets/spirits/%s.webp" alt="" width="96" height="96" loading="lazy">' % (up, sp["id"]) if sp["pic"] else ""
+        cards.append('<article class="sp" id="%s" data-isle="%s" data-el="%s%s">%s<div><p class="no">No.%03d</p><h3>%s</h3><p class="tags">%s</p><ul class="where">%s</ul>%s</div></article>' % (
+            sp["id"], " ".join(sorted(set(isles))), sp["el"], " rare" if sp["rare"] else "", pic, sp["no"], e(sp["name"][li]), "".join(tags), "".join(lines),
+            '<p class="evo">%s</p>' % e(evo) if evo else ""))
+    out.append('<div class="sp-grid">%s</div>' % "".join(cards))
+    out.append('<section class="cls" id="hidden"><h2>%s</h2><p>%s</p><div class="sp-grid small">%s</div></section>' % (
+        e(k["hidden_h"]), e(k["hidden_p"] % c["hidden"]), "".join('<article class="sp q"><span>？</span><div><h3>？？？</h3></div></article>' for _ in range(c["hidden"]))))
+    out.append('<section class="cls" id="house"><h2>%s</h2><p>%s</p><ul class="pics">%s</ul></section>' % (
+        e(k["house_h"]), e(k["house_p"] % c["house"]), "".join('<li><img src="%sassets/spirits/%s.webp" alt="" width="96" height="96" loading="lazy"><span>%s</span></li>' % (
+            up, h["id"], e(h["name"][li])) for h in d["house"] if h["pic"])))
+    out.append("""<script>
+(function(){var g=document.querySelector('.sp-grid'),cards=[].slice.call(g.querySelectorAll('.sp')),c=document.querySelector('.filters .count'),isle='all',el='all';
+function show(){var n=0;cards.forEach(function(a){var ok=(isle==='all'||(' '+a.dataset.isle+' ').indexOf(' '+isle+' ')>=0)&&(el==='all'||(' '+a.dataset.el+' ').indexOf(' '+el+' ')>=0);a.hidden=!ok;if(ok)n++;});c.textContent=c.dataset.tpl.replace('%s',n);}
+[].forEach.call(document.querySelectorAll('.filters button'),function(b){b.addEventListener('click',function(){var f=b.dataset.f,grp=b.parentNode;
+if(f.indexOf('el:')===0){el=f.slice(3);}else{isle=f==='all'?'all':f.slice(5);}
+[].forEach.call(grp.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});show();});});show();})();
+</script>""")
+    out.append("</div></main>")
+    out.append(foot(t, lang, depth, "spirits.html"))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
+def world_page(lang):
+    t, k = T[lang], WORLD_T[lang]
+    li = LI[lang]
+    depth = depth_of(lang)
+    up = "../" * depth
+    with open(os.path.join(ROOT, "world_data.json"), encoding="utf-8") as f:
+        d = load_data(f)
+    out = [head(t, lang, _title(t, k, lang), k["desc"], depth, "world.html"), '<body class="page classes world">', bar(t, lang, depth, "world.html"),
+           '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"]))]
+    pic = "%sassets/world/world_%s.webp" % (up, lang)
+    out.append('<figure class="chart"><a href="%s"><img src="%s" alt="%s" width="1600" height="900"></a><figcaption><a href="%s">%s</a></figcaption></figure>' % (
+        pic, pic, e(k["title"]), pic, e(k["big"])))
+    out.append('<nav class="toc" aria-label="%s"><ul>%s</ul></nav>' % (e(k["title"]), "".join('<li><a href="#%s">%s</a></li>' % (i["id"], e(i["name"][li])) for i in d["isles"])))
+    for isle in d["isles"]:
+        rows = []
+        for pl in isle["places"]:
+            boss = k["boss"] % (pl["boss"][li], pl["boss_lv"]) if pl["boss"] else ""
+            rooms = ('<small>%s</small>' % e(k["rooms"] % ("、" if not west(lang) else ", ").join(r[li] for r in pl["rooms"]))) if pl["rooms"] else ""
+            rows.append('<tr><th scope="row">%s%s</th><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+                e(pl["name"][li]), rooms, e(k["kinds"][pl["kind"]]), e(("Lv." + pl["lv"]) if pl["lv"] else "—"), e(boss or "—")))
+        later = '<p class="note">%s</p>' % e(k["later"]) if isle["id"] in ("sun", "moon") else ""
+        out.append('<section class="cls" id="%s"><h2>%s</h2>%s<div class="scroll"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div><p class="back"><a href="#list">%s</a></p></section>' % (
+            isle["id"], e(isle["name"][li]), later, "".join("<th>%s</th>" % e(x) for x in k["cols"]), "".join(rows), e(k["top"])))
+    out.append("</div></main>")
+    out.append(foot(t, lang, depth, "world.html"))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
+def text_page(lang, page, k):
+    """A guide written as sections of paragraphs (raising spirits, life and crafting)."""
+    t = T[lang]
+    depth = depth_of(lang)
+    out = [head(t, lang, _title(t, k, lang), k["desc"], depth, page), '<body class="page classes guide-text">', bar(t, lang, depth, page),
+           '<main><div class="wrap"><h1 id="list">%s</h1><p class="lede">%s</p>' % (e(k["title"]), e(k["lede"]))]
+    out.append('<nav class="toc" aria-label="%s"><ul>%s</ul></nav>' % (e(k["title"]), "".join('<li><a href="#%s">%s</a></li>' % (sid, e(h)) for sid, h, _ in k["sections"])))
+    for sid, h, paras in k["sections"]:
+        out.append('<section class="cls" id="%s"><h2>%s</h2>%s<p class="back"><a href="#list">%s</a></p></section>' % (
+            sid, e(h), "".join("<p>%s</p>" % e(x) for x in paras), e(k["top"])))
+    out.append("</div></main>")
+    out.append(foot(t, lang, depth, page))
+    out.append("</body>\n</html>\n")
+    return "\n".join(out)
+
+
 # ---------------------------------------------------------------- the other languages
 
 CN = Table("zh-cn")
@@ -817,7 +946,9 @@ def load_data(f):
 
 T["zh"]["site"], T["zh"]["footer"] = "網站", "頁尾"
 T["en"]["site"], T["en"]["footer"] = "Site", "Footer"
-for _d in (T, SUPPORT, FAQ, PRIVACY, CLS_T, STORY_T, ITM_T, QST_T, LINK_T, CREW_T):
+for _l in ("zh", "en"):
+    FAQ[_l][1].extend(FAQ_MORE[_l])
+for _d in (T, SUPPORT, FAQ, PRIVACY, CLS_T, STORY_T, ITM_T, QST_T, LINK_T, CREW_T, DEX_T, WORLD_T, RAISE_T, LIFE_T, NAV_MORE):
     _d["zh-cn"] = _conv(_d["zh"])
 T["zh-cn"]["lang"] = "zh-Hans"
 T["zh-cn"]["logo"] = "../assets/logo_zh.png"
@@ -825,6 +956,15 @@ STORY_T["zh-cn"]["file"] = "story_zh.md"
 UPDATED["zh-cn"] = UPDATED["zh"]
 for _src, _dst in ((JK.T, T), (JK.SUPPORT, SUPPORT), (JK.FAQ, FAQ), (JK.PRIVACY, PRIVACY), (JK.CLS_T, CLS_T), (JK.STORY_T, STORY_T), (JK.ITM_T, ITM_T), (JK.UPDATED, UPDATED)):
     _dst.update(_src)
+for _l in ("ja", "ko"):
+    FAQ[_l] = (FAQ[_l][0], list(FAQ[_l][1]) + FAQ_MORE[_l])
+for _l in LANGS:                                   # the guide pages go into the menu: world, spirits, raising after the story; life after items
+    _nav = T[_l]["nav"]
+    _m = dict(NAV_MORE[_l])
+    _at = [h for h, _ in _nav].index("story.html") + 1
+    _nav[_at:_at] = [(h, _m[h]) for h in ("world.html", "spirits.html", "raising.html")]
+    _at = [h for h, _ in _nav].index("items.html") + 1
+    _nav[_at:_at] = [("life.html", _m["life.html"])]
 GLOSS_L = {"zh": [(g[0], g[1]) for g in GLOSS], "en": [(g[2], g[3]) for g in GLOSS], "ja": JK.GLOSS["ja"], "ko": JK.GLOSS["ko"]}
 GLOSS_L["zh-cn"] = _conv(GLOSS_L["zh"])
 
@@ -853,6 +993,10 @@ def main():
             "quests.html": quests_page(lang),
             "multiplayer.html": link_page(lang),
             "crew.html": crew_page(lang),
+            "spirits.html": spirits_page(lang),
+            "world.html": world_page(lang),
+            "raising.html": text_page(lang, "raising.html", RAISE_T[lang]),
+            "life.html": text_page(lang, "life.html", LIFE_T[lang]),
             "story.html": story_page(lang),
             "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
             "faq.html": plain(lang, "faq.html", FAQ[lang][0], "", FAQ[lang][1], True),

@@ -1,0 +1,666 @@
+{
+ "isles": [
+  {
+   "id": "central",
+   "name": [
+    "中央島",
+    "Central Isle"
+   ],
+   "places": [
+    {
+     "id": "dew_village",
+     "name": [
+      "晨露村",
+      "Morningdew Village"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": [
+      [
+       "晨露道具店",
+       "Morningdew Item Shop"
+      ],
+      [
+       "晨露武器防具店",
+       "Morningdew Arms & Armor"
+      ],
+      [
+       "晨露星靈用品店",
+       "Morningdew Spirit Supplies"
+      ],
+      [
+       "晨露食堂",
+       "Morningdew Diner"
+      ],
+      [
+       "晨露冒險公會分部",
+       "Morningdew Guild Branch"
+      ]
+     ]
+    },
+    {
+     "id": "dew_meadow",
+     "name": [
+      "晨露草原",
+      "Morningdew Meadow"
+     ],
+     "kind": "field",
+     "lv": "2–4",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "dew_forest",
+     "name": [
+      "晨露森林",
+      "Morningdew Forest"
+     ],
+     "kind": "field",
+     "lv": "4–7",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "ranch",
+     "name": [
+      "個人牧場",
+      "Your ranch"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "star_capital",
+     "name": [
+      "星光王城",
+      "Starlight Capital"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": [
+      [
+       "冒險公會",
+       "Adventurers' Guild"
+      ],
+      [
+       "王城武器防具店",
+       "Capital Arms & Armor"
+      ],
+      [
+       "王城道具店",
+       "Capital Item Shop"
+      ],
+      [
+       "王城星靈用品店",
+       "Capital Spirit Supplies"
+      ],
+      [
+       "王城食堂",
+       "Capital Diner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spring",
+   "name": [
+    "春島",
+    "Spring Isle"
+   ],
+   "places": [
+    {
+     "id": "bloom_village",
+     "name": [
+      "花語村",
+      "Bloom Village"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": [
+      [
+       "花語村武器防具店",
+       "Bloom Arms & Armor"
+      ]
+     ]
+    },
+    {
+     "id": "sprout_plain",
+     "name": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "kind": "field",
+     "lv": "6–10",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "weeping_forest",
+     "name": [
+      "哭泣森林",
+      "Weeping Forest"
+     ],
+     "kind": "field",
+     "lv": "10–14",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "root_nest",
+     "name": [
+      "根鬚巢穴",
+      "Root Nest"
+     ],
+     "kind": "dungeon",
+     "lv": "14–17",
+     "boss": [
+      "荊棘巨獸",
+      "Bramble Giant"
+     ],
+     "boss_lv": 17,
+     "rooms": []
+    },
+    {
+     "id": "bloom_temple",
+     "name": [
+      "花語神殿",
+      "Bloom Temple"
+     ],
+     "kind": "dungeon",
+     "lv": "17–20",
+     "boss": [
+      "受污染的翠冠鹿王",
+      "Corrupted Verdant Deer King"
+     ],
+     "boss_lv": 20,
+     "rooms": []
+    }
+   ]
+  },
+  {
+   "id": "summer",
+   "name": [
+    "夏島",
+    "Summer Isle"
+   ],
+   "places": [
+    {
+     "id": "oasis_market",
+     "name": [
+      "綠洲市集",
+      "Oasis Market"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "sand_sea",
+     "name": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "kind": "field",
+     "lv": "21–25",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "ancient_vault",
+     "name": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "kind": "dungeon",
+     "lv": "25–29",
+     "boss": [
+      "沙海齒輪蠍",
+      "Gear Scorpion of the Sands"
+     ],
+     "boss_lv": 29,
+     "rooms": []
+    },
+    {
+     "id": "sun_volcano",
+     "name": [
+      "炎陽火山",
+      "Sun Volcano"
+     ],
+     "kind": "field",
+     "lv": "29–33",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "forge_core",
+     "name": [
+      "熔爐核心",
+      "Forge Core"
+     ],
+     "kind": "dungeon",
+     "lv": "33–36",
+     "boss": [
+      "赤焰龍王",
+      "Crimson Dragon King"
+     ],
+     "boss_lv": 36,
+     "rooms": []
+    }
+   ]
+  },
+  {
+   "id": "autumn",
+   "name": [
+    "秋島",
+    "Autumn Isle"
+   ],
+   "places": [
+    {
+     "id": "harvest_fields",
+     "name": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "kind": "field",
+     "lv": "37–41",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "maple_village",
+     "name": [
+      "金楓村",
+      "Golden Maple Village"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": [
+      [
+       "金楓村武器防具店",
+       "Maple Arms & Armor"
+      ]
+     ]
+    },
+    {
+     "id": "cycle_clocktower",
+     "name": [
+      "循環鐘樓",
+      "The Clock Tower"
+     ],
+     "kind": "dungeon",
+     "lv": "41–45",
+     "boss": [
+      "時輪傀儡",
+      "Clockwork Puppet"
+     ],
+     "boss_lv": 45,
+     "rooms": []
+    },
+    {
+     "id": "machine_city",
+     "name": [
+      "機械城",
+      "Machine City"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": [
+      [
+       "機械城武器防具店",
+       "Machine City Arms & Armor"
+      ]
+     ]
+    },
+    {
+     "id": "wind_temple",
+     "name": [
+      "風力神殿",
+      "Wind Temple"
+     ],
+     "kind": "dungeon",
+     "lv": "49–52",
+     "boss": [
+      "金羽獅鷲",
+      "Golden Griffin"
+     ],
+     "boss_lv": 52,
+     "rooms": []
+    }
+   ]
+  },
+  {
+   "id": "winter",
+   "name": [
+    "冬島",
+    "Winter Isle"
+   ],
+   "places": [
+    {
+     "id": "polar_snowfield",
+     "name": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "kind": "field",
+     "lv": "53–57",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "snowmoon_village",
+     "name": [
+      "雪月村",
+      "Snowmoon Village"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": [
+      [
+       "雪月村武器防具店",
+       "Snowmoon Arms & Armor"
+      ]
+     ]
+    },
+    {
+     "id": "ice_bridge",
+     "name": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "kind": "field",
+     "lv": "57–61",
+     "boss": [
+      "雪原巨熊",
+      "Great Bear of the Snowfield"
+     ],
+     "boss_lv": 60,
+     "rooms": []
+    },
+    {
+     "id": "crystal_cave",
+     "name": [
+      "冰晶洞",
+      "Crystal Cave"
+     ],
+     "kind": "dungeon",
+     "lv": "61–65",
+     "boss": [
+      "極光巨像",
+      "Aurora Colossus"
+     ],
+     "boss_lv": 65,
+     "rooms": []
+    },
+    {
+     "id": "winter_palace",
+     "name": [
+      "冬宮",
+      "Winter Palace"
+     ],
+     "kind": "dungeon",
+     "lv": "65–68",
+     "boss": [
+      "冰晶白狐",
+      "Crystal White Fox"
+     ],
+     "boss_lv": 68,
+     "rooms": []
+    }
+   ]
+  },
+  {
+   "id": "lost",
+   "name": [
+    "遺忘島",
+    "Forgotten Isle"
+   ],
+   "places": [
+    {
+     "id": "broken_route",
+     "name": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "kind": "field",
+     "lv": "69–72",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "sky_ruins",
+     "name": [
+      "浮空古城",
+      "The Sky Ruins"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "spirit_prison",
+     "name": [
+      "星靈監牢",
+      "Spirit Prison"
+     ],
+     "kind": "dungeon",
+     "lv": "76–80",
+     "boss": [
+      "監牢典獄長",
+      "Warden of the Prison"
+     ],
+     "boss_lv": 80,
+     "rooms": []
+    },
+    {
+     "id": "energy_tower",
+     "name": [
+      "能量塔",
+      "Energy Tower"
+     ],
+     "kind": "dungeon",
+     "lv": "80–83",
+     "boss": [
+      "星核監督者",
+      "Star Core Overseer"
+     ],
+     "boss_lv": 83,
+     "rooms": []
+    },
+    {
+     "id": "eternal_tower",
+     "name": [
+      "永恆之塔",
+      "Tower of Eternity"
+     ],
+     "kind": "dungeon",
+     "lv": "83–85",
+     "boss": [
+      "無色星龍",
+      "Colorless Star Dragon"
+     ],
+     "boss_lv": 85,
+     "rooms": []
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "name": [
+    "旭日島",
+    "Sunrise Isle"
+   ],
+   "places": [
+    {
+     "id": "dawn_harbor",
+     "name": [
+      "曙光鎮",
+      "Dawn Town"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "sunrise_coast",
+     "name": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "kind": "field",
+     "lv": "86–88",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "corona_gorge",
+     "name": [
+      "日冕峽谷",
+      "Corona Gorge"
+     ],
+     "kind": "dungeon",
+     "lv": "88–90",
+     "boss": [
+      "日冕火鳳",
+      "Corona Phoenix"
+     ],
+     "boss_lv": 90,
+     "rooms": []
+    },
+    {
+     "id": "sundial_plateau",
+     "name": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "kind": "field",
+     "lv": "89–91",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "sun_altar",
+     "name": [
+      "太陽祭壇",
+      "Altar of the Sun"
+     ],
+     "kind": "dungeon",
+     "lv": "91–92",
+     "boss": [
+      "旭日麒麟",
+      "Sunrise Kirin"
+     ],
+     "boss_lv": 92,
+     "rooms": []
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "name": [
+    "皓月島",
+    "Bright Moon Isle"
+   ],
+   "places": [
+    {
+     "id": "moongrass_field",
+     "name": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "kind": "field",
+     "lv": "92–94",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "moonview_town",
+     "name": [
+      "望月鎮",
+      "Moonview Town"
+     ],
+     "kind": "town",
+     "lv": "",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "bamboo_maze",
+     "name": [
+      "竹影迷宮",
+      "Bamboo Shadow Maze"
+     ],
+     "kind": "dungeon",
+     "lv": "94–96",
+     "boss": [
+      "朔月精靈",
+      "New Moon Sprite"
+     ],
+     "boss_lv": 96,
+     "rooms": []
+    },
+    {
+     "id": "still_shore",
+     "name": [
+      "靜海濱",
+      "The Still Shore"
+     ],
+     "kind": "field",
+     "lv": "95–97",
+     "boss": null,
+     "boss_lv": 0,
+     "rooms": []
+    },
+    {
+     "id": "moon_palace",
+     "name": [
+      "皓月宮",
+      "Bright Moon Palace"
+     ],
+     "kind": "dungeon",
+     "lv": "97–98",
+     "boss": [
+      "皓月天馬",
+      "Bright Moon Pegasus"
+     ],
+     "boss_lv": 98,
+     "rooms": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8222 @@
+{
+ "counts": {
+  "guide": 152,
+  "hidden": 3,
+  "rare": 14,
+  "house": 5
+ },
+ "spirits": [
+  {
+   "id": "fam01_a",
+   "no": 1,
+   "name": [
+    "炎炎龍",
+    "Emberling"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "赤翼龍",
+     "Crimsonwing"
+    ],
+    "to_id": "fam01_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": true,
+   "ambush": [
+    [
+     "ambush",
+     "central",
+     [
+      "中央島",
+      "Central Isle"
+     ]
+    ],
+    [
+     "ambush",
+     "summer",
+     [
+      "夏島",
+      "Summer Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam01_b",
+   "no": 2,
+   "name": [
+    "赤翼龍",
+    "Crimsonwing"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "煌焰巨龍",
+     "Blazewyrm"
+    ],
+    "to_id": "fam01_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "炎炎龍",
+    "Emberling"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "炎陽火山",
+      "Sun Volcano"
+     ],
+     "lv": "29–33"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam01_c",
+   "no": 3,
+   "name": [
+    "煌焰巨龍",
+    "Blazewyrm"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "赤翼龍",
+    "Crimsonwing"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam02_a",
+   "no": 4,
+   "name": [
+    "泡泡龜",
+    "Bubbleturt"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "潮甲龜",
+     "Tideshell"
+    ],
+    "to_id": "fam02_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": true,
+   "ambush": []
+  },
+  {
+   "id": "fam02_b",
+   "no": 5,
+   "name": [
+    "潮甲龜",
+    "Tideshell"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "碧海巨龜",
+     "Azure Tortoise"
+    ],
+    "to_id": "fam02_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "泡泡龜",
+    "Bubbleturt"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam02_c",
+   "no": 6,
+   "name": [
+    "碧海巨龜",
+    "Azure Tortoise"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "潮甲龜",
+    "Tideshell"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam03_a",
+   "no": 7,
+   "name": [
+    "芽芽鹿",
+    "Sproutfawn"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "青葉鹿",
+     "Leafdeer"
+    ],
+    "to_id": "fam03_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露森林",
+      "Morningdew Forest"
+     ],
+     "lv": "4–7"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": true,
+   "ambush": []
+  },
+  {
+   "id": "fam03_b",
+   "no": 8,
+   "name": [
+    "青葉鹿",
+    "Leafdeer"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "森語靈鹿",
+     "Whisperwood Stag"
+    ],
+    "to_id": "fam03_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "芽芽鹿",
+    "Sproutfawn"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "spring",
+     [
+      "春島",
+      "Spring Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam03_c",
+   "no": 9,
+   "name": [
+    "森語靈鹿",
+    "Whisperwood Stag"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "青葉鹿",
+    "Leafdeer"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam04_a",
+   "no": 10,
+   "name": [
+    "草團獸",
+    "Tuftling"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "絨葉獸",
+     "Fuzzleaf"
+    ],
+    "to_id": "fam04_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露草原",
+      "Morningdew Meadow"
+     ],
+     "lv": "2–4"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam04_b",
+   "no": 11,
+   "name": [
+    "絨葉獸",
+    "Fuzzleaf"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "翠絨巨獸",
+     "Jadefur Giant"
+    ],
+    "to_id": "fam04_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "草團獸",
+    "Tuftling"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam04_c",
+   "no": 12,
+   "name": [
+    "翠絨巨獸",
+    "Jadefur Giant"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "絨葉獸",
+    "Fuzzleaf"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam05_a",
+   "no": 13,
+   "name": [
+    "菇菇仔",
+    "Shroomlet"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "花傘菇",
+     "Parasolcap"
+    ],
+    "to_id": "fam05_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露森林",
+      "Morningdew Forest"
+     ],
+     "lv": "4–7"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "花語神殿",
+      "Bloom Temple"
+     ],
+     "lv": "17–20"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam05_b",
+   "no": 14,
+   "name": [
+    "花傘菇",
+    "Parasolcap"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "森林傘王",
+     "Forest Cap King"
+    ],
+    "to_id": "fam05_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "菇菇仔",
+    "Shroomlet"
+   ],
+   "regions": [
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "花語神殿",
+      "Bloom Temple"
+     ],
+     "lv": "17–20"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam05_c",
+   "no": 15,
+   "name": [
+    "森林傘王",
+    "Forest Cap King"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "花傘菇",
+    "Parasolcap"
+   ],
+   "regions": [
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "竹影迷宮",
+      "Bamboo Shadow Maze"
+     ],
+     "lv": "94–96"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam06_a",
+   "no": 16,
+   "name": [
+    "蜜蜜蜂",
+    "Honeybuzz"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "金翼蜂",
+     "Goldwing Bee"
+    ],
+    "to_id": "fam06_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露森林",
+      "Morningdew Forest"
+     ],
+     "lv": "4–7"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam06_b",
+   "no": 17,
+   "name": [
+    "金翼蜂",
+    "Goldwing Bee"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "花蜜蜂后",
+     "Nectar Queen"
+    ],
+    "to_id": "fam06_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "蜜蜜蜂",
+    "Honeybuzz"
+   ],
+   "regions": [
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "根鬚巢穴",
+      "Root Nest"
+     ],
+     "lv": "14–17"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam06_c",
+   "no": 18,
+   "name": [
+    "花蜜蜂后",
+    "Nectar Queen"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "金翼蜂",
+    "Goldwing Bee"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam07_a",
+   "no": 19,
+   "name": [
+    "蹦蹦兔",
+    "Hophop"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "花耳兔",
+     "Petalear"
+    ],
+    "to_id": "fam07_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露草原",
+      "Morningdew Meadow"
+     ],
+     "lv": "2–4"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam07_b",
+   "no": 20,
+   "name": [
+    "花耳兔",
+    "Petalear"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "春風兔王",
+     "Spring Breeze Hare"
+    ],
+    "to_id": "fam07_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "蹦蹦兔",
+    "Hophop"
+   ],
+   "regions": [
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "花語神殿",
+      "Bloom Temple"
+     ],
+     "lv": "17–20"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam07_c",
+   "no": 21,
+   "name": [
+    "春風兔王",
+    "Spring Breeze Hare"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "support",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "花耳兔",
+    "Petalear"
+   ],
+   "regions": [
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam08_a",
+   "no": 22,
+   "name": [
+    "石豆仔",
+    "Pebblet"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "圓岩獸",
+     "Roundrock"
+    ],
+    "to_id": "fam08_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露草原",
+      "Morningdew Meadow"
+     ],
+     "lv": "2–4"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "哭泣森林",
+      "Weeping Forest"
+     ],
+     "lv": "10–14"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam08_b",
+   "no": 23,
+   "name": [
+    "圓岩獸",
+    "Roundrock"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "山甲巨靈",
+     "Mountain Golem"
+    ],
+    "to_id": "fam08_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "石豆仔",
+    "Pebblet"
+   ],
+   "regions": [
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "根鬚巢穴",
+      "Root Nest"
+     ],
+     "lv": "14–17"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam08_c",
+   "no": 24,
+   "name": [
+    "山甲巨靈",
+    "Mountain Golem"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "圓岩獸",
+    "Roundrock"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam09_a",
+   "no": 25,
+   "name": [
+    "小雲雀",
+    "Cloudlark"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "風羽雀",
+     "Windfeather"
+    ],
+    "to_id": "fam09_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露草原",
+      "Morningdew Meadow"
+     ],
+     "lv": "2–4"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam09_b",
+   "no": 26,
+   "name": [
+    "風羽雀",
+    "Windfeather"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "天翔雲鳥",
+     "Skysoar Bird"
+    ],
+    "to_id": "fam09_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "小雲雀",
+    "Cloudlark"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam09_c",
+   "no": 27,
+   "name": [
+    "天翔雲鳥",
+    "Skysoar Bird"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "風羽雀",
+    "Windfeather"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam10_a",
+   "no": 28,
+   "name": [
+    "露滴靈",
+    "Dewdrop"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "水紋靈",
+     "Ripple"
+    ],
+    "to_id": "fam10_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam10_b",
+   "no": 29,
+   "name": [
+    "水紋靈",
+    "Ripple"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "清泉精靈",
+     "Spring Sprite"
+    ],
+    "to_id": "fam10_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "露滴靈",
+    "Dewdrop"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam10_c",
+   "no": 30,
+   "name": [
+    "清泉精靈",
+    "Spring Sprite"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "水紋靈",
+    "Ripple"
+   ],
+   "regions": [
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "靜海濱",
+      "The Still Shore"
+     ],
+     "lv": "95–97"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam11_a",
+   "no": 31,
+   "name": [
+    "火球仔",
+    "Sparkball"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "焰尾蜥",
+     "Flametail"
+    ],
+    "to_id": "fam11_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam11_b",
+   "no": 32,
+   "name": [
+    "焰尾蜥",
+    "Flametail"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "熔岩蜥王",
+     "Lava Lizard King"
+    ],
+    "to_id": "fam11_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "火球仔",
+    "Sparkball"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam11_c",
+   "no": 33,
+   "name": [
+    "熔岩蜥王",
+    "Lava Lizard King"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "焰尾蜥",
+    "Flametail"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日冕峽谷",
+      "Corona Gorge"
+     ],
+     "lv": "88–90"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam12_a",
+   "no": 34,
+   "name": [
+    "沙沙蠍",
+    "Sandscuttle"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "銅鉗蠍",
+     "Brasspincer"
+    ],
+    "to_id": "fam12_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "炎陽火山",
+      "Sun Volcano"
+     ],
+     "lv": "29–33"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam12_b",
+   "no": 35,
+   "name": [
+    "銅鉗蠍",
+    "Brasspincer"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "沙甲巨蠍",
+     "Dune Scorpion"
+    ],
+    "to_id": "fam12_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "沙沙蠍",
+    "Sandscuttle"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "炎陽火山",
+      "Sun Volcano"
+     ],
+     "lv": "29–33"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam12_c",
+   "no": 36,
+   "name": [
+    "沙甲巨蠍",
+    "Dune Scorpion"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "銅鉗蠍",
+    "Brasspincer"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日冕峽谷",
+      "Corona Gorge"
+     ],
+     "lv": "88–90"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam13_a",
+   "no": 37,
+   "name": [
+    "椰椰獸",
+    "Cocopup"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "綠洲獸",
+     "Oasis Beast"
+    ],
+    "to_id": "fam13_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam13_b",
+   "no": 38,
+   "name": [
+    "綠洲獸",
+    "Oasis Beast"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "棕櫚守衛",
+     "Palm Guardian"
+    ],
+    "to_id": "fam13_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "椰椰獸",
+    "Cocopup"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "炎陽火山",
+      "Sun Volcano"
+     ],
+     "lv": "29–33"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam13_c",
+   "no": 39,
+   "name": [
+    "棕櫚守衛",
+    "Palm Guardian"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "綠洲獸",
+    "Oasis Beast"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam14_a",
+   "no": 40,
+   "name": [
+    "赤喙鳥",
+    "Redbeak"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "炎羽鳥",
+     "Flamefeather"
+    ],
+    "to_id": "fam14_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam14_b",
+   "no": 41,
+   "name": [
+    "炎羽鳥",
+    "Flamefeather"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "日輪火鳳",
+     "Sunwheel Phoenix"
+    ],
+    "to_id": "fam14_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "赤喙鳥",
+    "Redbeak"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam14_c",
+   "no": 42,
+   "name": [
+    "日輪火鳳",
+    "Sunwheel Phoenix"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "spd",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "炎羽鳥",
+    "Flamefeather"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "lv": "86–88"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam15_a",
+   "no": 43,
+   "name": [
+    "小鯨球",
+    "Whalepuff"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "浪花鯨",
+     "Sprayfin"
+    ],
+    "to_id": "fam15_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam15_b",
+   "no": 44,
+   "name": [
+    "浪花鯨",
+    "Sprayfin"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "海潮鯨王",
+     "Tide Whale King"
+    ],
+    "to_id": "fam15_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "小鯨球",
+    "Whalepuff"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam15_c",
+   "no": 45,
+   "name": [
+    "海潮鯨王",
+    "Tide Whale King"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "浪花鯨",
+    "Sprayfin"
+   ],
+   "regions": [
+    "moon",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "lv": "86–88"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "靜海濱",
+      "The Still Shore"
+     ],
+     "lv": "95–97"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam16_a",
+   "no": 46,
+   "name": [
+    "珊瑚仔",
+    "Coralbud"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "珊枝靈",
+     "Coralbranch"
+    ],
+    "to_id": "fam16_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam16_b",
+   "no": 47,
+   "name": [
+    "珊枝靈",
+    "Coralbranch"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "珊瑚巨靈",
+     "Coral Colossus"
+    ],
+    "to_id": "fam16_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "珊瑚仔",
+    "Coralbud"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam16_c",
+   "no": 48,
+   "name": [
+    "珊瑚巨靈",
+    "Coral Colossus"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "珊枝靈",
+    "Coralbranch"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "lv": "86–88"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam17_a",
+   "no": 49,
+   "name": [
+    "砂丸犀",
+    "Sandball Rhino"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "岩角犀",
+     "Rockhorn"
+    ],
+    "to_id": "fam17_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam17_b",
+   "no": 50,
+   "name": [
+    "岩角犀",
+    "Rockhorn"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "地鳴巨犀",
+     "Quake Rhino"
+    ],
+    "to_id": "fam17_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "砂丸犀",
+    "Sandball Rhino"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam17_c",
+   "no": 51,
+   "name": [
+    "地鳴巨犀",
+    "Quake Rhino"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "岩角犀",
+    "Rockhorn"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam18_a",
+   "no": 52,
+   "name": [
+    "燈芯靈",
+    "Wickling"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "金焰靈",
+     "Goldflame"
+    ],
+    "to_id": "fam18_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam18_b",
+   "no": 53,
+   "name": [
+    "金焰靈",
+    "Goldflame"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "陽炎精靈",
+     "Heat Haze Sprite"
+    ],
+    "to_id": "fam18_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "燈芯靈",
+    "Wickling"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam18_c",
+   "no": 54,
+   "name": [
+    "陽炎精靈",
+    "Heat Haze Sprite"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "金焰靈",
+    "Goldflame"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "lv": "86–88"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam19_a",
+   "no": 55,
+   "name": [
+    "楓葉鼠",
+    "Maplemouse"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "赤尾松鼠",
+     "Redtail Squirrel"
+    ],
+    "to_id": "fam19_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "循環鐘樓",
+      "The Clock Tower"
+     ],
+     "lv": "41–45"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam19_b",
+   "no": 56,
+   "name": [
+    "赤尾松鼠",
+    "Redtail Squirrel"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "金楓栗王",
+     "Golden Maple King"
+    ],
+    "to_id": "fam19_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "楓葉鼠",
+    "Maplemouse"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam19_c",
+   "no": 57,
+   "name": [
+    "金楓栗王",
+    "Golden Maple King"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "spd",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "赤尾松鼠",
+    "Redtail Squirrel"
+   ],
+   "regions": [
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam20_a",
+   "no": 58,
+   "name": [
+    "栗栗怪",
+    "Chestnip"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "刺球獸",
+     "Spikeball"
+    ],
+    "to_id": "fam20_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "循環鐘樓",
+      "The Clock Tower"
+     ],
+     "lv": "41–45"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam20_b",
+   "no": 59,
+   "name": [
+    "刺球獸",
+    "Spikeball"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "栗甲巨獸",
+     "Chestnut Behemoth"
+    ],
+    "to_id": "fam20_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "栗栗怪",
+    "Chestnip"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "循環鐘樓",
+      "The Clock Tower"
+     ],
+     "lv": "41–45"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam20_c",
+   "no": 60,
+   "name": [
+    "栗甲巨獸",
+    "Chestnut Behemoth"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "刺球獸",
+    "Spikeball"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam21_a",
+   "no": 61,
+   "name": [
+    "齒輪仔",
+    "Cogling"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "銅輪獸",
+     "Brasswheel"
+    ],
+    "to_id": "fam21_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "autumn",
+     [
+      "秋島",
+      "Autumn Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam21_b",
+   "no": 62,
+   "name": [
+    "銅輪獸",
+    "Brasswheel"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "星輪機兵",
+     "Starwheel Soldier"
+    ],
+    "to_id": "fam21_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "齒輪仔",
+    "Cogling"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam21_c",
+   "no": 63,
+   "name": [
+    "星輪機兵",
+    "Starwheel Soldier"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "銅輪獸",
+    "Brasswheel"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam22_a",
+   "no": 64,
+   "name": [
+    "發條鳥",
+    "Windup Bird"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "銅羽鳥",
+     "Copperfeather"
+    ],
+    "to_id": "fam22_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "autumn",
+     [
+      "秋島",
+      "Autumn Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam22_b",
+   "no": 65,
+   "name": [
+    "銅羽鳥",
+    "Copperfeather"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "銀翼機鷹",
+     "Silverwing Mecha Hawk"
+    ],
+    "to_id": "fam22_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "發條鳥",
+    "Windup Bird"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam22_c",
+   "no": 66,
+   "name": [
+    "銀翼機鷹",
+    "Silverwing Mecha Hawk"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "銅羽鳥",
+    "Copperfeather"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "太陽祭壇",
+      "Altar of the Sun"
+     ],
+     "lv": "91–92"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam23_a",
+   "no": 67,
+   "name": [
+    "幽幽燈",
+    "Glimmerlamp"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "燭影靈",
+     "Candleshade"
+    ],
+    "to_id": "fam23_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "風力神殿",
+      "Wind Temple"
+     ],
+     "lv": "49–52"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam23_b",
+   "no": 68,
+   "name": [
+    "燭影靈",
+    "Candleshade"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "夜燈幽靈",
+     "Nightlamp Ghost"
+    ],
+    "to_id": "fam23_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "幽幽燈",
+    "Glimmerlamp"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam23_c",
+   "no": 69,
+   "name": [
+    "夜燈幽靈",
+    "Nightlamp Ghost"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "燭影靈",
+    "Candleshade"
+   ],
+   "regions": [
+    "lost",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam24_a",
+   "no": 70,
+   "name": [
+    "稻草仔",
+    "Strawkin"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "麥穗靈",
+     "Wheatear"
+    ],
+    "to_id": "fam24_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam24_b",
+   "no": 71,
+   "name": [
+    "麥穗靈",
+    "Wheatear"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "豐收守衛",
+     "Harvest Guardian"
+    ],
+    "to_id": "fam24_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "稻草仔",
+    "Strawkin"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam24_c",
+   "no": 72,
+   "name": [
+    "豐收守衛",
+    "Harvest Guardian"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "麥穗靈",
+    "Wheatear"
+   ],
+   "regions": [
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "竹影迷宮",
+      "Bamboo Shadow Maze"
+     ],
+     "lv": "94–96"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam25_a",
+   "no": 73,
+   "name": [
+    "琥珀貓",
+    "Amber Cat"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "琥珀豹",
+     "Amber Leopard"
+    ],
+    "to_id": "fam25_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam25_b",
+   "no": 74,
+   "name": [
+    "琥珀豹",
+    "Amber Leopard"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "暮光獵豹",
+     "Twilight Cheetah"
+    ],
+    "to_id": "fam25_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "琥珀貓",
+    "Amber Cat"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam25_c",
+   "no": 75,
+   "name": [
+    "暮光獵豹",
+    "Twilight Cheetah"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "琥珀豹",
+    "Amber Leopard"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "lv": "86–88"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam26_a",
+   "no": 76,
+   "name": [
+    "胡桃鴞",
+    "Walnut Owl"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "月羽鴞",
+     "Moonfeather Owl"
+    ],
+    "to_id": "fam26_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam26_b",
+   "no": 77,
+   "name": [
+    "月羽鴞",
+    "Moonfeather Owl"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "智慧夜鴞",
+     "Wise Night Owl"
+    ],
+    "to_id": "fam26_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "胡桃鴞",
+    "Walnut Owl"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam26_c",
+   "no": 78,
+   "name": [
+    "智慧夜鴞",
+    "Wise Night Owl"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "月羽鴞",
+    "Moonfeather Owl"
+   ],
+   "regions": [
+    "lost",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "能量塔",
+      "Energy Tower"
+     ],
+     "lv": "80–83"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam27_a",
+   "no": 79,
+   "name": [
+    "雪球熊",
+    "Snowball Bear"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "雪掌熊",
+     "Snowpaw Bear"
+    ],
+    "to_id": "fam27_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam27_b",
+   "no": 80,
+   "name": [
+    "雪掌熊",
+    "Snowpaw Bear"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "霜甲巨熊",
+     "Frost Armor Bear"
+    ],
+    "to_id": "fam27_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "雪球熊",
+    "Snowball Bear"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam27_c",
+   "no": 81,
+   "name": [
+    "霜甲巨熊",
+    "Frost Armor Bear"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "雪掌熊",
+    "Snowpaw Bear"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam28_a",
+   "no": 82,
+   "name": [
+    "冰晶兔",
+    "Crystal Bunny"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "冰耳兔",
+     "Frostear"
+    ],
+    "to_id": "fam28_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "winter",
+     [
+      "冬島",
+      "Winter Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam28_b",
+   "no": 83,
+   "name": [
+    "冰耳兔",
+    "Frostear"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "雪舞兔王",
+     "Snowdance Hare"
+    ],
+    "to_id": "fam28_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "冰晶兔",
+    "Crystal Bunny"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam28_c",
+   "no": 84,
+   "name": [
+    "雪舞兔王",
+    "Snowdance Hare"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "spd",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "冰耳兔",
+    "Frostear"
+   ],
+   "regions": [
+    "moon",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam29_a",
+   "no": 85,
+   "name": [
+    "企鵝仔",
+    "Pengling"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "冰帽企鵝",
+     "Icecap Penguin"
+    ],
+    "to_id": "fam29_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "winter",
+     [
+      "冬島",
+      "Winter Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam29_b",
+   "no": 86,
+   "name": [
+    "冰帽企鵝",
+    "Icecap Penguin"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "冰海將軍",
+     "Ice Sea General"
+    ],
+    "to_id": "fam29_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "企鵝仔",
+    "Pengling"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam29_c",
+   "no": 87,
+   "name": [
+    "冰海將軍",
+    "Ice Sea General"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "冰帽企鵝",
+    "Icecap Penguin"
+   ],
+   "regions": [
+    "moon",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "靜海濱",
+      "The Still Shore"
+     ],
+     "lv": "95–97"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam30_a",
+   "no": 88,
+   "name": [
+    "雪絨狼",
+    "Snowfluff Wolf"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "霜牙狼",
+     "Frostfang"
+    ],
+    "to_id": "fam30_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam30_b",
+   "no": 89,
+   "name": [
+    "霜牙狼",
+    "Frostfang"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "極地狼王",
+     "Polar Wolf King"
+    ],
+    "to_id": "fam30_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "雪絨狼",
+    "Snowfluff Wolf"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam30_c",
+   "no": 90,
+   "name": [
+    "極地狼王",
+    "Polar Wolf King"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "霜牙狼",
+    "Frostfang"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰晶洞",
+      "Crystal Cave"
+     ],
+     "lv": "61–65"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam31_a",
+   "no": 91,
+   "name": [
+    "月月靈",
+    "Moonlet"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "月影靈",
+     "Moonshade"
+    ],
+    "to_id": "fam31_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "winter",
+     [
+      "冬島",
+      "Winter Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam31_b",
+   "no": 92,
+   "name": [
+    "月影靈",
+    "Moonshade"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "星月精靈",
+     "Starmoon Sprite"
+    ],
+    "to_id": "fam31_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "月月靈",
+    "Moonlet"
+   ],
+   "regions": [
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam31_c",
+   "no": 93,
+   "name": [
+    "星月精靈",
+    "Starmoon Sprite"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "月影靈",
+    "Moonshade"
+   ],
+   "regions": [
+    "lost",
+    "moon",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    },
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "皓月宮",
+      "Bright Moon Palace"
+     ],
+     "lv": "97–98"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam32_a",
+   "no": 94,
+   "name": [
+    "晶石仔",
+    "Shardling"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "冰晶石獸",
+     "Ice Crystal Beast"
+    ],
+    "to_id": "fam32_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "winter",
+     [
+      "冬島",
+      "Winter Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam32_b",
+   "no": 95,
+   "name": [
+    "冰晶石獸",
+    "Ice Crystal Beast"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "極光巨像",
+     "Aurora Colossus"
+    ],
+    "to_id": "fam32_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "晶石仔",
+    "Shardling"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam32_c",
+   "no": 96,
+   "name": [
+    "極光巨像",
+    "Aurora Colossus"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "冰晶石獸",
+    "Ice Crystal Beast"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam33_a",
+   "no": 97,
+   "name": [
+    "暖暖羊",
+    "Cozy Lamb"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "赤絨羊",
+     "Redwool Sheep"
+    ],
+    "to_id": "fam33_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam33_b",
+   "no": 98,
+   "name": [
+    "赤絨羊",
+    "Redwool Sheep"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "焰絨靈羊",
+     "Flamewool Ram"
+    ],
+    "to_id": "fam33_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "暖暖羊",
+    "Cozy Lamb"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam33_c",
+   "no": 99,
+   "name": [
+    "焰絨靈羊",
+    "Flamewool Ram"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "赤絨羊",
+    "Redwool Sheep"
+   ],
+   "regions": [
+    "sun",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日冕峽谷",
+      "Corona Gorge"
+     ],
+     "lv": "88–90"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam34_a",
+   "no": 100,
+   "name": [
+    "影球",
+    "Shadeball"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "夜影獸",
+     "Nightshade Beast"
+    ],
+    "to_id": "fam34_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "lost",
+     [
+      "遺忘島",
+      "Forgotten Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam34_b",
+   "no": 101,
+   "name": [
+    "夜影獸",
+    "Nightshade Beast"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "幽影龍",
+     "Phantom Dragon"
+    ],
+    "to_id": "fam34_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "影球",
+    "Shadeball"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam34_c",
+   "no": 102,
+   "name": [
+    "幽影龍",
+    "Phantom Dragon"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "夜影獸",
+    "Nightshade Beast"
+   ],
+   "regions": [
+    "lost",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "竹影迷宮",
+      "Bamboo Shadow Maze"
+     ],
+     "lv": "94–96"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam35_a",
+   "no": 103,
+   "name": [
+    "小星偶",
+    "Starlet Doll"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "星光偶",
+     "Starlight Doll"
+    ],
+    "to_id": "fam35_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "ambush",
+     "lost",
+     [
+      "遺忘島",
+      "Forgotten Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam35_b",
+   "no": 104,
+   "name": [
+    "星光偶",
+    "Starlight Doll"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "星光機神",
+     "Starlight Machina"
+    ],
+    "to_id": "fam35_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "小星偶",
+    "Starlet Doll"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam35_c",
+   "no": 105,
+   "name": [
+    "星光機神",
+    "Starlight Machina"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "星光偶",
+    "Starlight Doll"
+   ],
+   "regions": [
+    "lost",
+    "moon",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "太陽祭壇",
+      "Altar of the Sun"
+     ],
+     "lv": "91–92"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "皓月宮",
+      "Bright Moon Palace"
+     ],
+     "lv": "97–98"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "sun",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam36_a",
+   "no": 106,
+   "name": [
+    "麒麟仔",
+    "Kirin Cub"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "星角麒麟",
+     "Starhorn Kirin"
+    ],
+    "to_id": "fam36_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "guardian",
+     "central",
+     [
+      "中央島",
+      "Central Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam36_b",
+   "no": 107,
+   "name": [
+    "星角麒麟",
+    "Starhorn Kirin"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "星光麒麟",
+     "Starlight Kirin"
+    ],
+    "to_id": "fam36_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "麒麟仔",
+    "Kirin Cub"
+   ],
+   "regions": [
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam36_c",
+   "no": 108,
+   "name": [
+    "星光麒麟",
+    "Starlight Kirin"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "星角麒麟",
+    "Starhorn Kirin"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam37_a",
+   "no": 109,
+   "name": [
+    "花冠鹿仔",
+    "Crown Fawn"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "翠冠靈鹿",
+     "Verdant Crown Deer"
+    ],
+    "to_id": "fam37_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "guardian",
+     "spring",
+     [
+      "春島",
+      "Spring Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam37_b",
+   "no": 110,
+   "name": [
+    "翠冠靈鹿",
+    "Verdant Crown Deer"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "翠冠鹿王",
+     "Verdant Deer King"
+    ],
+    "to_id": "fam37_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "花冠鹿仔",
+    "Crown Fawn"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam37_c",
+   "no": 111,
+   "name": [
+    "翠冠鹿王",
+    "Verdant Deer King"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "heal",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "翠冠靈鹿",
+    "Verdant Crown Deer"
+   ],
+   "regions": [
+    "lost"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam38_a",
+   "no": 112,
+   "name": [
+    "赤焰龍仔",
+    "Crimson Drakeling"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "赤焰飛龍",
+     "Crimson Wyvern"
+    ],
+    "to_id": "fam38_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "guardian",
+     "summer",
+     [
+      "夏島",
+      "Summer Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam38_b",
+   "no": 113,
+   "name": [
+    "赤焰飛龍",
+    "Crimson Wyvern"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "赤焰龍王",
+     "Crimson Dragon King"
+    ],
+    "to_id": "fam38_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "赤焰龍仔",
+    "Crimson Drakeling"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam38_c",
+   "no": 114,
+   "name": [
+    "赤焰龍王",
+    "Crimson Dragon King"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "赤焰飛龍",
+    "Crimson Wyvern"
+   ],
+   "regions": [
+    "lost",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日冕峽谷",
+      "Corona Gorge"
+     ],
+     "lv": "88–90"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam39_a",
+   "no": 115,
+   "name": [
+    "金羽獅仔",
+    "Goldfeather Cub"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "金羽獅鷹",
+     "Goldfeather Hippogriff"
+    ],
+    "to_id": "fam39_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "guardian",
+     "autumn",
+     [
+      "秋島",
+      "Autumn Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam39_b",
+   "no": 116,
+   "name": [
+    "金羽獅鷹",
+    "Goldfeather Hippogriff"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "金羽獅鷲",
+     "Golden Griffin"
+    ],
+    "to_id": "fam39_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "金羽獅仔",
+    "Goldfeather Cub"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam39_c",
+   "no": 117,
+   "name": [
+    "金羽獅鷲",
+    "Golden Griffin"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "金羽獅鷹",
+    "Goldfeather Hippogriff"
+   ],
+   "regions": [
+    "lost",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "星靈監牢",
+      "Spirit Prison"
+     ],
+     "lv": "76–80"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam40_a",
+   "no": 118,
+   "name": [
+    "冰晶狐仔",
+    "Crystal Kit"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "冰晶靈狐",
+     "Crystal Spirit Fox"
+    ],
+    "to_id": "fam40_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": [
+    [
+     "guardian",
+     "winter",
+     [
+      "冬島",
+      "Winter Isle"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "fam40_b",
+   "no": 119,
+   "name": [
+    "冰晶靈狐",
+    "Crystal Spirit Fox"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "冰晶白狐",
+     "Crystal White Fox"
+    ],
+    "to_id": "fam40_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "冰晶狐仔",
+    "Crystal Kit"
+   ],
+   "regions": [],
+   "places": [],
+   "pic": true,
+   "isles": [],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam40_c",
+   "no": 120,
+   "name": [
+    "冰晶白狐",
+    "Crystal White Fox"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "冰晶靈狐",
+    "Crystal Spirit Fox"
+   ],
+   "regions": [
+    "lost",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "星靈監牢",
+      "Spirit Prison"
+     ],
+     "lv": "76–80"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "靜海濱",
+      "The Still Shore"
+     ],
+     "lv": "95–97"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam41_a",
+   "no": 121,
+   "name": [
+    "鈴鐺貓",
+    "Bell Kitten"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "銅鈴貓",
+     "Bronze Bell Cat"
+    ],
+    "to_id": "fam41_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "central",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "central",
+     "isle": [
+      "中央島",
+      "Central Isle"
+     ],
+     "map": [
+      "晨露森林",
+      "Morningdew Forest"
+     ],
+     "lv": "4–7"
+    },
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "central",
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam41_b",
+   "no": 122,
+   "name": [
+    "銅鈴貓",
+    "Bronze Bell Cat"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "spd",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "金鈴靈貓",
+     "Golden Bell Cat"
+    ],
+    "to_id": "fam41_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "鈴鐺貓",
+    "Bell Kitten"
+   ],
+   "regions": [
+    "autumn",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "花語神殿",
+      "Bloom Temple"
+     ],
+     "lv": "17–20"
+    },
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "循環鐘樓",
+      "The Clock Tower"
+     ],
+     "lv": "41–45"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring",
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam41_c",
+   "no": 123,
+   "name": [
+    "金鈴靈貓",
+    "Golden Bell Cat"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "spd",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "銅鈴貓",
+    "Bronze Bell Cat"
+   ],
+   "regions": [
+    "lost",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "永恆之塔",
+      "Tower of Eternity"
+     ],
+     "lv": "83–85"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "太陽祭壇",
+      "Altar of the Sun"
+     ],
+     "lv": "91–92"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam42_a",
+   "no": 124,
+   "name": [
+    "鐵甲蟲",
+    "Iron Beetle"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "鋼角蟲",
+     "Steelhorn Beetle"
+    ],
+    "to_id": "fam42_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "lv": "6–10"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam42_b",
+   "no": 125,
+   "name": [
+    "鋼角蟲",
+    "Steelhorn Beetle"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "tank",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "鋼鐵獨角仙",
+     "Steel Hercules"
+    ],
+    "to_id": "fam42_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "鐵甲蟲",
+    "Iron Beetle"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "熔爐核心",
+      "Forge Core"
+     ],
+     "lv": "33–36"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam42_c",
+   "no": 126,
+   "name": [
+    "鋼鐵獨角仙",
+    "Steel Hercules"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "tank",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "鋼角蟲",
+    "Steelhorn Beetle"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冬宮",
+      "Winter Palace"
+     ],
+     "lv": "65–68"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam43_a",
+   "no": 127,
+   "name": [
+    "銀針蝟",
+    "Silver Quill"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "鋼刺蝟",
+     "Steel Hedgehog"
+    ],
+    "to_id": "fam43_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "沙海",
+      "Sand Sea"
+     ],
+     "lv": "21–25"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam43_b",
+   "no": 128,
+   "name": [
+    "鋼刺蝟",
+    "Steel Hedgehog"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "atk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "白銀刺皇",
+     "Silver Spine King"
+    ],
+    "to_id": "fam43_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "銀針蝟",
+    "Silver Quill"
+   ],
+   "regions": [
+    "summer"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam43_c",
+   "no": 129,
+   "name": [
+    "白銀刺皇",
+    "Silver Spine King"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "atk",
+   "rare": false,
+   "ride": true,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "鋼刺蝟",
+    "Steel Hedgehog"
+   ],
+   "regions": [
+    "sun",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰晶洞",
+      "Crystal Cave"
+     ],
+     "lv": "61–65"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "lv": "86–88"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam44_a",
+   "no": 130,
+   "name": [
+    "錫兵仔",
+    "Tin Soldier"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "銅衛兵",
+     "Copper Guard"
+    ],
+    "to_id": "fam44_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam44_b",
+   "no": 131,
+   "name": [
+    "銅衛兵",
+    "Copper Guard"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "黃金騎士偶",
+     "Golden Knight Doll"
+    ],
+    "to_id": "fam44_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "錫兵仔",
+    "Tin Soldier"
+   ],
+   "regions": [
+    "autumn"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam44_c",
+   "no": 132,
+   "name": [
+    "黃金騎士偶",
+    "Golden Knight Doll"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "support",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "銅衛兵",
+    "Copper Guard"
+   ],
+   "regions": [
+    "lost",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam45_a",
+   "no": 133,
+   "name": [
+    "鎖鏈蛇",
+    "Chain Snake"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "鋼環蛇",
+     "Steel Ring Snake"
+    ],
+    "to_id": "fam45_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam45_b",
+   "no": 134,
+   "name": [
+    "鋼環蛇",
+    "Steel Ring Snake"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "銀鱗巨蟒",
+     "Silverscale Python"
+    ],
+    "to_id": "fam45_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "鎖鏈蛇",
+    "Chain Snake"
+   ],
+   "regions": [
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam45_c",
+   "no": 135,
+   "name": [
+    "銀鱗巨蟒",
+    "Silverscale Python"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "control",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "鋼環蛇",
+    "Steel Ring Snake"
+   ],
+   "regions": [
+    "moon",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "靜海濱",
+      "The Still Shore"
+     ],
+     "lv": "95–97"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam46_a",
+   "no": 136,
+   "name": [
+    "鏡鏡靈",
+    "Little Mirror"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 1,
+   "evo": {
+    "to": [
+     "銀鏡靈",
+     "Silver Mirror"
+    ],
+    "to_id": "fam46_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "prime": null,
+   "from": null,
+   "regions": [
+    "lost"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam46_b",
+   "no": 137,
+   "name": [
+    "銀鏡靈",
+    "Silver Mirror"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 2,
+   "evo": {
+    "to": [
+     "星鏡精靈",
+     "Star Mirror Fairy"
+    ],
+    "to_id": "fam46_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "prime": null,
+   "from": [
+    "鏡鏡靈",
+    "Little Mirror"
+   ],
+   "regions": [
+    "lost"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam46_c",
+   "no": 138,
+   "name": [
+    "星鏡精靈",
+    "Star Mirror Fairy"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "matk",
+   "rare": false,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": null,
+   "from": [
+    "銀鏡靈",
+    "Silver Mirror"
+   ],
+   "regions": [
+    "lost",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "星靈監牢",
+      "Spirit Prison"
+     ],
+     "lv": "76–80"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "竹影迷宮",
+      "Bamboo Shadow Maze"
+     ],
+     "lv": "94–96"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam47_a",
+   "no": 139,
+   "name": [
+    "隕鐵巨靈",
+    "Meteor Iron Giant"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "tank",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・隕鐵巨靈",
+     "Prime Meteor Iron Giant"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "lost",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "能量塔",
+      "Energy Tower"
+     ],
+     "lv": "80–83"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日冕峽谷",
+      "Corona Gorge"
+     ],
+     "lv": "88–90"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam48_a",
+   "no": 140,
+   "name": [
+    "流銀天馬",
+    "Quicksilver Pegasus"
+   ],
+   "element": [
+    "金",
+    "Metal"
+   ],
+   "el": "metal",
+   "role": "spd",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・流銀天馬",
+     "Prime Quicksilver Pegasus"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "autumn",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "風力神殿",
+      "Wind Temple"
+     ],
+     "lv": "49–52"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "皓月宮",
+      "Bright Moon Palace"
+     ],
+     "lv": "97–98"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam49_a",
+   "no": 141,
+   "name": [
+    "煉火狛犬",
+    "Flame Guardian Hound"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "atk",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・煉火狛犬",
+     "Prime Flame Guardian Hound"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "summer",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "熔爐核心",
+      "Forge Core"
+     ],
+     "lv": "33–36"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "太陽祭壇",
+      "Altar of the Sun"
+     ],
+     "lv": "91–92"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam50_a",
+   "no": 142,
+   "name": [
+    "提燈火狸",
+    "Lantern Tanuki"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "el": "fire",
+   "role": "support",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・提燈火狸",
+     "Prime Lantern Tanuki"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "autumn",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "lv": "37–41"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam51_a",
+   "no": 143,
+   "name": [
+    "虹鱗錦鯉",
+    "Rainbow Koi"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "heal",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・虹鱗錦鯉",
+     "Prime Rainbow Koi"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "moon",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰橋",
+      "The Ice Bridge"
+     ],
+     "lv": "57–61"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "皓月宮",
+      "Bright Moon Palace"
+     ],
+     "lv": "97–98"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam52_a",
+   "no": 144,
+   "name": [
+    "月光水母",
+    "Moonlight Jellyfish"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "control",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・月光水母",
+     "Prime Moonlight Jellyfish"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "moon",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "靜海濱",
+      "The Still Shore"
+     ],
+     "lv": "95–97"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam53_a",
+   "no": 145,
+   "name": [
+    "千年樹翁",
+    "Thousand-Year Tree Elder"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "tank",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・千年樹翁",
+     "Prime Thousand-Year Tree Elder"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "autumn",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "循環鐘樓",
+      "The Clock Tower"
+     ],
+     "lv": "41–45"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "竹影迷宮",
+      "Bamboo Shadow Maze"
+     ],
+     "lv": "94–96"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam54_a",
+   "no": 146,
+   "name": [
+    "櫻吹雪蝶",
+    "Cherry Blossom Butterfly"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "spd",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・櫻吹雪蝶",
+     "Prime Cherry Blossom Butterfly"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "moon",
+    "spring"
+   ],
+   "places": [
+    {
+     "isle_id": "spring",
+     "isle": [
+      "春島",
+      "Spring Isle"
+     ],
+     "map": [
+      "花語神殿",
+      "Bloom Temple"
+     ],
+     "lv": "17–20"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "spring",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam55_a",
+   "no": 147,
+   "name": [
+    "古陶埴輪",
+    "Ancient Clay Doll"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "support",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・古陶埴輪",
+     "Prime Ancient Clay Doll"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "summer",
+    "sun"
+   ],
+   "places": [
+    {
+     "isle_id": "summer",
+     "isle": [
+      "夏島",
+      "Summer Isle"
+     ],
+     "map": [
+      "古代地宮",
+      "Ancient Vault"
+     ],
+     "lv": "25–29"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日晷高原",
+      "Sundial Plateau"
+     ],
+     "lv": "89–91"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "summer",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam56_a",
+   "no": 148,
+   "name": [
+    "晶爪土龍",
+    "Crystal-Claw Mole"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "atk",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・晶爪土龍",
+     "Prime Crystal-Claw Mole"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "sun",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "冰晶洞",
+      "Crystal Cave"
+     ],
+     "lv": "61–65"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "日冕峽谷",
+      "Corona Gorge"
+     ],
+     "lv": "88–90"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam57_a",
+   "no": 149,
+   "name": [
+    "日暈白鶴",
+    "Halo Crane"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "heal",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・日暈白鶴",
+     "Prime Halo Crane"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "sun",
+    "winter"
+   ],
+   "places": [
+    {
+     "isle_id": "winter",
+     "isle": [
+      "冬島",
+      "Winter Isle"
+     ],
+     "map": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "lv": "53–57"
+    },
+    {
+     "isle_id": "sun",
+     "isle": [
+      "旭日島",
+      "Sunrise Isle"
+     ],
+     "map": [
+      "朝霞海岸",
+      "Sunrise Coast"
+     ],
+     "lv": "86–88"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "winter",
+    "sun"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam58_a",
+   "no": 150,
+   "name": [
+    "星降飛鼠",
+    "Falling-Star Glider"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "spd",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・星降飛鼠",
+     "Prime Falling-Star Glider"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "lost",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "破碎航道",
+      "Broken Route"
+     ],
+     "lv": "69–72"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "月見草原",
+      "Moongrass Field"
+     ],
+     "lv": "92–94"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam59_a",
+   "no": 151,
+   "name": [
+    "夜櫻貓又",
+    "Night Cherry Nekomata"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "spd",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・夜櫻貓又",
+     "Prime Night Cherry Nekomata"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "autumn",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "autumn",
+     "isle": [
+      "秋島",
+      "Autumn Isle"
+     ],
+     "map": [
+      "循環鐘樓",
+      "The Clock Tower"
+     ],
+     "lv": "41–45"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "皓月宮",
+      "Bright Moon Palace"
+     ],
+     "lv": "97–98"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "autumn",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  },
+  {
+   "id": "fam60_a",
+   "no": 152,
+   "name": [
+    "朧月天狗",
+    "Hazy Moon Tengu"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "role": "atk",
+   "rare": true,
+   "ride": false,
+   "stage": 3,
+   "evo": null,
+   "prime": {
+    "name": [
+     "極・朧月天狗",
+     "Prime Hazy Moon Tengu"
+    ],
+    "lv": 60
+   },
+   "from": null,
+   "regions": [
+    "lost",
+    "moon"
+   ],
+   "places": [
+    {
+     "isle_id": "lost",
+     "isle": [
+      "遺忘島",
+      "Forgotten Isle"
+     ],
+     "map": [
+      "星靈監牢",
+      "Spirit Prison"
+     ],
+     "lv": "76–80"
+    },
+    {
+     "isle_id": "moon",
+     "isle": [
+      "皓月島",
+      "Bright Moon Isle"
+     ],
+     "map": [
+      "竹影迷宮",
+      "Bamboo Shadow Maze"
+     ],
+     "lv": "94–96"
+    }
+   ],
+   "pic": true,
+   "isles": [
+    "lost",
+    "moon"
+   ],
+   "starter": false,
+   "ambush": []
+  }
+ ],
+ "house": [
+  {
+   "id": "fam64_a",
+   "name": [
+    "橘糰糰",
+    "Tangerine Tot"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "stage": 1,
+   "pic": true
+  },
+  {
+   "id": "fam64_b",
+   "name": [
+    "橘麻糬",
+    "Tangerine Mochi"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "stage": 2,
+   "pic": true
+  },
+  {
+   "id": "fam64_c",
+   "name": [
+    "橘大福",
+    "Tangerine Daifuku"
+   ],
+   "element": [
+    "火",
+    "Fire"
+   ],
+   "stage": 3,
+   "pic": true
+  },
+  {
+   "id": "fam65_a",
+   "name": [
+    "法鬥豆",
+    "Frenchie Bean"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "stage": 1,
+   "pic": true
+  },
+  {
+   "id": "fam65_b",
+   "name": [
+    "法鬥墩",
+    "Frenchie Block"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "stage": 2,
+   "pic": true
+  },
+  {
+   "id": "fam65_c",
+   "name": [
+    "法鬥饅頭",
+    "Frenchie Bun"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "stage": 3,
+   "pic": true
+  },
+  {
+   "id": "fam66_a",
+   "name": [
+    "柴丸",
+    "Shiba Maru"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "stage": 1,
+   "pic": true
+  },
+  {
+   "id": "fam66_b",
+   "name": [
+    "柴吐司",
+    "Shiba Toast"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "stage": 2,
+   "pic": true
+  },
+  {
+   "id": "fam66_c",
+   "name": [
+    "柴大福",
+    "Shiba Daifuku"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "stage": 3,
+   "pic": true
+  },
+  {
+   "id": "fam67_a",
+   "name": [
+    "博美球",
+    "Pom Puff"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "stage": 1,
+   "pic": true
+  },
+  {
+   "id": "fam67_b",
+   "name": [
+    "博美雲",
+    "Pom Cloud"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "stage": 2,
+   "pic": true
+  },
+  {
+   "id": "fam67_c",
+   "name": [
+    "博美太陽",
+    "Pom Sun"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "stage": 3,
+   "pic": true
+  },
+  {
+   "id": "fam68_a",
+   "name": [
+    "捲捲",
+    "Curly"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "stage": 1,
+   "pic": true
+  },
+  {
+   "id": "fam68_b",
+   "name": [
+    "捲捲雲",
+    "Curly Cloud"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "stage": 2,
+   "pic": true
+  },
+  {
+   "id": "fam68_c",
+   "name": [
+    "捲捲泡芙",
+    "Curly Cream Puff"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "stage": 3,
+   "pic": true
+  }
+ ]
+}

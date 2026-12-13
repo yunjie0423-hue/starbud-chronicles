@@ -8,7 +8,7 @@ import json
 import os
 import re
 
-from l10n_port import Table, misses
+from l10n_port import Table, misses, GAME
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -103,7 +103,7 @@ class Site:
         self.lang = lang
         self.g = G[lang]
         self.t = Table(lang)
-        self.zh_en = json.load(open(os.path.join(os.path.dirname(Table.__init__.__code__.co_filename), "..", "starbud", "data", "i18n_en.json"), encoding="utf-8"))["exact"]
+        self.zh_en = json.load(open(os.path.join(GAME, "data", "i18n_en.json"), encoding="utf-8"))["exact"]
 
     def st(self, name):
         if name in ST[self.lang]:
