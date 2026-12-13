@@ -97,7 +97,7 @@ RAISE_T = {
                    "稀有星靈每種屬性兩種，一共 14 種，只會偶爾在野外出現。牠們沒有進化，但到 Lv.60 會變成第二形態「極・」：身體大 1.3 倍、基礎能力 +20%、成長 +6%，最多可以會 6 招。",
                    "有些星靈不會在地圖上走來走去，而是藏在野外：走了一段路之後才會突然出現，叫做「暗雷」。圖鑑裡寫著哪些星靈是這樣遇到的。",
                    "隱藏星靈有 3 種，遇到之前圖鑑只會顯示「？？？」。",
-                   "異色星靈是顏色不一樣的稀有個體，名字旁會有 ✨。第一趟旅程大約 512 隻裡有 1 隻，第二趟之後是 384 隻裡 1 隻。"]),
+                   "異色星靈是特別少見的個體，抓到時會跳出「✨異色！」，之後名字旁也會一直帶著 ✨。第一趟旅程大約 512 隻裡有 1 隻，第二趟之後是 384 隻裡 1 隻。"]),
                ("school", "星靈學校", [
                    "牧場裡的設施。把星靈寄放在星靈小屋，再送去上學，之後你每打贏一場，牠就拿到那場一半的經驗，最高練到隊伍裡最高等的星靈。要付學費。"]),
                ("awaken", "Lv.100 之後：覺醒", [
@@ -137,7 +137,7 @@ RAISE_T = {
                    "There are 14 rare spirits, two of each element, that only now and then appear in the wild. They do not evolve, but at Lv.60 they take a second form, “Prime”: 1.3 times the size, base stats +20%, growth +6%, and up to 6 moves.",
                    "Some spirits never walk around on the map. They hide in the fields and jump out after you have walked a while. The Spirit guide says which ones are met this way.",
                    "There are 3 hidden spirits, shown as “???” in the guide until you meet them.",
-                   "A shiny spirit is a rare one with different colours and a ✨ by its name: about 1 in 512 on your first journey, 1 in 384 after that."]),
+                   "A shiny spirit is a specially rare one: catching it shows “✨ Shiny!”, and a ✨ stays by its name: about 1 in 512 on your first journey, 1 in 384 after that."]),
                ("school", "The Spirit School", [
                    "A building at the ranch. Leave a spirit in the Spirit House and send it to school: every battle you win then gives it half of that battle's experience, up to the level of the highest spirit in your party. It charges a fee."]),
                ("awaken", "After Lv.100: awakening", [
@@ -177,7 +177,7 @@ RAISE_T = {
                    "レア星霊は各属性2種ずつ、全部で14種。野外でたまにしか現れません。進化はしませんが、Lv.60で第二形態「極・」になります。体が1.3倍、基礎能力+20%、成長+6%、技は6つまで覚えられます。",
                    "マップの上を歩いていない星霊もいます。野外に隠れていて、しばらく歩くと急に現れます。どの星霊がそうなのかは「星霊図鑑」に書いてあります。",
                    "隠し星霊は3種。出会うまで図鑑では「？？？」のままです。",
-                   "色違いの星霊は、色がちがうめずらしい個体で、名前の横に✨がつきます。1回目の旅ではだいたい512匹に1匹、2回目からは384匹に1匹です。"]),
+                   "色違いの星霊はとてもめずらしい個体です。捕まえると「✨色違い！」と出て、そのあとも名前の横に✨がつきます。1回目の旅ではだいたい512匹に1匹、2回目からは384匹に1匹です。"]),
                ("school", "星霊学校", [
                    "牧場にある施設です。星霊を星霊の小屋にあずけて学校に通わせると、きみが戦闘に勝つたびにその戦闘の経験値の半分をもらえます。パーティでいちばん高いレベルの星霊までしか上がりません。授業料がかかります。"]),
                ("awaken", "Lv.100から：覚醒", [
@@ -217,7 +217,7 @@ RAISE_T = {
                    "희귀 성령은 속성마다 2종씩 모두 14종으로, 야외에서 가끔만 나타납니다. 진화하지 않지만 Lv.60에 제2형태 「극・」이 됩니다. 몸이 1.3배, 기초 능력치 +20%, 성장 +6%이고 기술을 6개까지 배웁니다.",
                    "맵 위를 돌아다니지 않는 성령도 있습니다. 야외에 숨어 있다가 한참 걸으면 갑자기 나타납니다. 어떤 성령이 그런지는 「성령 도감」에 적혀 있습니다.",
                    "숨겨진 성령은 3종이며, 만나기 전까지 도감에 「？？？」로 나옵니다.",
-                   "이로치 성령은 색이 다른 드문 개체로, 이름 옆에 ✨가 붙습니다. 첫 번째 여행에서는 약 512마리 중 1마리, 두 번째부터는 384마리 중 1마리입니다."]),
+                   "이로치 성령은 아주 드문 특별한 개체입니다. 포획하면 「✨이로치!」가 뜨고, 그 뒤로도 이름 옆에 ✨가 붙습니다. 첫 번째 여행에서는 약 512마리 중 1마리, 두 번째부터는 384마리 중 1마리입니다."]),
                ("school", "성령 학교", [
                    "목장에 있는 시설입니다. 성령을 성령 오두막에 맡기고 학교에 보내면, 네가 전투에서 이길 때마다 그 전투 경험치의 절반을 받습니다. 파티에서 가장 레벨이 높은 성령까지만 오릅니다. 수업료가 듭니다."]),
                ("awaken", "Lv.100 이후: 각성", [
