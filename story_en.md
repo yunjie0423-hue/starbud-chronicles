@@ -8,7 +8,7 @@ I live high, high up in the sky, in an old city that floats. Long ago the people
 
 So thank you for opening me.
 
-This is a story about the four seasons. Once upon a time, on a sea whose name you could not say, five isles floated. In the middle was Morningdew Isle, where dew hangs on the tips of the grass every morning. To the east was the Spring Isle, where flowers bloom as busily as chatter. To the south was the Summer Isle, where the sun is big and the sand is hot. To the west was the Autumn Isle, where the maple leaves are as red as a hearth fire. To the north was the Winter Isle, where snow falls so quietly you can hear your own heart beat.
+This is a story about the four seasons. Once upon a time, on a sea whose name you could not say, five isles floated. In the middle was Morningdew Isle, where dew hangs on the tips of the grass every morning. To the south was the Spring Isle, where flowers bloom as busily as chatter. To the northwest was the Summer Isle, where the sun is big and the sand is hot. To the northeast was the Autumn Isle, where the maple leaves are as red as a hearth fire. To the southwest was the Winter Isle, where snow falls so quietly you can hear your own heart beat.
 
 People lived on the isles, and so did spirits. Some spirits are small enough to hide in a pocket; some are big enough to fly you over a mountain. They work with people, go on adventures with them, doze with them, and when you cry, they lay their heads gently on your knee. To the people here, spirits are not pets. They are family.
 
