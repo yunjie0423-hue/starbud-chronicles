@@ -81,13 +81,14 @@ RAISE_T = {
                    "星靈最多會 4 招。在秋島金楓村的書店買技能書，可以教牠新招；新招會換掉最後一招，被換掉的招式之後可以在星靈頁重新想起來。",
                    "項圈、護符和小飾品是星靈的裝備，可以再加能力，有的還帶屬性。"]),
                ("plus", "星靈強化", [
-                   "重複抓到的星靈可以拿來強化同一條進化線的星靈。每強化一級，全部能力 +3%，最高 +5。",
-                   "成功率：+1 一定成功，+2 是 90%，+3 是 75%，+4 是 60%，+5 是 45%。不論成功或失敗，拿去當素材的那隻都會離開；失敗時等級不會掉。",
+                   "重複抓到的星靈可以拿來強化同一條進化線的星靈。每強化一級，全部能力 +3%，最高 +10，和裝備一樣。",
+                   "成功率：+1 一定成功，+2 是 90%，+3 是 75%，+4 是 60%，+5 是 45%，+6 是 35%，+7 是 25%，+8 是 15%，+9 是 10%，+10 只有 5%。不論成功或失敗，拿去當素材的那隻都會離開；失敗時等級不會掉。",
                    "在選單「星靈」頁選一隻按「強化」；也可以打開背包的「星靈」分頁，每隻都標了目前的 +N，可以強化的會標「可強化」，還能依「同系列」或「等級」排序，從那裡直接強化。",
                    "自己孵出來的星靈也可以當素材，稀有星靈也不例外。"]),
                ("hatch", "孵蛋", [
                    "完成第四章之後，牧場會開放孵蛋屋。選兩隻 Lv.15 以上、親密度 100 以上的星靈，付 300 金幣，就會得到一顆蛋，孵出來的是其中一隻那條進化線的第一型態。",
                    "孵出來的星靈每一項素質，有一半的機會繼承父母比較好的那一邊，所以通常比野生的強一點；之後也可以拿去強化。",
+                   "血脈：父母強化得越高，小孩越強。爸媽的強化等級加起來每 +1，小孩全部能力多 0.25%（兩隻 +10 就是 +5%），繼承到好素質的機會也多 2.5%（兩隻 +10 一定拿到比較好的那一邊）。強化等級本身不會遺傳，小孩從 +0 開始。",
                    "放進孵蛋屋之後，每打贏一場戰鬥蛋就會長大一點，大約 8 場就孵出來了。孵蛋屋同時最多放 2 顆蛋。偶爾會孵出異色的星靈，「寵物培育」的技能等級越高越容易。"]),
                ("house", "家寵", [
                    "家寵是 5 個家裡常見的寵物系列：胖橘貓、法鬥、柴犬、博美和貴賓，各有 3 個型態，越長越圓。",
@@ -121,13 +122,14 @@ RAISE_T = {
                    "A spirit knows up to 4 moves. Skill books from the bookshop in Golden Maple Village on the Autumn Isle teach new ones; a new move replaces the last, and a replaced move can be remembered again from the Spirits page.",
                    "Collars, charms and trinkets are gear for spirits: more stats, some with an element."]),
                ("plus", "Strengthening spirits", [
-                   "A spirit caught twice can strengthen another of the same evolution line. Each step adds 3% to every stat, up to +5.",
-                   "Chances: +1 always works, +2 is 90%, +3 is 75%, +4 is 60% and +5 is 45%. The spirit given leaves whether it works or not; a failure never lowers the level reached.",
+                   "A spirit caught twice can strengthen another of the same evolution line. Each step adds 3% to every stat, up to +10, the same as equipment.",
+                   "Chances: +1 always works, +2 is 90%, +3 is 75%, +4 is 60%, +5 is 45%, +6 is 35%, +7 is 25%, +8 is 15%, +9 is 10% and +10 only 5%. The spirit given leaves whether it works or not; a failure never lowers the level reached.",
                    "Pick a spirit on the Spirits page of the menu and press Strengthen. Or open the Spirits tab of the bag: each spirit shows its +N, the ones that can be strengthened are marked, the list can be sorted by series or level, and you can strengthen from there.",
                    "Spirits you hatched yourself can be given too, rare ones included."]),
                ("hatch", "Eggs", [
                    "After Chapter 4 the ranch opens its hatchery. Choose two spirits at Lv.15 or above with bond 100 or more and pay 300 gold for an egg; it hatches into the first form of one parent's line.",
                    "For each stat, the young one has an even chance to take the better of its parents', so it usually comes out a little stronger than a wild one, and it can then be strengthened.",
+                   "Bloodline: the more its parents are strengthened, the stronger the young one. Every + the two parents have between them adds 0.25% to all its stats (two +10 parents: +5%) and 2.5% to the chance of taking the better parent's talents (two +10 parents: always). The strengthening itself is not passed on; the young one starts at +0.",
                    "An egg grows with every battle you win and hatches after about 8. The hatchery holds 2 eggs at a time. Now and then a shiny one hatches, more often the higher your Spirit Breeding skill."]),
                ("house", "House pets", [
                    "House pets are five lines of everyday pets: a chubby ginger cat, a French bulldog, a Shiba, a Pomeranian and a poodle, each with 3 forms that grow rounder.",
@@ -161,13 +163,14 @@ RAISE_T = {
                    "星霊が覚えられる技は4つまで。秋の島・金楓村の本屋の技の書で新しい技を教えられます。新しい技は最後の技と入れかわり、忘れた技はあとで「星霊」ページで思い出せます。",
                    "首輪、お守り、小物は星霊の装備。能力が上がり、属性つきのものもあります。"]),
                ("plus", "星霊の強化", [
-                   "2匹目以降に捕まえた星霊で、同じ進化系統の星霊を強化できます。1段階ごとに全能力+3%、最大+5。",
-                   "成功率は、+1が必ず成功、+2が90%、+3が75%、+4が60%、+5が45%。成功しても失敗しても、素材にした星霊はいなくなります。失敗しても強化段階は下がりません。",
+                   "2匹目以降に捕まえた星霊で、同じ進化系統の星霊を強化できます。1段階ごとに全能力+3%、装備と同じく最大+10。",
+                   "成功率は、+1が必ず成功、+2が90%、+3が75%、+4が60%、+5が45%、+6が35%、+7が25%、+8が15%、+9が10%、+10はたった5%。成功しても失敗しても、素材にした星霊はいなくなります。失敗しても強化段階は下がりません。",
                    "メニューの「星霊」ページで星霊を選んで「強化」。バッグの「星霊」タブからもできます。いまの+Nと「強化できる」が表示され、「同じ系統」や「レベル」で並べかえて、そのまま強化できます。",
                    "自分でふ化させた星霊も素材にできます。レア星霊も同じです。"]),
                ("hatch", "タマゴ", [
                    "第4章を終えると、牧場のふ化小屋がひらきます。Lv.15以上、なかよし度100以上の星霊を2匹えらんで300ゴールドはらうと、タマゴがもらえます。生まれるのは、どちらかの進化系統の最初の姿です。",
                    "生まれた星霊は、能力ごとに半分の確率で親の良いほうを受けつぐので、たいてい野生の子より少し強くなります。そのあと強化にも使えます。",
+                   "血脈：両親の強化が高いほど、子は強く生まれます。両親の強化段階の合計が+1ごとに、子の全能力+0.25%（+10どうしなら+5%）、良い素質を受けつぐ確率も+2.5%（+10どうしなら必ず）。強化段階そのものは受けつがれず、子は+0から始まります。",
                    "タマゴは戦闘に勝つたびに育ち、だいたい8回で生まれます。ふ化小屋に置けるのは2個まで。ときどき色違いが生まれ、「星霊の育成」のスキルが高いほど出やすくなります。"]),
                ("house", "家ペット", [
                    "家ペットは、身近なペット5系統。ぽっちゃり茶トラ、フレンチブルドッグ、柴犬、ポメラニアン、プードルで、それぞれ3つの姿があり、育つほど丸くなります。",
@@ -201,13 +204,14 @@ RAISE_T = {
                    "성령은 기술을 4개까지 배웁니다. 가을 섬 금단풍 마을 서점의 기술서로 새 기술을 가르칠 수 있습니다. 새 기술은 마지막 기술과 바뀌고, 잊은 기술은 나중에 「성령」 페이지에서 다시 떠올릴 수 있습니다.",
                    "목걸이, 부적, 장신구는 성령의 장비입니다. 능력치가 오르고, 속성이 붙은 것도 있습니다."]),
                ("plus", "성령 강화", [
-                   "두 번째로 포획한 성령으로 같은 진화 계통의 성령을 강화할 수 있습니다. 한 단계마다 모든 능력치 +3%, 최대 +5입니다.",
-                   "성공률은 +1은 반드시 성공, +2는 90%, +3은 75%, +4는 60%, +5는 45%입니다. 성공하든 실패하든 재료로 쓴 성령은 떠납니다. 실패해도 강화 단계는 내려가지 않습니다.",
+                   "두 번째로 포획한 성령으로 같은 진화 계통의 성령을 강화할 수 있습니다. 한 단계마다 모든 능력치 +3%, 장비와 같이 최대 +10입니다.",
+                   "성공률은 +1은 반드시 성공, +2는 90%, +3은 75%, +4는 60%, +5는 45%, +6은 35%, +7은 25%, +8은 15%, +9는 10%, +10은 겨우 5%입니다. 성공하든 실패하든 재료로 쓴 성령은 떠납니다. 실패해도 강화 단계는 내려가지 않습니다.",
                    "메뉴의 「성령」 페이지에서 성령을 고르고 「강화」를 누르세요. 가방의 「성령」 탭에서도 할 수 있습니다. 지금의 +N과 「강화 가능」이 표시되고, 「같은 계열」이나 「레벨」로 정렬해서 바로 강화할 수 있습니다.",
                    "직접 부화시킨 성령도 재료로 쓸 수 있습니다. 희귀 성령도 마찬가지입니다."]),
                ("hatch", "알", [
                    "제4장을 마치면 목장의 부화장이 열립니다. Lv.15 이상, 친밀도 100 이상인 성령 두 마리를 고르고 300골드를 내면 알을 받습니다. 태어나는 건 둘 중 한쪽 진화 계통의 첫 번째 모습입니다.",
                    "태어난 성령은 능력치마다 절반의 확률로 부모 중 좋은 쪽을 물려받기 때문에, 보통 야생보다 조금 강합니다. 그 뒤 강화에도 쓸 수 있습니다.",
+                   "혈맥: 부모의 강화가 높을수록 새끼가 강하게 태어납니다. 부모 강화 단계의 합이 +1마다 새끼의 모든 능력치 +0.25%(+10 둘이면 +5%), 좋은 자질을 물려받을 확률도 +2.5%(+10 둘이면 반드시)입니다. 강화 단계 자체는 물려받지 않고, 새끼는 +0부터 시작합니다.",
                    "알은 전투에서 이길 때마다 자라서 8번쯤 이기면 태어납니다. 부화장에는 알을 2개까지 둘 수 있습니다. 가끔 이로치가 태어나며, 「성령 육성」 스킬이 높을수록 잘 나옵니다."]),
                ("house", "반려동물", [
                    "반려동물은 주변에서 흔히 보는 애완동물 5계통입니다. 통통한 치즈 고양이, 프렌치 불도그, 시바견, 포메라니안, 푸들이며 각각 3가지 모습이 있고 클수록 동글동글해집니다.",
@@ -354,7 +358,7 @@ FAQ_MORE = {
         ("第二趟旅程（物語之書）是什麼？", ["打完最後一章之後，可以打開物語之書，再走一次故事。這會開一個新的存檔，打完的那個存檔不會動到。",
                                         "可以帶著現在的主角（等級、職業、裝備都留著），敵人會強很多；也可以重新從 Lv.1 開始。不論哪一種，所有星靈、圖鑑、照片、時裝、家具和牧場、收藏品、生活技能，以及試煉塔和競技場的紀錄都會留下來。",
                                         "第二趟的敵人是 1.3 倍強（第三趟以後 1.6 倍），有只在這時出現的隱藏守護者，通往旭日島和皓月島的路也會打開。"]),
-        ("成就和稱號在哪裡看？", ["選單的「圖鑑」頁按「看成就」，一共 45 個（iPhone、iPad 上也會記在 Game Center）。完成的成就可以按「設為稱號」，掛在名字上。"]),
+        ("成就和稱號在哪裡看？", ["選單的「圖鑑」頁按「看成就」，一共 46 個（iPhone、iPad 上也會記在 Game Center）。完成的成就可以按「設為稱號」，掛在名字上。"]),
         ("虛寶碼怎麼用？", ["打開選單的「設定」，按「虛寶碼」旁的「輸入」，貼上碼就能領獎勵。虛寶碼會在粉絲專頁的活動免費送，家寵和蓬蓬雲也是用虛寶碼領的。"]),
         ("Lv.100 之後還能變強嗎？", ["可以。Lv.100 之後的經驗會變成「星芽熟練度」，每升一級得到 1 點，到冒險公會分配到探險、生活、星靈、戰鬥四區。",
                                   "星靈可以覺醒到 5 星（請看「星靈養成」）。主角可以在冒險公會換成別的職業並精通它，精通到 10 會得到那個職業的印記，八個職業都精通會得到稱號「萬象旅人」。",
@@ -370,7 +374,7 @@ FAQ_MORE = {
         ("What is the second journey (the Book of Tales)?", ["After the last chapter you can open the Book of Tales and live the story again. It starts a new save; the finished one is never touched.",
                                                              "Take your hero as they are (level, class and gear) against much stronger foes, or start fresh from Lv.1. Either way you keep every spirit, the guide, photos, outfits, furniture and the ranch, keepsakes, life skills, and your tower and Arena records.",
                                                              "Foes are 1.3 times as strong the second time (1.6 times from the third), hidden guardians appear only then, and the ways to the Sunrise Isle and the Bright Moon Isle open."]),
-        ("Where are achievements and titles?", ["Press Show achievements on the Guide page of the menu: there are 45 (on iPhone and iPad they are also kept in Game Center). A finished achievement can be worn as a title by your name (Wear as title)."]),
+        ("Where are achievements and titles?", ["Press Show achievements on the Guide page of the menu: there are 46 (on iPhone and iPad they are also kept in Game Center). A finished achievement can be worn as a title by your name (Wear as title)."]),
         ("How do I use a gift code?", ["Open Settings in the menu, press Enter next to Gift code and paste the code to get its reward. Gift codes are given out free in the fan page's events; house pets and the Puffcloud come from gift codes too."]),
         ("Can I keep growing after Lv.100?", ["Yes. Experience after Lv.100 goes into Starbud Proficiency: each level of it is a point to spend at the Adventurers' Guild in four zones (Exploring, Life, Spirits and Battle).",
                                               "Spirits can be awakened to 5 stars (see Raising spirits). Your hero can change to another class at the guild and master it; mastery 10 gives that class's emblem, and mastering all eight earns the title Wanderer of All Paths.",
@@ -386,7 +390,7 @@ FAQ_MORE = {
         ("2回目の旅（物語の書）って？", ["最後の章を終えると、物語の書をひらいて、もう一度物語を旅できます。新しいセーブデータになり、クリアしたデータはそのまま残ります。",
                                       "いまの主人公（レベル、職業、装備）のまま、ずっと強い敵と戦うことも、Lv.1からやり直すこともできます。どちらでも、すべての星霊、図鑑、写真、着せかえ、家具と牧場、コレクション、生活スキル、試練の塔と闘技場の記録は引きつがれます。",
                                       "2回目の敵は1.3倍強く（3回目からは1.6倍）、そのときだけ現れる隠れた守護者がいて、旭日島と皓月島への道もひらきます。"]),
-        ("実績と称号はどこで見られる？", ["メニューの「図鑑」ページで「実績を見る」を押します。全部で45個（iPhoneとiPadではGame Centerにも記録されます）。達成した実績は「称号にする」で名前につけられます。"]),
+        ("実績と称号はどこで見られる？", ["メニューの「図鑑」ページで「実績を見る」を押します。全部で46個（iPhoneとiPadではGame Centerにも記録されます）。達成した実績は「称号にする」で名前につけられます。"]),
         ("ギフトコードの使い方は？", ["メニューの「設定」をひらき、「ギフトコード」の「入力」を押して、コードを貼りつけると報酬がもらえます。ギフトコードはFacebookページのイベントで無料で配っています。家ペットとモコモコグモもギフトコードで受け取ります。"]),
         ("Lv.100からも強くなれる？", ["なれます。Lv.100からの経験値は「星芽の熟練度」になり、1レベルごとに1ポイント。冒険者ギルドで、探検・生活・星霊・戦闘の4つのエリアにふりわけます。",
                                    "星霊は5つ星まで覚醒できます（「星霊の育て方」を見てください）。主人公は冒険者ギルドで別の職業になってきわめることができ、きわめ度10でその職業の印をもらえます。8つの職業すべてをきわめると称号「万象の旅人」がもらえます。",
@@ -402,7 +406,7 @@ FAQ_MORE = {
         ("두 번째 여행(이야기의 책)은 무엇인가요?", ["마지막 장을 마치면 이야기의 책을 펼쳐 이야기를 다시 여행할 수 있습니다. 새 저장 데이터가 만들어지고, 끝낸 데이터는 그대로 남습니다.",
                                                   "지금의 주인공(레벨, 직업, 장비)으로 훨씬 강한 적과 싸울 수도 있고, Lv.1부터 새로 시작할 수도 있습니다. 어느 쪽이든 모든 성령, 도감, 사진, 의상, 가구와 목장, 수집품, 생활 스킬, 시련의 탑과 투기장 기록은 이어집니다.",
                                                   "두 번째 여행의 적은 1.3배 강하고(세 번째부터 1.6배), 그때만 나타나는 숨겨진 수호자가 있으며, 욱일섬과 호월섬으로 가는 길도 열립니다."]),
-        ("업적과 칭호는 어디서 보나요?", ["메뉴의 「도감」 페이지에서 「업적 보기」를 누르세요. 모두 45개입니다(iPhone과 iPad에서는 Game Center에도 기록됩니다). 달성한 업적은 「칭호로 설정」으로 이름에 달 수 있습니다."]),
+        ("업적과 칭호는 어디서 보나요?", ["메뉴의 「도감」 페이지에서 「업적 보기」를 누르세요. 모두 46개입니다(iPhone과 iPad에서는 Game Center에도 기록됩니다). 달성한 업적은 「칭호로 설정」으로 이름에 달 수 있습니다."]),
         ("쿠폰 코드는 어떻게 쓰나요?", ["메뉴의 「설정」을 열고 「쿠폰 코드」 옆의 「입력」을 눌러 코드를 붙여 넣으면 보상을 받습니다. 쿠폰 코드는 페이스북 페이지 이벤트에서 무료로 나눠 줍니다. 반려동물과 몽실구름도 쿠폰 코드로 받습니다."]),
         ("Lv.100 이후에도 강해질 수 있나요?", ["네. Lv.100 이후의 경험치는 「별싹 숙련도」가 되어 한 레벨마다 1포인트를 얻고, 모험가 길드에서 탐험·생활·성령·전투 네 구역에 나눠 씁니다.",
                                                "성령은 5성까지 각성할 수 있습니다(「성령 키우기」를 보세요). 주인공은 모험가 길드에서 다른 직업으로 바꿔 정통할 수 있고, 정통 10이 되면 그 직업의 인장을 받습니다. 여덟 직업을 모두 정통하면 칭호 「만상의 여행자」를 얻습니다.",
