@@ -154,9 +154,10 @@ def main():
         if not s:
             continue
         el = ELEM.get(s.get("element", ""), ("無", "None"))
-        books.append({"icon": icon(i["id"]), "name": [s["name"], s.get("name_en", s["name"])], "element": list(el), "mp": s["mp_cost"],
+        books.append({"icon": icon(i["id"]), "name": [s["name"], s.get("name_en", s["name"])], "element": list(el), "el": s.get("element", "") or "none", "mp": s["mp_cost"],
                       "effect": [effect(s, False), effect(s, True)], "price": i["price"], "from": sources(i)})
-    books.sort(key=lambda b: (b["price"], b["name"][1]))
+    EL_ORDER = ["fire", "water", "wood", "earth", "metal", "light", "dark", "none"]      # by element, then by price
+    books.sort(key=lambda b: (EL_ORDER.index(b["el"]) if b["el"] in EL_ORDER else 99, b["price"], b["name"][1]))
     out["books"] = books
     PASSIVE = {"atk": ("攻擊 +%d%%", "Attack +%d%%"), "def": ("防禦 +%d%%", "Defence +%d%%"), "spd": ("速度 +%d%%", "Speed +%d%%"),
                "matk": ("魔攻 +%d%%", "Magic +%d%%"), "mdef": ("魔防 +%d%%", "Magic Defence +%d%%"), "hp": ("最大 HP +%d%%", "Max HP +%d%%"),

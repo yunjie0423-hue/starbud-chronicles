@@ -632,6 +632,48 @@
          "qty": 5
         }
        ]
+      },
+      {
+       "id": "s_a03",
+       "name": [
+        "缺頁的古書",
+        "The Book with Missing Pages"
+       ],
+       "intro": [
+        "這本圖鑑缺了好幾頁。你見過四十種星靈了嗎？",
+        "This guide is missing pages. Have you seen forty kinds of spirit?"
+       ],
+       "giver": {
+        "id": "fernan",
+        "pic": "npc_fernan.webp",
+        "name": [
+         "費南",
+         "Fernan"
+        ]
+       },
+       "level": 37,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "見過 40 種星靈",
+         "en": "See 40 kinds of spirits",
+         "ja": "星霊を40種類見つける",
+         "ko": "성령 40종 발견"
+        }
+       ],
+       "gold": 1100,
+       "xp": 1480,
+       "items": [
+        {
+         "icon": "book_p_star_rain",
+         "name": [
+          "技能書：星雨",
+          "Skill Book: Star Rain"
+         ],
+         "qty": 1
+        }
+       ]
       }
      ],
      "lv": 5
@@ -1940,48 +1982,6 @@
          "name": [
           "影紋小飾品",
           "Shademark Trinket"
-         ],
-         "qty": 1
-        }
-       ]
-      },
-      {
-       "id": "s_a03",
-       "name": [
-        "缺頁的古書",
-        "The Book with Missing Pages"
-       ],
-       "intro": [
-        "這本圖鑑缺了好幾頁。你見過四十種星靈了嗎？",
-        "This guide is missing pages. Have you seen forty kinds of spirit?"
-       ],
-       "giver": {
-        "id": "fernan",
-        "pic": "npc_fernan.webp",
-        "name": [
-         "費南",
-         "Fernan"
-        ]
-       },
-       "level": 37,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "見過 40 種星靈",
-         "en": "See 40 kinds of spirits",
-         "ja": "星霊を40種類見つける",
-         "ko": "성령 40종 발견"
-        }
-       ],
-       "gold": 1100,
-       "xp": 1480,
-       "items": [
-        {
-         "icon": "book_p_star_rain",
-         "name": [
-          "技能書：星雨",
-          "Skill Book: Star Rain"
          ],
          "qty": 1
         }

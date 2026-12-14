@@ -171,10 +171,10 @@
     "Stardew Potion"
    ],
    "effect": [
-    "HP 回復 2200",
-    "Restores 2200 HP"
+    "HP 回復 1500",
+    "Restores 1500 HP"
    ],
-   "price": 1200,
+   "price": 900,
    "special": false,
    "region": [
     "冬島",
@@ -255,10 +255,10 @@
     "Stardew Ether"
    ],
    "effect": [
-    "MP 回復 800",
-    "Restores 800 MP"
+    "MP 回復 500",
+    "Restores 500 MP"
    ],
-   "price": 1500,
+   "price": 1000,
    "special": false,
    "region": [
     "冬島",
@@ -675,8 +675,8 @@
     "Sunrise Nectar"
    ],
    "effect": [
-    "MP 回復 900",
-    "Restores 900 MP"
+    "MP 回復 700",
+    "Restores 700 MP"
    ],
    "price": 2100,
    "special": true,
@@ -2496,285 +2496,13 @@
     "火",
     "Fire"
    ],
+   "el": "fire",
    "mp": 4,
    "effect": [
     "魔法傷害 125%（火）",
     "Magic damage 125% (fire)"
    ],
    "price": 300,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_ice_shard",
-   "name": [
-    "冰刺",
-    "Ice Shard"
-   ],
-   "element": [
-    "水",
-    "Water"
-   ],
-   "mp": 5,
-   "effect": [
-    "物理傷害 120%（水）、緩速 2 回合（30%）",
-    "Physical damage 120% (water), Slow 2 turns (30%)"
-   ],
-   "price": 345,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_quake",
-   "name": [
-    "地鳴",
-    "Quake"
-   ],
-   "element": [
-    "土",
-    "Earth"
-   ],
-   "mp": 10,
-   "effect": [
-    "物理傷害 90%（土）",
-    "Physical damage 90% (earth)"
-   ],
-   "price": 390,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_sand",
-   "name": [
-    "揚沙",
-    "Sand Throw"
-   ],
-   "element": [
-    "無",
-    "None"
-   ],
-   "mp": 5,
-   "effect": [
-    "破甲 3 回合（65%）",
-    "Armor Break 3 turns (65%)"
-   ],
-   "price": 435,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_flash",
-   "name": [
-    "閃光",
-    "Flash"
-   ],
-   "element": [
-    "光",
-    "Light"
-   ],
-   "mp": 6,
-   "effect": [
-    "魔法傷害 115%（光）、暈眩 1 回合（15%）",
-    "Magic damage 115% (light), Stun 1 turn (15%)"
-   ],
-   "price": 480,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_holy_guard",
-   "name": [
-    "光盾",
-    "Light Guard"
-   ],
-   "element": [
-    "無",
-    "None"
-   ],
-   "mp": 6,
-   "effect": [
-    "護盾 2 回合（強度＝魔攻 110%）、先手",
-    "Shield 2 turns (strength = 110% of Magic), goes first"
-   ],
-   "price": 525,
-   "from": [
-    "商店、寶箱",
-    "Shops, Chests"
-   ]
-  },
-  {
-   "icon": "book_p_star_rain",
-   "name": [
-    "星雨",
-    "Star Rain"
-   ],
-   "element": [
-    "光",
-    "Light"
-   ],
-   "mp": 11,
-   "effect": [
-    "魔法傷害 90%（光）",
-    "Magic damage 90% (light)"
-   ],
-   "price": 570,
-   "from": [
-    "商店、任務",
-    "Shops, Quests"
-   ]
-  },
-  {
-   "icon": "book_p_shadow_ball",
-   "name": [
-    "影球",
-    "Shadow Ball"
-   ],
-   "element": [
-    "暗",
-    "Dark"
-   ],
-   "mp": 5,
-   "effect": [
-    "魔法傷害 130%（暗）",
-    "Magic damage 130% (dark)"
-   ],
-   "price": 615,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_curse",
-   "name": [
-    "低語",
-    "Whisper"
-   ],
-   "element": [
-    "無",
-    "None"
-   ],
-   "mp": 6,
-   "effect": [
-    "沉默 2 回合（60%）",
-    "Silence 2 turns (60%)"
-   ],
-   "price": 660,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_night_veil",
-   "name": [
-    "夜幕",
-    "Night Veil"
-   ],
-   "element": [
-    "暗",
-    "Dark"
-   ],
-   "mp": 10,
-   "effect": [
-    "魔法傷害 88%（暗）",
-    "Magic damage 88% (dark)"
-   ],
-   "price": 705,
-   "from": [
-    "商店、任務",
-    "Shops, Quests"
-   ]
-  },
-  {
-   "icon": "book_p_moon_heal",
-   "name": [
-    "月光",
-    "Moonlight"
-   ],
-   "element": [
-    "無",
-    "None"
-   ],
-   "mp": 6,
-   "effect": [
-    "回復 125%、先手",
-    "Heals 125%, goes first"
-   ],
-   "price": 750,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_cheer",
-   "name": [
-    "打氣",
-    "Cheer"
-   ],
-   "element": [
-    "無",
-    "None"
-   ],
-   "mp": 5,
-   "effect": [
-    "再生 3 回合",
-    "Regen 3 turns"
-   ],
-   "price": 795,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_gear_spin",
-   "name": [
-    "齒輪旋擊",
-    "Gear Spin"
-   ],
-   "element": [
-    "土",
-    "Earth"
-   ],
-   "mp": 6,
-   "effect": [
-    "物理傷害 140%（土）",
-    "Physical damage 140% (earth)"
-   ],
-   "price": 840,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_wing_slash",
-   "name": [
-    "翼斬",
-    "Wing Slash"
-   ],
-   "element": [
-    "光",
-    "Light"
-   ],
-   "mp": 5,
-   "effect": [
-    "物理傷害 135%（光）",
-    "Physical damage 135% (light)"
-   ],
-   "price": 885,
    "from": [
     "商店",
     "Shops"
@@ -2790,6 +2518,7 @@
     "火",
     "Fire"
    ],
+   "el": "fire",
    "mp": 11,
    "effect": [
     "魔法傷害 92%（火）、燃燒 2 回合（20%）",
@@ -2802,27 +2531,6 @@
    ]
   },
   {
-   "icon": "book_p_frost_breath",
-   "name": [
-    "寒息",
-    "Frost Breath"
-   ],
-   "element": [
-    "水",
-    "Water"
-   ],
-   "mp": 10,
-   "effect": [
-    "魔法傷害 85%（水）、冰凍 1 回合（12%）",
-    "Magic damage 85% (water), Freeze 1 turn (12%)"
-   ],
-   "price": 975,
-   "from": [
-    "商店、任務",
-    "Shops, Quests"
-   ]
-  },
-  {
    "icon": "book_p_fire_bite",
    "name": [
     "火焰咬",
@@ -2832,6 +2540,7 @@
     "火",
     "Fire"
    ],
+   "el": "fire",
    "mp": 4,
    "effect": [
     "物理傷害 130%（火）、燃燒 2 回合（20%）",
@@ -2853,6 +2562,7 @@
     "火",
     "Fire"
    ],
+   "el": "fire",
    "mp": 9,
    "effect": [
     "魔法傷害 85%（火）",
@@ -2865,6 +2575,50 @@
    ]
   },
   {
+   "icon": "book_p_ice_shard",
+   "name": [
+    "冰刺",
+    "Ice Shard"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "mp": 5,
+   "effect": [
+    "物理傷害 120%（水）、緩速 2 回合（30%）",
+    "Physical damage 120% (water), Slow 2 turns (30%)"
+   ],
+   "price": 345,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_frost_breath",
+   "name": [
+    "寒息",
+    "Frost Breath"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "mp": 10,
+   "effect": [
+    "魔法傷害 85%（水）、冰凍 1 回合（12%）",
+    "Magic damage 85% (water), Freeze 1 turn (12%)"
+   ],
+   "price": 975,
+   "from": [
+    "商店、任務",
+    "Shops, Quests"
+   ]
+  },
+  {
    "icon": "book_p_bubble",
    "name": [
     "泡泡",
@@ -2874,33 +2628,13 @@
     "水",
     "Water"
    ],
+   "el": "water",
    "mp": 4,
    "effect": [
     "魔法傷害 125%（水）",
     "Magic damage 125% (water)"
    ],
    "price": 1110,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_shell",
-   "name": [
-    "縮殼",
-    "Withdraw"
-   ],
-   "element": [
-    "無",
-    "None"
-   ],
-   "mp": 4,
-   "effect": [
-    "護盾 2 回合（強度＝魔攻 120%）、先手",
-    "Shield 2 turns (strength = 120% of Magic), goes first"
-   ],
-   "price": 1155,
    "from": [
     "商店",
     "Shops"
@@ -2916,6 +2650,7 @@
     "水",
     "Water"
    ],
+   "el": "water",
    "mp": 10,
    "effect": [
     "魔法傷害 90%（水）",
@@ -2937,12 +2672,409 @@
     "木",
     "Wood"
    ],
+   "el": "wood",
    "mp": 4,
    "effect": [
     "物理傷害 125%（木）",
     "Physical damage 125% (wood)"
    ],
    "price": 1245,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_vine_whip",
+   "name": [
+    "藤鞭",
+    "Vine Whip"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "mp": 6,
+   "effect": [
+    "物理傷害 110%（木）、緩速 2 回合（30%）",
+    "Physical damage 110% (wood), Slow 2 turns (30%)"
+   ],
+   "price": 1335,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_sting",
+   "name": [
+    "蜂針",
+    "Sting"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "mp": 4,
+   "effect": [
+    "物理傷害 110%（木）、中毒 2 回合（30%）",
+    "Physical damage 110% (wood), Poison 2 turns (30%)"
+   ],
+   "price": 1695,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_quake",
+   "name": [
+    "地鳴",
+    "Quake"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "mp": 10,
+   "effect": [
+    "物理傷害 90%（土）",
+    "Physical damage 90% (earth)"
+   ],
+   "price": 390,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_gear_spin",
+   "name": [
+    "齒輪旋擊",
+    "Gear Spin"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "mp": 6,
+   "effect": [
+    "物理傷害 140%（土）",
+    "Physical damage 140% (earth)"
+   ],
+   "price": 840,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_rock",
+   "name": [
+    "落石",
+    "Rock Drop"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "mp": 5,
+   "effect": [
+    "物理傷害 130%（土）",
+    "Physical damage 130% (earth)"
+   ],
+   "price": 1470,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_flash",
+   "name": [
+    "閃光",
+    "Flash"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "mp": 6,
+   "effect": [
+    "魔法傷害 115%（光）、暈眩 1 回合（15%）",
+    "Magic damage 115% (light), Stun 1 turn (15%)"
+   ],
+   "price": 480,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_star_rain",
+   "name": [
+    "星雨",
+    "Star Rain"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "mp": 11,
+   "effect": [
+    "魔法傷害 90%（光）",
+    "Magic damage 90% (light)"
+   ],
+   "price": 570,
+   "from": [
+    "商店、任務",
+    "Shops, Quests"
+   ]
+  },
+  {
+   "icon": "book_p_wing_slash",
+   "name": [
+    "翼斬",
+    "Wing Slash"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "mp": 5,
+   "effect": [
+    "物理傷害 135%（光）",
+    "Physical damage 135% (light)"
+   ],
+   "price": 885,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_gust",
+   "name": [
+    "旋風",
+    "Gust"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "mp": 4,
+   "effect": [
+    "魔法傷害 125%（光）",
+    "Magic damage 125% (light)"
+   ],
+   "price": 1605,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_shadow_ball",
+   "name": [
+    "影球",
+    "Shadow Ball"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "mp": 5,
+   "effect": [
+    "魔法傷害 130%（暗）",
+    "Magic damage 130% (dark)"
+   ],
+   "price": 615,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_night_veil",
+   "name": [
+    "夜幕",
+    "Night Veil"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "mp": 10,
+   "effect": [
+    "魔法傷害 88%（暗）",
+    "Magic damage 88% (dark)"
+   ],
+   "price": 705,
+   "from": [
+    "商店、任務",
+    "Shops, Quests"
+   ]
+  },
+  {
+   "icon": "book_p_dark_claw",
+   "name": [
+    "黑晶爪",
+    "Dark Crystal Claw"
+   ],
+   "element": [
+    "暗",
+    "Dark"
+   ],
+   "el": "dark",
+   "mp": 5,
+   "effect": [
+    "物理傷害 135%（暗）",
+    "Physical damage 135% (dark)"
+   ],
+   "price": 1740,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_sand",
+   "name": [
+    "揚沙",
+    "Sand Throw"
+   ],
+   "element": [
+    "無",
+    "None"
+   ],
+   "el": "none",
+   "mp": 5,
+   "effect": [
+    "破甲 3 回合（65%）",
+    "Armor Break 3 turns (65%)"
+   ],
+   "price": 435,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_holy_guard",
+   "name": [
+    "光盾",
+    "Light Guard"
+   ],
+   "element": [
+    "無",
+    "None"
+   ],
+   "el": "none",
+   "mp": 6,
+   "effect": [
+    "護盾 2 回合（強度＝魔攻 110%）、先手",
+    "Shield 2 turns (strength = 110% of Magic), goes first"
+   ],
+   "price": 525,
+   "from": [
+    "商店、寶箱",
+    "Shops, Chests"
+   ]
+  },
+  {
+   "icon": "book_p_curse",
+   "name": [
+    "低語",
+    "Whisper"
+   ],
+   "element": [
+    "無",
+    "None"
+   ],
+   "el": "none",
+   "mp": 6,
+   "effect": [
+    "沉默 2 回合（60%）",
+    "Silence 2 turns (60%)"
+   ],
+   "price": 660,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_moon_heal",
+   "name": [
+    "月光",
+    "Moonlight"
+   ],
+   "element": [
+    "無",
+    "None"
+   ],
+   "el": "none",
+   "mp": 6,
+   "effect": [
+    "回復 125%、先手",
+    "Heals 125%, goes first"
+   ],
+   "price": 750,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_cheer",
+   "name": [
+    "打氣",
+    "Cheer"
+   ],
+   "element": [
+    "無",
+    "None"
+   ],
+   "el": "none",
+   "mp": 5,
+   "effect": [
+    "再生 3 回合",
+    "Regen 3 turns"
+   ],
+   "price": 795,
+   "from": [
+    "商店",
+    "Shops"
+   ]
+  },
+  {
+   "icon": "book_p_shell",
+   "name": [
+    "縮殼",
+    "Withdraw"
+   ],
+   "element": [
+    "無",
+    "None"
+   ],
+   "el": "none",
+   "mp": 4,
+   "effect": [
+    "護盾 2 回合（強度＝魔攻 120%）、先手",
+    "Shield 2 turns (strength = 120% of Magic), goes first"
+   ],
+   "price": 1155,
    "from": [
     "商店",
     "Shops"
@@ -2958,6 +3090,7 @@
     "無",
     "None"
    ],
+   "el": "none",
    "mp": 5,
    "effect": [
     "回復 110%、先手",
@@ -2970,27 +3103,6 @@
    ]
   },
   {
-   "icon": "book_p_vine_whip",
-   "name": [
-    "藤鞭",
-    "Vine Whip"
-   ],
-   "element": [
-    "木",
-    "Wood"
-   ],
-   "mp": 6,
-   "effect": [
-    "物理傷害 110%（木）、緩速 2 回合（30%）",
-    "Physical damage 110% (wood), Slow 2 turns (30%)"
-   ],
-   "price": 1335,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
    "icon": "book_p_body_slam",
    "name": [
     "猛撞",
@@ -3000,6 +3112,7 @@
     "無",
     "None"
    ],
+   "el": "none",
    "mp": 4,
    "effect": [
     "物理傷害 130%",
@@ -3021,33 +3134,13 @@
     "無",
     "None"
    ],
+   "el": "none",
    "mp": 6,
    "effect": [
     "護盾 2 回合（強度＝魔攻 100%）、先手",
     "Shield 2 turns (strength = 100% of Magic), goes first"
    ],
    "price": 1425,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_rock",
-   "name": [
-    "落石",
-    "Rock Drop"
-   ],
-   "element": [
-    "土",
-    "Earth"
-   ],
-   "mp": 5,
-   "effect": [
-    "物理傷害 130%（土）",
-    "Physical damage 130% (earth)"
-   ],
-   "price": 1470,
    "from": [
     "商店",
     "Shops"
@@ -3063,6 +3156,7 @@
     "無",
     "None"
    ],
+   "el": "none",
    "mp": 4,
    "effect": [
     "物理傷害 120%",
@@ -3084,33 +3178,13 @@
     "無",
     "None"
    ],
+   "el": "none",
    "mp": 6,
    "effect": [
     "睡眠 2 回合（55%）",
     "Sleep 2 turns (55%)"
    ],
    "price": 1560,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_gust",
-   "name": [
-    "旋風",
-    "Gust"
-   ],
-   "element": [
-    "光",
-    "Light"
-   ],
-   "mp": 4,
-   "effect": [
-    "魔法傷害 125%（光）",
-    "Magic damage 125% (light)"
-   ],
-   "price": 1605,
    "from": [
     "商店",
     "Shops"
@@ -3126,54 +3200,13 @@
     "無",
     "None"
    ],
+   "el": "none",
    "mp": 5,
    "effect": [
     "中毒 3 回合（70%）",
     "Poison 3 turns (70%)"
    ],
    "price": 1650,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_sting",
-   "name": [
-    "蜂針",
-    "Sting"
-   ],
-   "element": [
-    "木",
-    "Wood"
-   ],
-   "mp": 4,
-   "effect": [
-    "物理傷害 110%（木）、中毒 2 回合（30%）",
-    "Physical damage 110% (wood), Poison 2 turns (30%)"
-   ],
-   "price": 1695,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "book_p_dark_claw",
-   "name": [
-    "黑晶爪",
-    "Dark Crystal Claw"
-   ],
-   "element": [
-    "暗",
-    "Dark"
-   ],
-   "mp": 5,
-   "effect": [
-    "物理傷害 135%（暗）",
-    "Physical damage 135% (dark)"
-   ],
-   "price": 1740,
    "from": [
     "商店",
     "Shops"

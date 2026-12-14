@@ -411,6 +411,7 @@ p { margin: 0; }
 .sp .tags span { font-size: 12px; padding: 1px 9px; border-radius: 999px; background: #f1ecdc; color: var(--ink); }
 .sp .tags .rare { background: var(--sun); }
 .sp .tags .el { color: #fff; }
+.eltag { display: inline-block; padding: 1px 10px; border-radius: 999px; background: #8f8a7c; color: #fff; font-size: 13px; white-space: nowrap; }
 .el.fire { background: #e2552c !important; } .el.water { background: #2f86d6 !important; } .el.wood { background: #3f9a3a !important; }
 .el.earth { background: #a8742f !important; } .el.metal { background: #7f8496 !important; } .el.light { background: #d39a12 !important; } .el.dark { background: #6a4fb0 !important; }
 .page main .sp .where { margin: 0; padding: 0; list-style: none; font-size: 13.5px; line-height: 1.45; color: var(--ink); }

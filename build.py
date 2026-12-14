@@ -607,6 +607,9 @@ def items_page(lang):
             else:
                 cells = ['<th scope="row">%s</th>' % e(nm)]
             for v in r[1:]:
+                if isinstance(v, tuple):                   # (element id, element name): a tag in the element's colour
+                    cells.append('<td><span class="eltag el %s">%s</span></td>' % (v[0], e(v[1])))
+                    continue
                 cells.append('<td class="num">%s</td>' % e(str(v)) if isinstance(v, int) else "<td>%s</td>" % e(v))
             body.append("<tr>%s</tr>" % "".join(cells))
         return h + "".join(body) + "</tbody></table></div>"
@@ -628,7 +631,7 @@ def items_page(lang):
             '<details><summary>%s (%d)</summary>%s</details>' % (e(g["region"][li]), len(g["rows"]), table(cols, [
             [(r["icon"], r["name"][li]), r["effect"][li], k["battles"] % r["battles"], r["price"], r["from"][li]] for r in g["rows"]])))
     out.append('<section class="cls" id="dishes"><h2>%s</h2><p>%s</p>%s<p class="back"><a href="#list">%s</a></p></section>' % (e(h), e(p), "".join(parts), e(k["top"])))
-    section("books", [[(r["icon"], r["name"][li]), r["element"][li], r["mp"], r["effect"][li], r["price"]] for r in d["books"]])
+    section("books", [[(r["icon"], r["name"][li]), (r.get("el", "none"), r["element"][li]), r["mp"], r["effect"][li], r["price"]] for r in d["books"]])
     section("insights", [[(r["icon"], r["name"][li]), r["effect"][li], r["price"], r["from"][li]] for r in d["insights"]])
     section("scrolls", [[(r["icon"], r["name"][li]), r["desc"][li], r["price"]] for r in d["scrolls"]])
     gp = k["gear_p"]
