@@ -534,7 +534,7 @@ ITM_T = {
            "toc": "這一頁有", "price": "價格", "from": "哪裡拿", "region": "地區",
            "potions": ("回復道具", "戰鬥中和地圖上都能用。HP、MP 的數字是固定回復量；寫著「特產」的是各島的特色飲料，同時回復又治狀態。夥伴倒下時，用復甦類道具讓牠站起來。", ["道具", "效果", "價格", "哪裡拿"]),
            "special": "特產",
-           "balls": ("星靈球", "戰鬥中對野生星靈丟出。捕捉率會乘上球的倍率；野生星靈的 HP 越低、身上有睡眠或束縛之類的狀態，越好抓。特殊球平常和普通的星靈球一樣，條件成立時倍率加倍：選球時球的下面會變綠色、打勾，丟出去還會跳出「效果發揮！」。", ["球", "捕捉率", "條件成立時", "價格", "哪裡拿"]),
+           "balls": ("星靈球", "戰鬥中對野生星靈丟出。捕捉率會乘上球的倍率；野生星靈的 HP 越低、身上有睡眠或束縛之類的狀態，越好抓。", ["球", "捕捉率", "價格", "哪裡拿"]),
            "snacks": ("星靈零食", "在選單的星靈頁「餵食」。增加親密度；親密度高的星靈戰鬥時表現更好、心情也比較好。每種零食都有最愛它的星靈系列，餵給牠們效果更好。", ["零食", "親密度", "最愛的星靈", "價格", "哪裡拿"]),
            "dishes": ("料理", "吃下去之後的幾場戰鬥裡效果都在（同時只能有一種料理效果）。在食堂買，或在料理台用素材自己做；各島有各島的菜。", ["料理", "效果", "持續", "價格", "哪裡拿"]),
            "battles": "%d 場戰鬥",
@@ -559,7 +559,7 @@ ITM_T = {
            "toc": "On this page", "price": "Price", "from": "Where to get it", "region": "Isle",
            "potions": ("Restoratives", "Usable in battle and on the map. HP and MP figures are fixed amounts. The ones marked Specialty are each isle's own drinks, which restore and cure at once. Use a revival item to get a fallen partner back on its feet.", ["Item", "Effect", "Price", "Where to get it"]),
            "special": "Specialty",
-           "balls": ("Spirit balls", "Thrown at a wild spirit in battle. The catch rate is multiplied by the ball's rate; the lower the wild spirit's HP, and with a status such as Sleep or Bind on it, the easier it is. A special ball works like a plain spirit ball, and doubles when its condition is met: in the ball list it turns green with a tick, and the throw shows “Ball bonus!”", ["Ball", "Catch rate", "When its condition is met", "Price", "Where to get it"]),
+           "balls": ("Spirit balls", "Thrown at a wild spirit in battle. The catch rate is multiplied by the ball's rate; the lower the wild spirit's HP, and with a status such as Sleep or Bind on it, the easier it is.", ["Ball", "Catch rate", "Price", "Where to get it"]),
            "snacks": ("Spirit snacks", "Fed from the Spirits page of the menu. They raise bond; a spirit with a high bond does better in battle and stays in a better mood. Each snack has a spirit line that loves it, and works better on them.", ["Snack", "Bond", "Loved by", "Price", "Where to get it"]),
            "dishes": ("Dishes", "Their effect lasts for the next few battles (one dish at a time). Buy them at a diner or cook them yourself from materials; every isle has its own food.", ["Dish", "Effect", "Lasts", "Price", "Where to get it"]),
            "battles": "%d battles",
@@ -618,7 +618,7 @@ def items_page(lang):
 
     section("potions", [[(r["icon"], r["name"][li] + ("（%s）" % k["special"] if r["special"] and not west(lang) else (" (%s)" % k["special"] if r["special"] else ""))),
                          r["effect"][li], r["price"], r["from"][li]] for r in d["potions"]])
-    section("balls", [[(r["icon"], r["name"][li]), r["rate"], r["special"][li], r["price"], r["from"][li]] for r in d["balls"]])
+    section("balls", [[(r["icon"], r["name"][li]), r["rate"], r["price"], r["from"][li]] for r in d["balls"]])
     section("snacks", [[(r["icon"], r["name"][li]), "+%d" % r["bond"], r["fav"][li], r["price"], r["from"][li]] for r in d["snacks"]])
     h, p, cols = k["dishes"]
     parts = []

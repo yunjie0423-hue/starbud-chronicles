@@ -1200,10 +1200,10 @@
        "xp": 560,
        "items": [
         {
-         "icon": "ball_forest",
+         "icon": "ball_ultra",
          "name": [
-          "森林球",
-          "Forest Ball"
+          "特級星靈球",
+          "Ultra Spirit Ball"
          ],
          "qty": 3
         }
@@ -1483,10 +1483,10 @@
        "xp": 880,
        "items": [
         {
-         "icon": "ball_tide",
+         "icon": "ball_ultra",
          "name": [
-          "潮汐球",
-          "Tide Ball"
+          "特級星靈球",
+          "Ultra Spirit Ball"
          ],
          "qty": 3
         }
@@ -2663,10 +2663,10 @@
        "xp": 2120,
        "items": [
         {
-         "icon": "ball_quick",
+         "icon": "ball_ultra",
          "name": [
-          "迅捷球",
-          "Swift Ball"
+          "特級星靈球",
+          "Ultra Spirit Ball"
          ],
          "qty": 3
         }
@@ -3337,10 +3337,10 @@
        "xp": 3040,
        "items": [
         {
-         "icon": "ball_bond",
+         "icon": "ball_ultra",
          "name": [
-          "羈絆球",
-          "Bond Ball"
+          "特級星靈球",
+          "Ultra Spirit Ball"
          ],
          "qty": 3
         }

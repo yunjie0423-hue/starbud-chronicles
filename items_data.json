@@ -1,17 +1,17 @@
 {
  "counts": {
   "potion": 34,
-  "ball": 8,
+  "ball": 3,
   "food": 20,
   "material": 163,
   "accessory": 48,
-  "pet_gear": 43,
+  "pet_gear": 44,
   "key": 43,
   "weapon": 96,
   "armor": 144,
   "dish": 76,
   "skill_book": 60,
-  "furniture": 150,
+  "furniture": 152,
   "cosmetic": 66,
   "collectible": 80,
   "scroll": 2
@@ -779,91 +779,6 @@
     "—"
    ],
    "price": 300,
-   "from": [
-    "商店、任務",
-    "Shops, Quests"
-   ]
-  },
-  {
-   "icon": "ball_forest",
-   "name": [
-    "森林球",
-    "Forest Ball"
-   ],
-   "rate": "×1",
-   "special": [
-    "對木屬性的星靈 ×2",
-    "×2 against Wood spirits"
-   ],
-   "price": 260,
-   "from": [
-    "商店、任務",
-    "Shops, Quests"
-   ]
-  },
-  {
-   "icon": "ball_tide",
-   "name": [
-    "潮汐球",
-    "Tide Ball"
-   ],
-   "rate": "×1",
-   "special": [
-    "對水屬性的星靈 ×2",
-    "×2 against Water spirits"
-   ],
-   "price": 260,
-   "from": [
-    "商店、任務",
-    "Shops, Quests"
-   ]
-  },
-  {
-   "icon": "ball_night",
-   "name": [
-    "夜光球",
-    "Night Glow Ball"
-   ],
-   "rate": "×1",
-   "special": [
-    "在夜晚 ×2（皓月島整天都算夜晚）",
-    "×2 at night (all day on the Bright Moon Isle)"
-   ],
-   "price": 320,
-   "from": [
-    "商店",
-    "Shops"
-   ]
-  },
-  {
-   "icon": "ball_quick",
-   "name": [
-    "迅捷球",
-    "Swift Ball"
-   ],
-   "rate": "×1",
-   "special": [
-    "戰鬥的第 1 回合丟出 ×2",
-    "×2 when thrown in the first round"
-   ],
-   "price": 320,
-   "from": [
-    "商店、任務",
-    "Shops, Quests"
-   ]
-  },
-  {
-   "icon": "ball_bond",
-   "name": [
-    "羈絆球",
-    "Bond Ball"
-   ],
-   "rate": "×1",
-   "special": [
-    "你在場上的星靈親密度達到 500 以上（最高 1000）時 ×2",
-    "×2 when one of your spirits in the battle has a bond of 500 or more (out of 1000)"
-   ],
-   "price": 400,
    "from": [
     "商店、任務",
     "Shops, Quests"
@@ -3707,8 +3622,8 @@
     "Repel Scroll"
    ],
    "desc": [
-    "5 分鐘內碰到野生星靈不會開打，隱藏星靈也不會跳出來。任務要打的那一隻照樣能打。打野生星靈有時也會掉。",
-    "For 5 minutes, touching a wild spirit starts no fight and hidden spirits stay hidden. The one a quest walk is heading for can still be fought. Wild spirits sometimes drop it."
+    "5 分鐘內碰到野生星靈不會開打，傳說星靈也不會跳出來。任務要打的那一隻照樣能打。打野生星靈有時也會掉。",
+    "For 5 minutes, touching a wild spirit starts no fight and legendary spirits stay away. The one a quest walk is heading for can still be fought. Wild spirits sometimes drop it."
    ],
    "price": 150
   },
@@ -3735,7 +3650,7 @@
   "endgame": 2
  },
  "pet_slots": {
-  "collar": 15,
+  "collar": 16,
   "pet_charm": 14,
   "trinket": 14
  },
