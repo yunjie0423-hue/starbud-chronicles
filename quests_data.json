@@ -1,6 +1,6 @@
 {
  "counts": {
-  "side": 68,
+  "side": 78,
   "again": 12,
   "trial": 24
  },
@@ -1778,6 +1778,48 @@
        ]
       },
       {
+       "id": "s_m11",
+       "name": [
+        "最熱的地方",
+        "The Hottest Place"
+       ],
+       "intro": [
+        "師兄只會笑，從來不說我哪裡不夠。你去熔爐核心打五場，回來告訴我：站在最熱的地方還出得了拳，是什麼感覺。",
+        "My senior only ever laughs. He never says where I fall short. Fight five battles in the Forge Core, then come back and tell me how it feels to throw a punch in the hottest place there is."
+       ],
+       "giver": {
+        "id": "zack",
+        "pic": "npc_zack.webp",
+        "name": [
+         "札克",
+         "Zack"
+        ]
+       },
+       "level": 33,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "在熔爐核心打贏 5 場戰鬥",
+         "en": "Win 5 battles in Forge Core",
+         "ja": "溶鉱炉の核でバトルに5回勝つ",
+         "ko": "용광로 핵에서 전투 5번 승리"
+        }
+       ],
+       "gold": 820,
+       "xp": 1320,
+       "items": [
+        {
+         "icon": "potion_l",
+         "name": [
+          "大回復藥",
+          "Large Potion"
+         ],
+         "qty": 3
+        }
+       ]
+      },
+      {
        "id": "s_t05",
        "name": [
         "安靜的三秒",
@@ -2757,6 +2799,48 @@
        ]
       },
       {
+       "id": "s_w11",
+       "name": [
+        "守回憶的星靈",
+        "The Spirits That Guard Memories"
+       ],
+       "intro": [
+        "冬宮的星靈守著別人的回憶守了太久，都忘了自己也可以玩。你去陪牠們打五場，就當帶牠們排一次隊！",
+        "The spirits of the Winter Palace have guarded other people's memories so long they have forgotten they may play too. Go and give them five fights. Call it lining them up for once!"
+       ],
+       "giver": {
+        "id": "poko",
+        "pic": "npc_poko.webp",
+        "name": [
+         "波可",
+         "Poko"
+        ]
+       },
+       "level": 65,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "在冬宮打贏 5 場戰鬥",
+         "en": "Win 5 battles in Winter Palace",
+         "ja": "冬の宮殿でバトルに5回勝つ",
+         "ko": "겨울 궁전에서 전투 5번 승리"
+        }
+       ],
+       "gold": 1900,
+       "xp": 2600,
+       "items": [
+        {
+         "icon": "potion_xl",
+         "name": [
+          "特效回復藥",
+          "Super Potion"
+         ],
+         "qty": 2
+        }
+       ]
+      },
+      {
        "id": "s_t09",
        "name": [
         "露可最喜歡的早上",
@@ -3241,6 +3325,51 @@
        ]
       },
       {
+       "id": "s_l09",
+       "name": [
+        "不亮的窗戶",
+        "A Window Gone Dark"
+       ],
+       "intro": [
+        "能量塔還亮著的時候，我家的窗戶每晚都是藍的。現在暗了，我反而睡得著。……塔裡應該還有以前的居民留下的東西，你去看看，替我帶個消息回來。",
+        "While the Energy Tower was lit, my window was blue every night. Now it is dark, and I can sleep at last. ...There should still be things up there that the old townsfolk left. Go and look, and bring me word."
+       ],
+       "giver": {
+        "id": "omi",
+        "pic": "npc_omi.webp",
+        "name": [
+         "歐米",
+         "Omi"
+        ]
+       },
+       "level": 80,
+       "after": [
+        "三座能量塔",
+        "The Energy Tower"
+       ],
+       "again": false,
+       "objectives": [
+        {
+         "zh": "前往能量塔",
+         "en": "Go to Energy Tower",
+         "ja": "エネルギー塔へ行く",
+         "ko": "에너지 탑 방문"
+        }
+       ],
+       "gold": 3200,
+       "xp": 3200,
+       "items": [
+        {
+         "icon": "dish_lost_8",
+         "name": [
+          "能量棒",
+          "Energy Bar"
+         ],
+         "qty": 3
+        }
+       ]
+      },
+      {
        "id": "s_t10",
        "name": [
         "每一個名字",
@@ -3504,6 +3633,90 @@
        ]
       },
       {
+       "id": "s_u05",
+       "name": [
+        "峽谷的鳥叫",
+        "The Call from the Gorge"
+       ],
+       "intro": [
+        "峽谷裡的鳥叫了三百多天，鎮上的孩子都學會那個調子了，可是峽谷的星靈被吵得睡不好。去日冕峽谷陪牠們五場，讓牠們把力氣用完。",
+        "The bird in the gorge has called for three hundred days and more. The children in town all know the tune by now, but the spirits of the gorge cannot sleep for it. Give them five fights in Corona Gorge and let them wear themselves out."
+       ],
+       "giver": {
+        "id": "asahi",
+        "pic": "npc_asahi.webp",
+        "name": [
+         "朝陽",
+         "Asahi"
+        ]
+       },
+       "level": 88,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "在日冕峽谷打贏 5 場戰鬥",
+         "en": "Win 5 battles in Corona Gorge",
+         "ja": "日冕峡谷でバトルに5回勝つ",
+         "ko": "코로나 협곡에서 전투 5번 승리"
+        }
+       ],
+       "gold": 3400,
+       "xp": 3520,
+       "items": [
+        {
+         "icon": "potion_xl",
+         "name": [
+          "特效回復藥",
+          "Super Potion"
+         ],
+         "qty": 3
+        }
+       ]
+      },
+      {
+       "id": "s_u06",
+       "name": [
+        "晾在高原的柴",
+        "Firewood on the Plateau"
+       ],
+       "intro": [
+        "燈塔的燈油，要用高原上曬透的木頭來熬。到日晷高原走一趟，替我看看晾在那裡的柴還在不在。",
+        "The oil for the lighthouse lamp is boiled over wood dried right through on the plateau. Walk up to Sundial Plateau and see for me whether the firewood I left there is still drying."
+       ],
+       "giver": {
+        "id": "hinata",
+        "pic": "npc_hinata.webp",
+        "name": [
+         "日向",
+         "Hinata"
+        ]
+       },
+       "level": 89,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "前往日晷高原",
+         "en": "Go to Sundial Plateau",
+         "ja": "日時計の高原へ行く",
+         "ko": "해시계 고원 방문"
+        }
+       ],
+       "gold": 3200,
+       "xp": 3560,
+       "items": [
+        {
+         "icon": "ether_xl",
+         "name": [
+          "特效魔力水",
+          "Super Ether"
+         ],
+         "qty": 2
+        }
+       ]
+      },
+      {
        "id": "s_u04",
        "name": [
         "沒有晚上的燈塔",
@@ -3542,6 +3755,48 @@
           "Revive Stardew"
          ],
          "qty": 2
+        }
+       ]
+      },
+      {
+       "id": "s_u07",
+       "name": [
+        "顧攤的夥伴",
+        "Company at the Stall"
+       ],
+       "intro": [
+        "魚賣不完，星靈倒是天天來陪我顧攤。看牠們吃東西的樣子，我就不覺得這個早上有那麼長。你餵你的夥伴六次給我看看吧！",
+        "The fish never sell out, but the spirits come and keep me company at the stall every day. Watching them eat, this morning does not feel so long. Feed your partner six times and let me watch!"
+       ],
+       "giver": {
+        "id": "akane",
+        "pic": "npc_akane.webp",
+        "name": [
+         "茜",
+         "Akane"
+        ]
+       },
+       "level": 90,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "餵食星靈 6 次",
+         "en": "Feed spirits 6 times",
+         "ja": "星霊にエサを6回あげる",
+         "ko": "성령에게 먹이 6번 주기"
+        }
+       ],
+       "gold": 3600,
+       "xp": 3600,
+       "items": [
+        {
+         "icon": "dish_lost_3",
+         "name": [
+          "浮空果醬",
+          "Floating Jam"
+         ],
+         "qty": 3
         }
        ]
       }
@@ -3712,6 +3967,48 @@
          "qty": 3
         }
        ]
+      },
+      {
+       "id": "s_n08",
+       "name": [
+        "快壞掉的杵",
+        "The Pestle About to Break"
+       ],
+       "intro": [
+        "杵快搗壞了！你會做東西對不對？做兩件零件給我，我請你吃第一塊麻糬！",
+        "The pestle is about to break! You can make things, can't you? Craft two parts for me and the first rice cake is yours!"
+       ],
+       "giver": {
+        "id": "usagi",
+        "pic": "npc_usagi.webp",
+        "name": [
+         "卯卯",
+         "Usagi"
+        ]
+       },
+       "level": 94,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "製作物品 2 件",
+         "en": "Craft 2 items",
+         "ja": "アイテムを2個作る",
+         "ko": "아이템 2개 제작"
+        }
+       ],
+       "gold": 4000,
+       "xp": 3760,
+       "items": [
+        {
+         "icon": "dish_lost_5",
+         "name": [
+          "航道魚乾",
+          "Route Dried Fish"
+         ],
+         "qty": 3
+        }
+       ]
       }
      ],
      "lv": 92
@@ -3724,6 +4021,48 @@
       "Moonview Town"
      ],
      "quests": [
+      {
+       "id": "s_n06",
+       "name": [
+        "月色的顏色",
+        "The Color of the Moonlight"
+       ],
+       "intro": [
+        "磨鏡子，要先知道月光最勻的地方是什麼顏色。月見草原中間那一片最好——你去站一站，回來告訴我今晚的月色偏白還是偏黃。",
+        "To polish a mirror you must first know the color of moonlight where it falls most evenly. The middle of Moongrass Field is best. Go and stand there a while, then tell me whether tonight's moon is nearer white or yellow."
+       ],
+       "giver": {
+        "id": "kagami",
+        "pic": "npc_kagami.webp",
+        "name": [
+         "鏡守",
+         "Kagami"
+        ]
+       },
+       "level": 93,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "前往月見草原",
+         "en": "Go to Moongrass Field",
+         "ja": "月見草原へ行く",
+         "ko": "달맞이 초원 방문"
+        }
+       ],
+       "gold": 3800,
+       "xp": 3720,
+       "items": [
+        {
+         "icon": "potion_xl",
+         "name": [
+          "特效回復藥",
+          "Super Potion"
+         ],
+         "qty": 3
+        }
+       ]
+      },
       {
        "id": "s_n03",
        "name": [
@@ -3765,9 +4104,51 @@
          "qty": 5
         }
        ]
+      },
+      {
+       "id": "s_n05",
+       "name": [
+        "送上去的一壺茶",
+        "A Pot of Tea Sent Up"
+       ],
+       "intro": [
+        "皓月宮的石階上，每晚都有人坐著寫信，怎麼請都不肯下來喝茶。你把這壺茶帶上去——到了宮裡，替我看看他寫到第幾張了。",
+        "Every night someone sits on the steps of the Bright Moon Palace writing letters, and no asking will bring him down for tea. Take this pot up to him, and once you are in the palace, see for me how many pages he has got through."
+       ],
+       "giver": {
+        "id": "tsukiko",
+        "pic": "npc_tsukiko.webp",
+        "name": [
+         "月子",
+         "Tsukiko"
+        ]
+       },
+       "level": 97,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "前往皓月宮",
+         "en": "Go to Bright Moon Palace",
+         "ja": "皓月の宮殿へ行く",
+         "ko": "호월궁 방문"
+        }
+       ],
+       "gold": 4600,
+       "xp": 3880,
+       "items": [
+        {
+         "icon": "ether_xl",
+         "name": [
+          "特效魔力水",
+          "Super Ether"
+         ],
+         "qty": 3
+        }
+       ]
       }
      ],
-     "lv": 94
+     "lv": 93
     },
     {
      "map": "still_shore",
@@ -3816,6 +4197,48 @@
           "Super Ether"
          ],
          "qty": 4
+        }
+       ]
+      },
+      {
+       "id": "s_n07",
+       "name": [
+        "替人保管的信",
+        "Letters Kept Safe"
+       ],
+       "intro": [
+        "信漂回來的時候，海濱的星靈會把它們叼走藏起來。牠們不是搗蛋，是想替人保管。去靜海濱陪牠們五場，請牠們把信還來。",
+        "When the letters drift back, the spirits of the shore carry them off and hide them. It is not mischief: they mean to keep them safe for someone. Give them five fights on the Still Shore and ask for the letters back."
+       ],
+       "giver": {
+        "id": "nagisa",
+        "pic": "npc_nagisa.webp",
+        "name": [
+         "渚",
+         "Nagisa"
+        ]
+       },
+       "level": 95,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "在靜海濱打贏 5 場戰鬥",
+         "en": "Win 5 battles in The Still Shore",
+         "ja": "静かな浜辺でバトルに5回勝つ",
+         "ko": "고요한 해변에서 전투 5번 승리"
+        }
+       ],
+       "gold": 4200,
+       "xp": 3800,
+       "items": [
+        {
+         "icon": "revive_star",
+         "name": [
+          "復甦星露",
+          "Revive Stardew"
+         ],
+         "qty": 2
         }
        ]
       }
