@@ -530,7 +530,7 @@ def story_page(lang):
 
 ITM_T = {
     "zh": {"title": "道具說明", "desc": "星芽の物語的道具：回復藥、星靈球、零食、料理、技能書、心得書、卷軸、裝備與生活道具，數字直接取自遊戲。",
-           "lede": "冒險中會用到的道具都在這裡。藥水、星靈球、零食和料理在各島的商店都買得到，很多也能自己做；技能書和心得書在秋島金楓村的書店。下面的數字直接取自遊戲。",
+           "lede": "冒險中會用到的道具都在這裡。藥水、星靈球、零食和料理在各島的商店都買得到，很多也能自己做；技能書和心得書在星光王城的書商費南那裡。下面的數字直接取自遊戲。",
            "toc": "這一頁有", "price": "價格", "from": "哪裡拿", "region": "地區",
            "potions": ("回復道具", "戰鬥中和地圖上都能用。HP、MP 的數字是固定回復量；寫著「特產」的是各島的特色飲料，同時回復又治狀態。夥伴倒下時，用復甦類道具讓牠站起來。", ["道具", "效果", "價格", "哪裡拿"]),
            "special": "特產",
@@ -555,7 +555,7 @@ ITM_T = {
                       "重要道具 %d 種：任務的信件、通行證和鑰匙，不能賣也不能丟。"],
            "top": "回到目錄"},
     "en": {"title": "Items", "desc": "The items of Starbud Chronicles: potions, spirit balls, snacks, dishes, skill books, insight books, scrolls, equipment and life items, with numbers straight from the game.",
-           "lede": "Everything you will use on the road. Potions, spirit balls, snacks and dishes are sold in the shops of every isle, and many can be made yourself; skill books and insight books are at the bookshop in Golden Maple Village on the Autumn Isle. The numbers below come straight from the game.",
+           "lede": "Everything you will use on the road. Potions, spirit balls, snacks and dishes are sold in the shops of every isle, and many can be made yourself; skill books and insight books are sold by Fernan the bookseller in Starlight Capital. The numbers below come straight from the game.",
            "toc": "On this page", "price": "Price", "from": "Where to get it", "region": "Isle",
            "potions": ("Restoratives", "Usable in battle and on the map. HP and MP figures are fixed amounts. The ones marked Specialty are each isle's own drinks, which restore and cure at once. Use a revival item to get a fallen partner back on its feet.", ["Item", "Effect", "Price", "Where to get it"]),
            "special": "Specialty",

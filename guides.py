@@ -78,7 +78,7 @@ RAISE_T = {
                    "在選單的「星靈」頁可以替星靈取名字（最多 8 個字）。"]),
                ("evolve", "進化與技能", [
                    "等級和親密度到了就能進化，有些還要進化結晶之類的道具。可以進化時，選單「星靈」頁的名字旁會出現「可進化」。每一種星靈的條件都寫在「星靈圖鑑」裡。",
-                   "星靈最多會 4 招。在秋島金楓村的書店買技能書，可以教牠新招；新招會換掉最後一招，被換掉的招式之後可以在星靈頁重新想起來。",
+                   "星靈最多會 4 招。在星光王城找書商費南買技能書，可以教牠新招；新招會換掉最後一招，被換掉的招式之後可以在星靈頁重新想起來。",
                    "項圈、護符和小飾品是星靈的裝備，可以再加能力，有的還帶屬性。"]),
                ("plus", "星靈強化", [
                    "重複抓到的星靈可以拿來強化同一條進化線的星靈。每強化一級，全部能力 +3%，最高 +10，和裝備一樣。",
@@ -119,7 +119,7 @@ RAISE_T = {
                    "On the Spirits page of the menu you can give a spirit a name of its own (up to 8 characters)."]),
                ("evolve", "Evolving and moves", [
                    "Once a spirit reaches the right level and bond (some also need an item such as an Evolution Crystal), it can evolve; the Spirits page marks it. Every spirit's conditions are in the Spirit guide.",
-                   "A spirit knows up to 4 moves. Skill books from the bookshop in Golden Maple Village on the Autumn Isle teach new ones; a new move replaces the last, and a replaced move can be remembered again from the Spirits page.",
+                   "A spirit knows up to 4 moves. Skill books from Fernan the bookseller in Starlight Capital teach new ones; a new move replaces the last, and a replaced move can be remembered again from the Spirits page.",
                    "Collars, charms and trinkets are gear for spirits: more stats, some with an element."]),
                ("plus", "Strengthening spirits", [
                    "A spirit caught twice can strengthen another of the same evolution line. Each step adds 3% to every stat, up to +10, the same as equipment.",
@@ -160,7 +160,7 @@ RAISE_T = {
                    "メニューの「星霊」ページで、星霊に名前をつけられます（8文字まで）。"]),
                ("evolve", "進化と技", [
                    "レベルとなかよし度がそろうと進化できます（進化の結晶などの道具がいる子も）。進化できるときは「星霊」ページの名前の横に表示が出ます。星霊ごとの条件は「星霊図鑑」にあります。",
-                   "星霊が覚えられる技は4つまで。秋の島・金楓村の本屋の技の書で新しい技を教えられます。新しい技は最後の技と入れかわり、忘れた技はあとで「星霊」ページで思い出せます。",
+                   "星霊が覚えられる技は4つまで。星明かりの王都の本屋のフェルナンの技の書で新しい技を教えられます。新しい技は最後の技と入れかわり、忘れた技はあとで「星霊」ページで思い出せます。",
                    "首輪、お守り、小物は星霊の装備。能力が上がり、属性つきのものもあります。"]),
                ("plus", "星霊の強化", [
                    "2匹目以降に捕まえた星霊で、同じ進化系統の星霊を強化できます。1段階ごとに全能力+3%、装備と同じく最大+10。",
@@ -201,7 +201,7 @@ RAISE_T = {
                    "메뉴의 「성령」 페이지에서 성령에게 이름을 붙일 수 있습니다(8글자까지)."]),
                ("evolve", "진화와 기술", [
                    "레벨과 친밀도가 차면 진화할 수 있습니다(진화의 결정 같은 도구가 필요한 성령도 있습니다). 진화할 수 있으면 「성령」 페이지의 이름 옆에 표시됩니다. 성령마다의 조건은 「성령 도감」에 있습니다.",
-                   "성령은 기술을 4개까지 배웁니다. 가을 섬 금단풍 마을 서점의 기술서로 새 기술을 가르칠 수 있습니다. 새 기술은 마지막 기술과 바뀌고, 잊은 기술은 나중에 「성령」 페이지에서 다시 떠올릴 수 있습니다.",
+                   "성령은 기술을 4개까지 배웁니다. 별빛 왕성의 서적상 페르난이 파는 기술서로 새 기술을 가르칠 수 있습니다. 새 기술은 마지막 기술과 바뀌고, 잊은 기술은 나중에 「성령」 페이지에서 다시 떠올릴 수 있습니다.",
                    "목걸이, 부적, 장신구는 성령의 장비입니다. 능력치가 오르고, 속성이 붙은 것도 있습니다."]),
                ("plus", "성령 강화", [
                    "두 번째로 포획한 성령으로 같은 진화 계통의 성령을 강화할 수 있습니다. 한 단계마다 모든 능력치 +3%, 장비와 같이 최대 +10입니다.",
