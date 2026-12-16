@@ -2156,8 +2156,8 @@
      "battles": 10,
      "price": 566,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "商店、製作、任務、寶箱",
+      "Shops, Crafting, Quests, Chests"
      ]
     },
     {
