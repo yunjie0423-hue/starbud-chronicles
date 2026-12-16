@@ -41,7 +41,7 @@ LINK_T = {
                 "隊長帶路，隊員自動排成一列跟著走；隊長遇到野生星靈，全隊一起戰鬥。",
                 "隊伍裡任何一個人在旅館休息，全隊都會一起恢復。",
                 "想離開隊伍，打開選單，每一頁最上面都有「離開連線」。",
-                "遠距連線可以語音通話：按住畫面右邊的「按住說話」講話，點名單上的名字可以不聽那個人。第一次會詢問麥克風權限，請按允許。語音目前支援 Android 和電腦版。",
+                "遠距連線可以語音通話：按住麥克風講話（在野外是畫面右下、「對話」按鈕左邊；戰鬥中在右上），點名單上的名字可以不聽那個人。公開房間一開始語音是關著的，點一下麥克風才會打開。也可以在「選單 › 設定 › 隊伍語音」改成一直開著。第一次會詢問麥克風權限，請按允許。Android、電腦版，以及 iPhone／iPad 1.0.3 起都能用。",
                 "音樂和音效太大聲，可以在「選單 › 設定」調整或關掉。"],
              []),
             ("help", "連不上的時候", "", [
@@ -91,7 +91,7 @@ LINK_T = {
                 "The leader walks ahead and the party follows in a line; when the leader meets a wild spirit, the whole party fights.",
                 "When anyone in the party rests at an inn, the whole party recovers.",
                 "To leave the party, open the menu: every page has “Leave” at the top.",
-                "Far-away play has voice chat: hold “Hold to talk” on the right to speak, and tap a name in the list to stop hearing that player. The first time, allow the microphone. Voice chat is on Android and PC for now.",
+                "Far-away play has voice chat: hold the microphone to speak (out in the world it is at the bottom right, left of the Talk button; in a fight it is at the top right), and tap a name in the list to stop hearing that player. In a public room voice starts off: tap the microphone once to turn it on. You can also set it to always on in Menu › Settings › Party voice. The first time, allow the microphone. It works on Android, PC, and iPhone/iPad from version 1.0.3.",
                 "Music or sound too loud? Adjust or turn them off in Menu › Settings."],
              []),
             ("help", "If you can't link", "", [
@@ -141,7 +141,7 @@ LINK_T = {
                 "リーダーが先頭を歩き、メンバーは一列でついていきます。リーダーが野生の星霊に会うと、パーティー全員でバトル。",
                 "パーティーの誰かが宿屋で休むと、全員が回復します。",
                 "パーティーを抜けるときは、メニューのどのページでもいちばん上の「離れる」を押します。",
-                "遠距離プレイではボイスチャットができます。画面右の「押して話す」を押している間だけ声が届き、リストの名前をタップするとその人の声を聞かないようにできます。初回はマイクの許可を求められるので許可してください。ボイスチャットは今のところAndroidとPC版のみです。",
+                "遠距離プレイではボイスチャットができます。マイクを押している間だけ声が届きます（フィールドでは画面右下の「話す」ボタンの左、戦闘中は右上）。リストの名前をタップするとその人の声を聞かないようにできます。公開ルームでは最初ボイスがオフなので、マイクを一度タップしてオンにしてください。「メニュー › 設定 › パーティーボイス」で常にオンにもできます。初回はマイクの許可を求められるので許可してください。Android、PC版、iPhone／iPad（1.0.3 以降）で使えます。",
                 "音楽や効果音の音量は「メニュー › 設定」で調整・オフにできます。"],
              []),
             ("help", "つながらないとき", "", [
@@ -191,7 +191,7 @@ LINK_T = {
                 "리더가 앞장서고 파티원은 한 줄로 따라갑니다. 리더가 야생 성령을 만나면 파티 전원이 함께 싸웁니다.",
                 "파티의 누구든 여관에서 쉬면 전원이 회복됩니다.",
                 "파티를 나가려면 메뉴를 여세요. 모든 페이지 맨 위에 「떠나기」가 있습니다.",
-                "원거리 연결에서는 음성 채팅이 됩니다. 화면 오른쪽의 「눌러서 말하기」를 누르고 있는 동안 말하고, 목록의 이름을 누르면 그 사람의 소리를 끌 수 있습니다. 처음에 마이크 권한을 물으면 허용하세요. 음성 채팅은 현재 Android와 PC 버전만 지원합니다.",
+                "원거리 연결에서는 음성 채팅이 됩니다. 마이크를 누르고 있는 동안 말합니다(필드에서는 화면 오른쪽 아래 「대화」 버튼 왼쪽, 전투 중에는 오른쪽 위). 목록의 이름을 누르면 그 사람의 소리를 끌 수 있습니다. 공개 방에서는 처음에 음성이 꺼져 있으니 마이크를 한 번 눌러 켜 주세요. 「메뉴 › 설정 › 파티 음성」에서 항상 켜 두도록 바꿀 수도 있습니다. 처음에 마이크 권한을 물으면 허용하세요. Android, PC, iPhone/iPad(1.0.3부터)에서 사용할 수 있습니다.",
                 "음악이나 효과음이 크면 「메뉴 › 설정」에서 조절하거나 끌 수 있습니다."],
              []),
             ("help", "연결이 안 될 때", "", [
