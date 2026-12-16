@@ -33,20 +33,20 @@ def west(lang):
     """Half-width punctuation and spaces (English, Korean); the others use full-width marks."""
     return lang in ("en", "ko")
 FB_URL = "https://www.facebook.com/profile.php?id=61596832208574"
-STORE_URL = ""
+STORE_URL = "https://apps.apple.com/app/id6841761045"
 UPDATED = {"zh": "2026 年 12 月 14 日", "en": "14 December 2026"}
 
 T = {
     "zh": {
         "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽の物語",
         "title": "星芽の物語：失落的四季島｜Q 版星靈養成回合制 RPG",
-        "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。即將在 App Store 推出。",
+        "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。App Store 已上架。",
         "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("items.html", "道具"), ("quests.html", "任務"), ("multiplayer.html", "連線教學"), ("crew.html", "星靈打工"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
         "logo": "assets/logo_zh.png", "logo_alt": "星芽の物語：失落的四季島",
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
         "lede": "《星芽の物語：失落的四季島》是一款 Q 版的星靈養成回合制 RPG。帶著夥伴走過春、夏、秋、冬四座島，淨化被黑晶污染的守護星靈，把失落的循環找回來。",
-        "soon": "即將在 App Store 推出", "soon_small": "iPhone 與 iPad，買斷制",
+        "soon": "App Store 已上架", "soon_small": "iPhone 與 iPad，買斷制",
         "store": "到 App Store 下載",
         "fb": "追蹤粉絲頁", "fb_wait": "粉絲頁準備中", "see": "先看看遊戲畫面",
         "isles": [
@@ -65,13 +65,13 @@ T = {
     "en": {
         "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
         "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
-        "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Coming soon to the App Store.",
+        "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Out now on the App Store.",
         "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("items.html", "Items"), ("quests.html", "Quests"), ("multiplayer.html", "Play together"), ("crew.html", "Gathering crew"), ("faq.html", "Questions"), ("support.html", "Support")],
         "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
         "lede": "Starbud Chronicles is a cute, turn-based RPG about raising spirits. Travel the isles of spring, summer, autumn and winter with your partners, purify the guardians tainted by dark crystal, and set the seasons turning again.",
-        "soon": "Coming soon to the App Store", "soon_small": "iPhone and iPad. Pay once.",
+        "soon": "Out now on the App Store", "soon_small": "iPhone and iPad. Pay once.",
         "store": "Get it on the App Store",
         "fb": "Follow on Facebook", "fb_wait": "Facebook page on its way", "see": "See the game first",
         "isles": [

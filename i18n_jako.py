@@ -6,13 +6,13 @@ T = {
     "ja": {
         "lang": "ja", "home": "星芽の物語",
         "title": "星芽の物語：失われた四季の島｜星霊を育てるターン制RPG",
-        "desc": "星霊の仲間と春・夏・秋・冬の四つの島をめぐる、かわいいターン制RPG。150種以上の星霊、8つの職業、最大4人で冒険できます。App Storeで近日配信。",
+        "desc": "星霊の仲間と春・夏・秋・冬の四つの島をめぐる、かわいいターン制RPG。150種以上の星霊、8つの職業、最大4人で冒険できます。App Storeで配信中。",
         "nav": [("#isles", "ゲーム紹介"), ("#album", "画面"), ("story.html", "物語の書"), ("classes.html", "職業"), ("items.html", "アイテム"), ("quests.html", "クエスト"), ("multiplayer.html", "マルチプレイ"), ("crew.html", "星霊のおしごと"), ("faq.html", "Q&A"), ("support.html", "サポート")],
         "logo": "../assets/logo_ja.png", "logo_alt": "星芽の物語：失われた四季の島",
         "art_alt": "主人公と三匹の星霊が草の丘に立ち、雲海に浮かぶ四つの季節の島を眺めている",
         "h1": "四季が止まったあの日、きみは星霊祭りで最初の相棒に出会った。",
         "lede": "『星芽の物語：失われた四季の島』は、星霊を育てるかわいいターン制RPG。相棒といっしょに春・夏・秋・冬の四つの島をめぐり、黒晶に汚された守護星霊を浄化して、止まった季節をもう一度めぐらせよう。",
-        "soon": "App Storeで近日配信", "soon_small": "iPhone・iPad対応、買い切り",
+        "soon": "App Storeで配信中", "soon_small": "iPhone・iPad対応、買い切り",
         "store": "App Storeでダウンロード",
         "fb": "Facebookページをフォロー", "fb_wait": "Facebookページ準備中", "see": "まずはゲーム画面を見る",
         "isles": [
@@ -32,13 +32,13 @@ T = {
     "ko": {
         "lang": "ko", "home": "별싹 이야기",
         "title": "별싹 이야기: 잃어버린 사계의 섬 | 성령을 키우는 턴제 RPG",
-        "desc": "성령 동료와 함께 봄·여름·가을·겨울 네 섬을 여행하는 귀여운 턴제 RPG. 150종이 넘는 성령, 8가지 직업, 최대 4명이 함께 모험합니다. App Store 출시 예정.",
+        "desc": "성령 동료와 함께 봄·여름·가을·겨울 네 섬을 여행하는 귀여운 턴제 RPG. 150종이 넘는 성령, 8가지 직업, 최대 4명이 함께 모험합니다. App Store에서 출시되었습니다.",
         "nav": [("#isles", "게임 소개"), ("#album", "화면"), ("story.html", "이야기의 책"), ("classes.html", "직업"), ("items.html", "아이템"), ("quests.html", "퀘스트"), ("multiplayer.html", "멀티플레이"), ("crew.html", "성령 아르바이트"), ("faq.html", "게임 Q&A"), ("support.html", "지원")],
         "logo": "../assets/logo_ko.png", "logo_alt": "별싹 이야기: 잃어버린 사계의 섬",
         "art_alt": "주인공과 성령 세 마리가 풀밭 언덕에 서서 구름 위에 떠 있는 네 계절의 섬을 바라보고 있다",
         "h1": "사계가 멈춘 그날, 너는 성령 축제에서 첫 번째 동료를 만났다.",
         "lede": "《별싹 이야기: 잃어버린 사계의 섬》은 성령을 키우는 귀여운 턴제 RPG입니다. 동료와 함께 봄·여름·가을·겨울 네 섬을 여행하며 흑정에 오염된 수호 성령을 정화하고, 멈춘 계절을 다시 흐르게 하세요.",
-        "soon": "App Store 출시 예정", "soon_small": "iPhone·iPad, 한 번 구매",
+        "soon": "App Store 출시", "soon_small": "iPhone·iPad, 한 번 구매",
         "store": "App Store에서 받기",
         "fb": "페이스북 페이지 팔로우", "fb_wait": "페이스북 페이지 준비 중", "see": "게임 화면 먼저 보기",
         "isles": [
