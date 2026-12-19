@@ -104,8 +104,8 @@ RAISE_T = {
                    "什麼時候會遇到：只在有野生星靈的野外地圖，而且要自己走路才算；對話、開選單、站著不動都不算。遇到一次之後，要先走一小段才會再遇到，之後大約連續走一分鐘會遇到一次。組隊時只算隊長的腳步，遇到時全隊一起戰鬥。",
                    "為什麼要有暗雷：下面這些星靈，在任何一張地圖上都看不到牠們走動。沒有暗雷的話就抓不到第一隻，也就沒辦法讓牠進化或孵蛋，圖鑑會一直缺一塊。所以把牠們藏在各島的野外。",
                    "各島的暗雷星靈——中央島：炎炎龍；春島：青葉鹿；夏島：炎炎龍；秋島：齒輪仔、發條鳥；冬島：冰晶兔、企鵝仔、月月靈、晶石仔；遺忘島：影球、小星偶。同一座島有好幾種時，每次隨機跳出其中一種。",
-                   "只有上面列出的這幾隻是暗雷，牠們的進化型不是。進化型有的在後面的地圖就是看得到的野生星靈，例如齒輪仔進化後的銅輪獸，在秋島的豐收農田就看得到；有的只能靠進化得到，例如青葉鹿進化後的森語靈鹿。每一隻在哪裡遇到，星靈圖鑑都有寫。",
                    "主線終章之後，五座島的暗雷會再多一種守護獸的幼體，比其他暗雷少見——中央島：麒麟仔；春島：花冠鹿仔；夏島：赤焰龍仔；秋島：金羽獅仔；冬島：冰晶狐仔。",
+                   "只有上面列出的這些星靈是暗雷，牠們的進化型不是。進化型有的在後面的地圖就是看得到的野生星靈，例如齒輪仔進化後的銅輪獸，在秋島的豐收農田就看得到；有的只能靠進化得到，例如青葉鹿進化後的森語靈鹿。每一隻在哪裡遇到，星靈圖鑑都有寫。",
                    "暗雷不等於稀有：稀有星靈（每種屬性 2 種）是看得到的明雷，只是很少走出來。暗雷的星靈則是看不到、要靠走路碰運氣。在星靈圖鑑裡，出沒地點後面寫著「（暗雷）」的就是。",
                    "小提醒：星芽熟練度的「探險」裡有一項會讓暗雷變少，想多遇到暗雷的話先不要點它。"]),
                ("school", "星靈學校", [
@@ -154,8 +154,8 @@ RAISE_T = {
                    "When they happen: only on field maps that have wild spirits, and only while you walk yourself. Talking, menus and standing still do not count. After one, you walk a short way before another can come, then about one for every minute of steady walking. In a party only the leader's steps count, and the whole party fights together.",
                    "Why they exist: none of the spirits below ever walk about on any map. Without random encounters you could never catch the first one, so you could never evolve it or hatch eggs from it, and the Spirit guide would always have a gap. So they hide in the fields of each isle.",
                    "Who hides where — Central Isle: Emberling; Spring Isle: Leafdeer; Summer Isle: Emberling; Autumn Isle: Cogling, Windup Bird; Winter Isle: Crystal Bunny, Pengling, Moonlet, Shardling; Forgotten Isle: Shadeball, Starlet Doll. Where an isle has several, one of them is picked at random each time.",
-                   "Only the spirits listed above are random encounters; their evolved forms are not. Some evolved forms are ordinary wild spirits you can see on later maps (Cogling's evolution, Brasswheel, walks about in the Autumn Isle's Harvest Fields); others can only be had by evolving (Leafdeer's evolution, for one). The Spirit guide says where each one is met.",
                    "After the main story's epilogue, each of five isles adds a guardian's cub, rarer than the others — Central Isle: Kirin Cub; Spring Isle: Crown Fawn; Summer Isle: Crimson Drakeling; Autumn Isle: Goldfeather Cub; Winter Isle: Crystal Kit.",
+                   "Only the spirits listed above are random encounters; their evolved forms are not. Some evolved forms are ordinary wild spirits you can see on later maps (Cogling's evolution, Brasswheel, walks about in the Autumn Isle's Harvest Fields); others can only be had by evolving (Leafdeer's evolution, for one). The Spirit guide says where each one is met.",
                    "Random does not mean rare. Rare spirits (two of each element) are seen walking on the map, just seldom. Random-encounter spirits are never seen; you meet them by walking. In the Spirit guide, a place marked “(random encounter)” is one of these.",
                    "Tip: one of the Explore skills in Starbud mastery makes random encounters less frequent. If you want more of them, leave it for later."]),
                ("school", "The Spirit School", [
@@ -204,8 +204,8 @@ RAISE_T = {
                    "出会えるとき：野生の星霊がいる野外のマップだけで、自分で歩いているときだけ数えます。会話、メニュー、立ち止まっている間は数えません。一度出会ったあとは少し歩くまで出ず、そのあとはだいたい1分歩き続けると1回です。パーティではリーダーの歩数だけを数え、全員で一緒に戦います。",
                    "なぜあるのか：下の星霊は、どのマップでも歩いている姿が見られません。ランダムエンカウントがなければ最初の1匹が捕まえられず、進化もタマゴもできないので、図鑑がいつまでも埋まりません。そこで各島の野外に隠れています。",
                    "島ごとの星霊——中央島：エンエンリュウ／春の島：アオバジカ／夏の島：エンエンリュウ／秋の島：ハグルマン、ぜんまい鳥／冬の島：ヒョウショウウサギ、ペンギッコ、ツキッコ、ショウセッキ／忘れられた島：シャドーボール、ほし人形。何種類かいる島では、毎回そのうち1種がランダムで出ます。",
-                   "ランダムエンカウントなのは上の星霊だけで、進化した姿はちがいます。進化形には、あとのマップでふつうに歩いている野生の星霊もいます（ハグルマンの進化形ドウリンジュウは、秋の島・豊作の畑で見られます）。進化でしか手に入らないものもいます（アオバジカの進化形など）。どこで出会えるかは「星霊図鑑」に書いてあります。",
                    "メインストーリーの終章のあとは、5つの島に守護獣の子どもが加わります。ほかより出にくいです——中央島：キリンッコ／春の島：ハナカンムリジカ／夏の島：セキエンリュウッコ／秋の島：キンバネジシッコ／冬の島：ヒョウショウコ。",
+                   "ランダムエンカウントなのは上の星霊だけで、進化した姿はちがいます。進化形には、あとのマップでふつうに歩いている野生の星霊もいます（ハグルマンの進化形ドウリンジュウは、秋の島・豊作の畑で見られます）。進化でしか手に入らないものもいます（アオバジカの進化形など）。どこで出会えるかは「星霊図鑑」に書いてあります。",
                    "ランダムエンカウント＝レアではありません。レア星霊（各属性2種）はマップを歩いている姿が見えます。めったに出てこないだけです。ランダムエンカウントの星霊は見えず、歩いて出会うしかありません。「星霊図鑑」で出現場所に「（ランダムエンカウント）」とあるのがそれです。",
                    "ヒント：星芽熟練度の「探検」には、ランダムエンカウントを減らす項目があります。たくさん出会いたいなら、後回しにしましょう。"]),
                ("school", "星霊学校", [
@@ -254,8 +254,8 @@ RAISE_T = {
                    "만나는 때: 야생 성령이 있는 야외 맵에서만, 직접 걸을 때만 셉니다. 대화, 메뉴, 가만히 서 있는 동안은 세지 않습니다. 한 번 만난 뒤에는 조금 걸어야 다시 나오고, 그다음에는 대략 1분 동안 계속 걸으면 한 번 나옵니다. 파티에서는 리더의 걸음만 세며, 만나면 파티 전원이 함께 싸웁니다.",
                    "왜 있나요: 아래 성령들은 어느 맵에서도 돌아다니는 모습을 볼 수 없습니다. 무작위 조우가 없으면 첫 마리를 잡을 수 없어 진화도 알 부화도 못 하고, 도감이 영영 채워지지 않습니다. 그래서 섬마다 야외에 숨어 있습니다.",
                    "섬별 성령 — 중앙섬: 활활용 / 봄 섬: 푸른잎사슴 / 여름 섬: 활활용 / 가을 섬: 톱니돌이, 태엽새 / 겨울 섬: 얼음토끼, 펭귄돌이, 달토리, 수정돌이 / 잊힌 섬: 섀도볼, 꼬마별 인형. 여러 종이 있는 섬에서는 매번 그중 한 종이 무작위로 나옵니다.",
-                   "무작위 조우인 것은 위의 성령들뿐이고, 진화한 모습은 아닙니다. 진화형 중에는 뒤쪽 맵에서 보이는 평범한 야생 성령도 있고(톱니돌이의 진화형 구리바퀴는 가을 섬 · 풍년 밭에서 볼 수 있습니다), 진화로만 얻을 수 있는 것도 있습니다(푸른잎사슴의 진화형 등). 어디서 만나는지는 「성령 도감」에 적혀 있습니다.",
                    "메인 스토리 종장 이후에는 다섯 섬에 수호수의 새끼가 더해지며, 다른 성령보다 드물게 나옵니다 — 중앙섬: 기린돌이 / 봄 섬: 화관사슴 / 여름 섬: 적염 아기용 / 가을 섬: 금깃사자새끼 / 겨울 섬: 얼음여우새끼.",
+                   "무작위 조우인 것은 위의 성령들뿐이고, 진화한 모습은 아닙니다. 진화형 중에는 뒤쪽 맵에서 보이는 평범한 야생 성령도 있고(톱니돌이의 진화형 구리바퀴는 가을 섬 · 풍년 밭에서 볼 수 있습니다), 진화로만 얻을 수 있는 것도 있습니다(푸른잎사슴의 진화형 등). 어디서 만나는지는 「성령 도감」에 적혀 있습니다.",
                    "무작위 조우는 희귀와 다릅니다. 희귀 성령(속성마다 2종)은 맵에서 돌아다니는 모습이 보이고, 다만 드물게 나올 뿐입니다. 무작위 조우 성령은 보이지 않아서 걸어 다니며 만나야 합니다. 「성령 도감」에서 출현 장소 뒤에 「(무작위 조우)」라고 적힌 것이 그렇습니다.",
                    "팁: 성아 숙련도의 「탐험」에는 무작위 조우를 줄이는 항목이 있습니다. 많이 만나고 싶다면 나중에 찍으세요."]),
                ("school", "성령 학교", [
