@@ -5,7 +5,7 @@ plus more game questions. zh / en / ja / ko by hand (zh-cn is made from zh by bu
 # ---------------------------------------------------------------- the spirit guide (data: tools_spirits.py)
 DEX_T = {
     "zh": {"title": "星靈圖鑑", "desc": "星芽の物語的 152 種星靈：屬性、在哪裡出沒、怎麼進化，還有隱藏星靈和家寵，資料直接取自遊戲。",
-           "lede": "遊戲裡的圖鑑一共 %d 種星靈，其中 %d 種是稀有星靈；另外還有 %d 種隱藏星靈，遇到之前都是「？？？」。下面是每一種星靈的屬性、第一次可以遇到的地方和野生等級，以及進化的條件。「暗雷」是不會在地圖上走動、藏在野外的星靈，走一段路之後才會突然出現。資料直接取自遊戲。",
+           "lede": "遊戲裡的圖鑑一共 %d 種星靈，其中 %d 種是稀有星靈；另外還有 %d 種隱藏星靈，遇到之前都是「？？？」。下面是每一種星靈的屬性、第一次可以遇到的地方和野生等級，以及進化的條件。出沒地點寫著「暗雷」的，是不會在地圖上走動、藏在野外的星靈，走一段路之後才會突然出現；暗雷不等於稀有（說明在「星靈養成」）。資料直接取自遊戲。",
            "all": "全部", "isle": "依島嶼", "element": "依屬性", "rare": "稀有", "ride": "可騎乘", "starter": "初始夥伴（三選一）",
            "evo": "Lv.{lv} 進化成{to}", "bond": "親密度 %d", "item": "要%s", "from": "由%s進化", "prime": "Lv.{lv} 變成第二形態「{to}」",
            "ambush": "%s野外（暗雷）", "guardian": "%s野外（暗雷，終章之後）", "wild": "野生 Lv.%s",
@@ -14,28 +14,28 @@ DEX_T = {
            "house_h": "家寵", "house_p": "%d 個家寵系列也不在 152 種裡，要用虛寶碼領取，每一段旅程只能選一隻。詳細請看「星靈養成」。",
            "roles": {"atk": "物攻型", "matk": "法攻型", "spd": "速攻型", "tank": "坦型", "heal": "治療型", "support": "輔助型", "control": "控制型"}},
     "en": {"title": "Spirit guide", "desc": "The 152 spirits of Starbud Chronicles: element, where they live, how they evolve, plus hidden spirits and house pets, straight from the game.",
-           "lede": "The in-game guide holds %d spirits, %d of them rare, plus %d hidden spirits that show as “???” until you meet them. Here is each one's element, the first places you can meet it with its wild level, and what it needs to evolve. A “hidden” spirit never walks about on the map: it hides in the fields and jumps out after you have walked a while. The data comes straight from the game.",
+           "lede": "The in-game guide holds %d spirits, %d of them rare, plus %d hidden spirits that show as “???” until you meet them. Here is each one's element, the first places you can meet it with its wild level, and what it needs to evolve. A spirit marked “random encounter” never walks about on the map: it hides in the fields and jumps out after you have walked a while (see Raising spirits). The data comes straight from the game.",
            "all": "All", "isle": "By isle", "element": "By element", "rare": "Rare", "ride": "Rideable", "starter": "First partner (pick one of three)",
            "evo": "Evolves into {to} at Lv.{lv}", "bond": "bond %d", "item": "needs %s", "from": "Evolves from %s", "prime": "Second form “{to}” at Lv.{lv}",
-           "ambush": "Fields of the %s (hidden)", "guardian": "Fields of the %s (hidden, after the epilogue)", "wild": "Wild Lv.%s",
+           "ambush": "Fields of the %s (random encounter)", "guardian": "Fields of the %s (random encounter, after the epilogue)", "wild": "Wild Lv.%s",
            "evolve_only": "Only by evolving", "count": "Showing %s",
            "hidden_h": "Hidden spirits", "hidden_p": "%d hidden spirits are not among the 152 and show as “???” until you meet one. Two are met in Morningdew Village once its hidden conditions are met; the other comes only from a gift code.",
            "house_h": "House pets", "house_p": "%d house pet lines are not among the 152 either. They come from gift codes, one per journey. See Raising spirits.",
            "roles": {"atk": "Attacker", "matk": "Caster", "spd": "Speedster", "tank": "Tank", "heal": "Healer", "support": "Support", "control": "Control"}},
     "ja": {"title": "星霊図鑑", "desc": "星芽の物語の星霊152種。属性、出会える場所、進化の条件、隠し星霊と家ペットまで、ゲームのデータそのままです。",
-           "lede": "ゲームの図鑑には星霊が%d種（そのうちレア星霊が%d種）。ほかに、出会うまで「？？？」の隠し星霊が%d種います。ここでは星霊ごとに、属性、最初に出会える場所と野生のレベル、進化の条件をまとめました。「隠れ」は、マップを歩きまわらず野外に隠れている星霊で、しばらく歩くと急に現れます。データはゲームからそのまま取っています。",
+           "lede": "ゲームの図鑑には星霊が%d種（そのうちレア星霊が%d種）。ほかに、出会うまで「？？？」の隠し星霊が%d種います。ここでは星霊ごとに、属性、最初に出会える場所と野生のレベル、進化の条件をまとめました。「ランダムエンカウント」とある星霊は、マップを歩きまわらず野外に隠れていて、しばらく歩くと急に現れます（「星霊の育て方」で説明しています）。データはゲームからそのまま取っています。",
            "all": "すべて", "isle": "島ごと", "element": "属性ごと", "rare": "レア", "ride": "乗れる", "starter": "最初の相棒（3匹から1匹）",
            "evo": "Lv.{lv}で{to}に進化", "bond": "なかよし度%d", "item": "%sが必要", "from": "%sから進化", "prime": "Lv.{lv}で第二形態「{to}」",
-           "ambush": "%sの野外（隠れ）", "guardian": "%sの野外（隠れ・終章のあと）", "wild": "野生 Lv.%s",
+           "ambush": "%sの野外（ランダムエンカウント）", "guardian": "%sの野外（ランダムエンカウント・終章のあと）", "wild": "野生 Lv.%s",
            "evolve_only": "進化でのみ入手", "count": "%s種を表示",
            "hidden_h": "隠し星霊", "hidden_p": "隠し星霊%d種は152種に入らず、出会うまで図鑑では「？？？」のままです。2種は朝露村の隠された条件を満たすと出会え、もう1種はギフトコードでしか手に入りません。",
            "house_h": "家ペット", "house_p": "家ペットの%d系統も152種には入りません。ギフトコードで受け取り、1回の旅で1匹だけ選べます。くわしくは「星霊の育て方」へ。",
            "roles": {"atk": "物理アタッカー", "matk": "魔法アタッカー", "spd": "スピード型", "tank": "盾役", "heal": "回復役", "support": "サポート", "control": "妨害役"}},
     "ko": {"title": "성령 도감", "desc": "별싹 이야기의 성령 152종. 속성, 만나는 곳, 진화 조건, 숨겨진 성령과 반려동물까지 게임 데이터 그대로입니다.",
-           "lede": "게임 도감에는 성령이 %d종(그중 희귀 성령 %d종) 있습니다. 그 밖에 만나기 전까지 「？？？」로 보이는 숨겨진 성령이 %d종 있습니다. 여기서는 성령마다 속성, 처음 만날 수 있는 곳과 야생 레벨, 진화 조건을 정리했습니다. 「숨음」은 맵을 돌아다니지 않고 야외에 숨어 있다가 한참 걸으면 갑자기 나타나는 성령입니다. 데이터는 게임에서 그대로 가져왔습니다.",
+           "lede": "게임 도감에는 성령이 %d종(그중 희귀 성령 %d종) 있습니다. 그 밖에 만나기 전까지 「？？？」로 보이는 숨겨진 성령이 %d종 있습니다. 여기서는 성령마다 속성, 처음 만날 수 있는 곳과 야생 레벨, 진화 조건을 정리했습니다. 「무작위 조우」라고 적힌 성령은 맵을 돌아다니지 않고 야외에 숨어 있다가 한참 걸으면 갑자기 나타납니다(「성령 키우기」에서 설명합니다). 데이터는 게임에서 그대로 가져왔습니다.",
            "all": "전체", "isle": "섬별", "element": "속성별", "rare": "희귀", "ride": "탈 수 있음", "starter": "첫 동료(셋 중 하나)",
            "evo": "Lv.{lv}에 {to}(으)로 진화", "bond": "친밀도 %d", "item": "%s 필요", "from": "%s에서 진화", "prime": "Lv.{lv}에 제2형태 「{to}」",
-           "ambush": "%s 야외(숨음)", "guardian": "%s 야외(숨음, 종장 이후)", "wild": "야생 Lv.%s",
+           "ambush": "%s 야외(무작위 조우)", "guardian": "%s 야외(무작위 조우, 종장 이후)", "wild": "야생 Lv.%s",
            "evolve_only": "진화로만 얻을 수 있음", "count": "%s종 표시",
            "hidden_h": "숨겨진 성령", "hidden_p": "숨겨진 성령 %d종은 152종에 들어가지 않고, 만나기 전까지 도감에 「？？？」로 나옵니다. 2종은 아침이슬 마을의 숨겨진 조건을 채우면 만날 수 있고, 나머지 1종은 쿠폰 코드로만 얻을 수 있습니다.",
            "house_h": "반려동물", "house_p": "반려동물 %d계통도 152종에 들어가지 않습니다. 쿠폰 코드로 받으며 한 번의 여행에 한 마리만 고를 수 있습니다. 자세한 내용은 「성령 키우기」를 보세요.",
@@ -96,9 +96,17 @@ RAISE_T = {
                    "家寵不能孵蛋，但可以和朋友交易。換到朋友的同系列家寵，就能拿來強化自己的家寵，這是家寵變強的路。"]),
                ("rare", "稀有、隱藏與異色星靈", [
                    "稀有星靈每種屬性兩種，一共 14 種，只會偶爾在野外出現。牠們沒有進化，但到 Lv.60 會變成第二形態「極・」：身體大 1.3 倍、基礎能力 +20%、成長 +6%，最多可以會 6 招。",
-                   "有些星靈不會在地圖上走來走去，而是藏在野外：走了一段路之後才會突然出現，叫做「暗雷」。圖鑑裡寫著哪些星靈是這樣遇到的。",
+                   "有些星靈不會在地圖上走來走去，而是藏在野外，走了一段路才會跳出來，叫做「暗雷」。暗雷不等於稀有，詳細說明在下一節。",
                    "隱藏星靈有 3 種，遇到之前圖鑑只會顯示「？？？」。",
                    "異色星靈是特別少見的個體，抓到時會跳出「✨異色！」，之後名字旁也會一直帶著 ✨。第一趟旅程大約 512 隻裡有 1 隻，第二趟之後是 384 隻裡 1 隻。"]),
+               ("ambush", "暗雷：走著走著才跳出來的星靈", [
+                   "「暗雷」是一種遇到星靈的方式。野外地圖上走來走去、看得到的星靈叫「明雷」，碰到才會開打。暗雷的星靈不會出現在地圖上，牠們藏在野外，你走了一段路之後才會突然跳出來：角色頭上冒出「！」，接著直接進入戰鬥，一樣可以捕捉。",
+                   "什麼時候會遇到：只在有野生星靈的野外地圖，而且要自己走路才算；對話、開選單、站著不動都不算。遇到一次之後，要先走一小段才會再遇到，之後大約連續走一分鐘會遇到一次。組隊時只算隊長的腳步，遇到時全隊一起戰鬥。",
+                   "為什麼要有暗雷：下面這些星靈，在任何一張地圖上都看不到牠們走動。沒有暗雷的話就抓不到第一隻，也就沒辦法讓牠進化或孵蛋，圖鑑會一直缺一塊。所以把牠們藏在各島的野外。",
+                   "各島的暗雷星靈——中央島：炎炎龍；春島：青葉鹿；夏島：炎炎龍；秋島：齒輪仔、發條鳥；冬島：冰晶兔、企鵝仔、月月靈、晶石仔；遺忘島：影球、小星偶。同一座島有好幾種時，每次隨機跳出其中一種。",
+                   "主線終章之後，五座島的暗雷會再多一種守護獸的幼體，比其他暗雷少見——中央島：麒麟仔；春島：花冠鹿仔；夏島：赤焰龍仔；秋島：金羽獅仔；冬島：冰晶狐仔。",
+                   "暗雷不等於稀有：稀有星靈（每種屬性 2 種）是看得到的明雷，只是很少走出來。暗雷的星靈則是看不到、要靠走路碰運氣。在星靈圖鑑裡，出沒地點後面寫著「（暗雷）」的就是。",
+                   "小提醒：星芽熟練度的「探險」裡有一項會讓暗雷變少，想多遇到暗雷的話先不要點它。"]),
                ("school", "星靈學校", [
                    "牧場裡的設施。把星靈寄放在星靈小屋，再送去上學，之後你每打贏一場，牠就拿到那場一半的經驗，最高練到隊伍裡最高等的星靈。要付學費。"]),
                ("awaken", "Lv.100 之後：覺醒", [
@@ -137,9 +145,17 @@ RAISE_T = {
                    "House pets cannot lay eggs, but they can be traded with friends. Trade for a friend's house pet of the same line and you can use it to strengthen your own: that is how a house pet grows stronger."]),
                ("rare", "Rare, hidden and shiny spirits", [
                    "There are 14 rare spirits, two of each element, that only now and then appear in the wild. They do not evolve, but at Lv.60 they take a second form, “Prime”: 1.3 times the size, base stats +20%, growth +6%, and up to 6 moves.",
-                   "Some spirits never walk around on the map. They hide in the fields and jump out after you have walked a while. The Spirit guide says which ones are met this way.",
+                   "Some spirits never walk around on the map: they hide in the fields and jump out after you have walked a while. That is a random encounter, which is not the same as rare; the next section explains it.",
                    "There are 3 hidden spirits, shown as “???” in the guide until you meet them.",
                    "A shiny spirit is a specially rare one: catching it shows “✨ Shiny!”, and a ✨ stays by its name: about 1 in 512 on your first journey, 1 in 384 after that."]),
+               ("ambush", "Random encounters: spirits that jump out as you walk", [
+                   "A random encounter is one way to meet a spirit. The spirits you can see walking about in the fields start a fight when you touch them. Spirits met in random encounters never show on the map: they hide in the fields and jump out after you have walked a while. A “!” pops up over your head and the fight starts straight away. You can catch them like any other.",
+                   "When they happen: only on field maps that have wild spirits, and only while you walk yourself. Talking, menus and standing still do not count. After one, you walk a short way before another can come, then about one for every minute of steady walking. In a party only the leader's steps count, and the whole party fights together.",
+                   "Why they exist: none of the spirits below ever walk about on any map. Without random encounters you could never catch the first one, so you could never evolve it or hatch eggs from it, and the Spirit guide would always have a gap. So they hide in the fields of each isle.",
+                   "Who hides where — Central Isle: Emberling; Spring Isle: Leafdeer; Summer Isle: Emberling; Autumn Isle: Cogling, Windup Bird; Winter Isle: Crystal Bunny, Pengling, Moonlet, Shardling; Forgotten Isle: Shadeball, Starlet Doll. Where an isle has several, one of them is picked at random each time.",
+                   "After the main story's epilogue, each of five isles adds a guardian's cub, rarer than the others — Central Isle: Kirin Cub; Spring Isle: Crown Fawn; Summer Isle: Crimson Drakeling; Autumn Isle: Goldfeather Cub; Winter Isle: Crystal Kit.",
+                   "Random does not mean rare. Rare spirits (two of each element) are seen walking on the map, just seldom. Random-encounter spirits are never seen; you meet them by walking. In the Spirit guide, a place marked “(random encounter)” is one of these.",
+                   "Tip: one of the Explore skills in Starbud mastery makes random encounters less frequent. If you want more of them, leave it for later."]),
                ("school", "The Spirit School", [
                    "A building at the ranch. Leave a spirit in the Spirit House and send it to school: every battle you win then gives it half of that battle's experience, up to the level of the highest spirit in your party. It charges a fee."]),
                ("awaken", "After Lv.100: awakening", [
@@ -178,9 +194,17 @@ RAISE_T = {
                    "家ペットはタマゴを作れませんが、友だちと交換できます。友だちの同じ系統の家ペットと交換すれば、自分の家ペットの強化に使えます。これが家ペットを強くする方法です。"]),
                ("rare", "レア、隠し、色違いの星霊", [
                    "レア星霊は各属性2種ずつ、全部で14種。野外でたまにしか現れません。進化はしませんが、Lv.60で第二形態「極・」になります。体が1.3倍、基礎能力+20%、成長+6%、技は6つまで覚えられます。",
-                   "マップの上を歩いていない星霊もいます。野外に隠れていて、しばらく歩くと急に現れます。どの星霊がそうなのかは「星霊図鑑」に書いてあります。",
+                   "マップの上を歩いていない星霊もいます。野外に隠れていて、しばらく歩くと飛び出してきます。これがランダムエンカウントで、レアとは別のものです。くわしくは次の節で。",
                    "隠し星霊は3種。出会うまで図鑑では「？？？」のままです。",
                    "色違いの星霊はとてもめずらしい個体です。捕まえると「✨色違い！」と出て、そのあとも名前の横に✨がつきます。1回目の旅ではだいたい512匹に1匹、2回目からは384匹に1匹です。"]),
+               ("ambush", "ランダムエンカウント：歩いていると飛び出してくる星霊", [
+                   "ランダムエンカウントは星霊との出会い方のひとつです。野外のマップを歩き回っている、目に見える星霊は、ぶつかると戦闘になります。ランダムエンカウントの星霊はマップに姿を見せません。野外に隠れていて、しばらく歩くと急に飛び出してきます。頭の上に「！」が出て、そのまま戦闘になり、ふつうどおり捕まえられます。",
+                   "出会えるとき：野生の星霊がいる野外のマップだけで、自分で歩いているときだけ数えます。会話、メニュー、立ち止まっている間は数えません。一度出会ったあとは少し歩くまで出ず、そのあとはだいたい1分歩き続けると1回です。パーティではリーダーの歩数だけを数え、全員で一緒に戦います。",
+                   "なぜあるのか：下の星霊は、どのマップでも歩いている姿が見られません。ランダムエンカウントがなければ最初の1匹が捕まえられず、進化もタマゴもできないので、図鑑がいつまでも埋まりません。そこで各島の野外に隠れています。",
+                   "島ごとの星霊——中央島：エンエンリュウ／春の島：アオバジカ／夏の島：エンエンリュウ／秋の島：ハグルマン、ぜんまい鳥／冬の島：ヒョウショウウサギ、ペンギッコ、ツキッコ、ショウセッキ／忘れられた島：シャドーボール、ほし人形。何種類かいる島では、毎回そのうち1種がランダムで出ます。",
+                   "メインストーリーの終章のあとは、5つの島に守護獣の子どもが加わります。ほかより出にくいです——中央島：キリンッコ／春の島：ハナカンムリジカ／夏の島：セキエンリュウッコ／秋の島：キンバネジシッコ／冬の島：ヒョウショウコ。",
+                   "ランダムエンカウント＝レアではありません。レア星霊（各属性2種）はマップを歩いている姿が見えます。めったに出てこないだけです。ランダムエンカウントの星霊は見えず、歩いて出会うしかありません。「星霊図鑑」で出現場所に「（ランダムエンカウント）」とあるのがそれです。",
+                   "ヒント：星芽熟練度の「探検」には、ランダムエンカウントを減らす項目があります。たくさん出会いたいなら、後回しにしましょう。"]),
                ("school", "星霊学校", [
                    "牧場にある施設です。星霊を星霊の小屋にあずけて学校に通わせると、きみが戦闘に勝つたびにその戦闘の経験値の半分をもらえます。パーティでいちばん高いレベルの星霊までしか上がりません。授業料がかかります。"]),
                ("awaken", "Lv.100から：覚醒", [
@@ -219,9 +243,17 @@ RAISE_T = {
                    "반려동물은 알을 만들 수 없지만 친구와 교환할 수 있습니다. 친구의 같은 계통 반려동물과 교환하면 내 반려동물 강화에 쓸 수 있습니다. 이것이 반려동물을 강하게 만드는 방법입니다."]),
                ("rare", "희귀, 숨겨진, 이로치 성령", [
                    "희귀 성령은 속성마다 2종씩 모두 14종으로, 야외에서 가끔만 나타납니다. 진화하지 않지만 Lv.60에 제2형태 「극・」이 됩니다. 몸이 1.3배, 기초 능력치 +20%, 성장 +6%이고 기술을 6개까지 배웁니다.",
-                   "맵 위를 돌아다니지 않는 성령도 있습니다. 야외에 숨어 있다가 한참 걸으면 갑자기 나타납니다. 어떤 성령이 그런지는 「성령 도감」에 적혀 있습니다.",
+                   "맵 위를 돌아다니지 않는 성령도 있습니다. 야외에 숨어 있다가 한참 걸으면 튀어나오는데, 이것이 무작위 조우이며 희귀와는 다릅니다. 자세한 설명은 다음 절에 있습니다.",
                    "숨겨진 성령은 3종이며, 만나기 전까지 도감에 「？？？」로 나옵니다.",
                    "이로치 성령은 아주 드문 특별한 개체입니다. 포획하면 「✨이로치!」가 뜨고, 그 뒤로도 이름 옆에 ✨가 붙습니다. 첫 번째 여행에서는 약 512마리 중 1마리, 두 번째부터는 384마리 중 1마리입니다."]),
+               ("ambush", "무작위 조우: 걷다 보면 튀어나오는 성령", [
+                   "무작위 조우는 성령을 만나는 방법 중 하나입니다. 야외 맵을 돌아다니는, 눈에 보이는 성령은 부딪히면 전투가 시작됩니다. 무작위 조우 성령은 맵에 나타나지 않습니다. 야외에 숨어 있다가 한참 걸으면 갑자기 튀어나옵니다. 머리 위에 「!」가 뜨고 바로 전투가 시작되며, 다른 성령처럼 포획할 수 있습니다.",
+                   "만나는 때: 야생 성령이 있는 야외 맵에서만, 직접 걸을 때만 셉니다. 대화, 메뉴, 가만히 서 있는 동안은 세지 않습니다. 한 번 만난 뒤에는 조금 걸어야 다시 나오고, 그다음에는 대략 1분 동안 계속 걸으면 한 번 나옵니다. 파티에서는 리더의 걸음만 세며, 만나면 파티 전원이 함께 싸웁니다.",
+                   "왜 있나요: 아래 성령들은 어느 맵에서도 돌아다니는 모습을 볼 수 없습니다. 무작위 조우가 없으면 첫 마리를 잡을 수 없어 진화도 알 부화도 못 하고, 도감이 영영 채워지지 않습니다. 그래서 섬마다 야외에 숨어 있습니다.",
+                   "섬별 성령 — 중앙섬: 활활용 / 봄 섬: 푸른잎사슴 / 여름 섬: 활활용 / 가을 섬: 톱니돌이, 태엽새 / 겨울 섬: 얼음토끼, 펭귄돌이, 달토리, 수정돌이 / 잊힌 섬: 섀도볼, 꼬마별 인형. 여러 종이 있는 섬에서는 매번 그중 한 종이 무작위로 나옵니다.",
+                   "메인 스토리 종장 이후에는 다섯 섬에 수호수의 새끼가 더해지며, 다른 성령보다 드물게 나옵니다 — 중앙섬: 기린돌이 / 봄 섬: 화관사슴 / 여름 섬: 적염 아기용 / 가을 섬: 금깃사자새끼 / 겨울 섬: 얼음여우새끼.",
+                   "무작위 조우는 희귀와 다릅니다. 희귀 성령(속성마다 2종)은 맵에서 돌아다니는 모습이 보이고, 다만 드물게 나올 뿐입니다. 무작위 조우 성령은 보이지 않아서 걸어 다니며 만나야 합니다. 「성령 도감」에서 출현 장소 뒤에 「(무작위 조우)」라고 적힌 것이 그렇습니다.",
+                   "팁: 성아 숙련도의 「탐험」에는 무작위 조우를 줄이는 항목이 있습니다. 많이 만나고 싶다면 나중에 찍으세요."]),
                ("school", "성령 학교", [
                    "목장에 있는 시설입니다. 성령을 성령 오두막에 맡기고 학교에 보내면, 네가 전투에서 이길 때마다 그 전투 경험치의 절반을 받습니다. 파티에서 가장 레벨이 높은 성령까지만 오릅니다. 수업료가 듭니다."]),
                ("awaken", "Lv.100 이후: 각성", [
