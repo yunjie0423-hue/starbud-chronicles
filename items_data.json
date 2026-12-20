@@ -475,8 +475,8 @@
     "Spring Isle"
    ],
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "商店、製作、任務",
+    "Shops, Crafting, Quests"
    ]
   },
   {
@@ -538,8 +538,8 @@
     "Summer Isle"
    ],
    "from": [
-    "商店",
-    "Shops"
+    "商店、製作",
+    "Shops, Crafting"
    ]
   },
   {
@@ -559,8 +559,8 @@
     "Autumn Isle"
    ],
    "from": [
-    "商店、任務、寶箱",
-    "Shops, Quests, Chests"
+    "商店、製作、任務、寶箱",
+    "Shops, Crafting, Quests, Chests"
    ]
   },
   {
@@ -601,8 +601,8 @@
     "Winter Isle"
    ],
    "from": [
-    "商店",
-    "Shops"
+    "商店、製作",
+    "Shops, Crafting"
    ]
   },
   {
@@ -643,8 +643,8 @@
     "Forgotten Isle"
    ],
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "商店、製作、寶箱",
+    "Shops, Crafting, Chests"
    ]
   },
   {

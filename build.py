@@ -845,6 +845,8 @@ def spirits_page(lang):
             lines.append("<li>%s</li>" % e(k[kind] % nm[li]))
         if sp["starter"]:
             lines.append("<li>%s</li>" % e(k["starter"]))
+        if sp.get("fresh"):
+            lines.append("<li>%s</li>" % e(k["fresh"] % sp["fresh"][li]))
         if not lines:
             lines.append("<li>%s</li>" % e(k["from"] % sp["from"][li] if sp["from"] else k["evolve_only"]))
         elif sp["from"]:

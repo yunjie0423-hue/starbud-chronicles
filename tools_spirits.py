@@ -93,6 +93,18 @@ def picture(sp):
 
 def main():
     where = where_of()
+    # v116 site (2026-12-20): the second journey's own rare spirits are the reward of each isle's fresh-start quests
+    quests = json.load(open(os.path.join(GAME, "data", "quests.json")))
+    npcs = json.load(open(os.path.join(GAME, "data", "npcs.json")))
+    npc_region = {x.get("npc_id"): x.get("region") for x in (npcs if isinstance(npcs, list) else npcs.values()) if isinstance(x, dict)}
+    FRESH = {}
+    for q in quests:
+        if str(q.get("quest_id", "")).startswith("f"):
+            pet = q.get("rewards", {}).get("pet")
+            if pet:
+                sid = str(pet[0] if isinstance(pet, list) else pet)
+                if sid in PETS and npc_region.get(q.get("giver_npc")) in REGION:
+                    FRESH[sid] = npc_region[q.get("giver_npc")]
     hid = ambush()
     came_from = {p["evolve_to"]: sp for sp, p in PETS.items() if p.get("evolve_to")}
     guide, house, hidden = [], [], 0
@@ -130,6 +142,7 @@ def main():
                       "regions": sorted({MAPS[m]["region"] for m, _ in where.get(sp, {}).values()}),
                       "places": places, "pic": picture(sp), "isles": [p_["isle_id"] for p_ in places],
                       "starter": sp in STARTERS,
+                      "fresh": list(REGION[FRESH[sp]]) if sp in FRESH else None,
                       "ambush": [[k, rg, list(REGION[rg])] for k, rg in hid.get(sp, [])]})
     data = {"counts": {"guide": len(guide), "hidden": hidden, "rare": sum(1 for g in guide if g["rare"]), "house": len(house) // 3},
             "spirits": guide, "house": house}

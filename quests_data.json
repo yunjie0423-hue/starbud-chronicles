@@ -936,48 +936,6 @@
        ]
       },
       {
-       "id": "s_s03",
-       "name": [
-        "畫家的風景",
-        "The Painter's View"
-       ],
-       "intro": [
-        "我想畫神殿前的光線。你去神殿走一趟，回來告訴我那裡的樣子。",
-        "I want to paint the light before the temple. Walk out there and tell me how it looks."
-       ],
-       "giver": {
-        "id": "loren",
-        "pic": "npc_loren.webp",
-        "name": [
-         "羅倫",
-         "Loren"
-        ]
-       },
-       "level": 10,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "前往花語神殿",
-         "en": "Go to Bloom Temple",
-         "ja": "花言葉の神殿へ行く",
-         "ko": "꽃말 신전 방문"
-        }
-       ],
-       "gold": 280,
-       "xp": 400,
-       "items": [
-        {
-         "icon": "col_view_1",
-         "name": [
-          "風景速寫 01",
-          "Landscape Sketch 01"
-         ],
-         "qty": 1
-        }
-       ]
-      },
-      {
        "id": "s_s07",
        "name": [
         "春島的歌",
@@ -1062,6 +1020,48 @@
        ]
       },
       {
+       "id": "s_s03",
+       "name": [
+        "畫家的風景",
+        "The Painter's View"
+       ],
+       "intro": [
+        "我想畫神殿前的光線。你去神殿走一趟，回來告訴我那裡的樣子。",
+        "I want to paint the light before the temple. Walk out there and tell me how it looks."
+       ],
+       "giver": {
+        "id": "loren",
+        "pic": "npc_loren.webp",
+        "name": [
+         "羅倫",
+         "Loren"
+        ]
+       },
+       "level": 15,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "前往花語神殿",
+         "en": "Go to Bloom Temple",
+         "ja": "花言葉の神殿へ行く",
+         "ko": "꽃말 신전 방문"
+        }
+       ],
+       "gold": 280,
+       "xp": 600,
+       "items": [
+        {
+         "icon": "col_view_1",
+         "name": [
+          "風景速寫 01",
+          "Landscape Sketch 01"
+         ],
+         "qty": 1
+        }
+       ]
+      },
+      {
        "id": "s_s06",
        "name": [
         "想看星靈進化",
@@ -1079,7 +1079,7 @@
          "Mai"
         ]
        },
-       "level": 20,
+       "level": 25,
        "after": null,
        "again": false,
        "objectives": [
@@ -1091,7 +1091,7 @@
         }
        ],
        "gold": 600,
-       "xp": 800,
+       "xp": 1000,
        "items": [
         {
          "icon": "book_p_dew_heal",
