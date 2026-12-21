@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>搜尋｜星芽の物語</title>
+<meta name="description" content="在星芽の物語官網裡找星靈、道具、任務、地點和玩法說明。">
+<meta property="og:title" content="搜尋｜星芽の物語">
+<meta property="og:description" content="在星芽の物語官網裡找星靈、道具、任務、地點和玩法說明。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg?v=7a0b5657">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png?v=55009e93">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=88821188">
+<link rel="preload" href="assets/huninn-subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=fd3a1de0">
+</head>
+<body class="page">
+<header class="bar"><a class="home" href="index.html"><img src="assets/favicon.png?v=55009e93" alt="" width="40" height="40"><span>星芽の物語</span></a><nav aria-label="網站"><span class="links"><a href="index.html#isles">遊戲介紹</a><a href="index.html#album">畫面</a><a href="index.html#film">影片</a><a href="story.html">物語之書</a><a href="world.html">世界地圖</a><a href="spirits.html">星靈圖鑑</a><a href="raising.html">星靈養成</a><a href="classes.html">職業</a><a href="items.html">道具</a><a href="life.html">生活與製作</a><a href="quests.html">任務</a><a href="multiplayer.html">連線教學</a><a href="crew.html">星靈打工</a><a href="faq.html">遊戲問答</a><a href="support.html">支援</a></span><a class="find" href="search.html" aria-current="page" aria-label="搜尋"><span aria-hidden="true">🔍</span><span class="w">搜尋</span></a><details class="menu"><summary>選單</summary><div><a href="index.html#isles">遊戲介紹</a><a href="index.html#album">畫面</a><a href="index.html#film">影片</a><a href="story.html">物語之書</a><a href="world.html">世界地圖</a><a href="spirits.html">星靈圖鑑</a><a href="raising.html">星靈養成</a><a href="classes.html">職業</a><a href="items.html">道具</a><a href="life.html">生活與製作</a><a href="quests.html">任務</a><a href="multiplayer.html">連線教學</a><a href="crew.html">星靈打工</a><a href="faq.html">遊戲問答</a><a href="support.html">支援</a></div></details><details class="langs"><summary>繁體中文</summary><div><a href="search.html" lang="zh-Hant-TW" aria-current="page">繁體中文</a><a href="zh-cn/search.html" lang="zh-Hans">简体中文</a><a href="en/search.html" lang="en">English</a><a href="ja/search.html" lang="ja">日本語</a><a href="ko/search.html" lang="ko">한국어</a></div></details></nav></header>
+<main><div class="wrap search"><h1>搜尋</h1><p class="lede">星靈、道具、任務、地點、職業技能和玩法說明都找得到。用空格隔開兩個字，會找同時有這兩個字的地方。</p><form id="sform" role="search" action="search.html"><label for="q">關鍵字</label><div class="sbox"><input id="q" name="q" type="search" placeholder="例如：炎炎龍、魔力水、心得書、暗雷" autocomplete="off" enterkeyhint="search" autofocus><button type="submit">搜尋</button></div></form><p class="try">常找的：<a href="?q=%E7%82%8E%E7%82%8E%E9%BE%8D">炎炎龍</a><a href="?q=%E9%AD%94%E5%8A%9B%E6%B0%B4">魔力水</a><a href="?q=%E5%BF%83%E5%BE%97%E6%9B%B8">心得書</a><a href="?q=%E6%9A%97%E9%9B%B7">暗雷</a><a href="?q=%E9%87%A3%E9%AD%9A">釣魚</a></p><p id="sinfo" class="sinfo" aria-live="polite"></p><ol id="results" class="results"></ol></div></main>
+<script>
+(function () {
+  var W = {"found": "找到 %d 筆", "more": "只列出前 %d 筆，加一個字縮小範圍。", "none": "找不到「%s」。換個寫法試試，或到遊戲問答看看。", "loading": "載入中…", "fail": "搜尋資料沒有載入，請重新整理頁面。"}, MAX = 60;
+  var form = document.getElementById("sform"), box = document.getElementById("q"), out = document.getElementById("results"), info = document.getElementById("sinfo");
+  var data = null, cjk = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/;
+  function norm(s) { return (s || "").normalize("NFKC").toLowerCase(); }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
+  function mark(s, terms) {
+    var low = norm(s), hits = [];
+    terms.forEach(function (t) { var i = low.indexOf(t); while (i >= 0 && t) { hits.push([i, i + t.length]); i = low.indexOf(t, i + t.length); } });
+    if (!hits.length || low.length !== s.length) return esc(s);
+    hits.sort(function (a, b) { return a[0] - b[0]; });
+    var res = "", at = 0;
+    hits.forEach(function (h) { if (h[0] < at) return; res += esc(s.slice(at, h[0])) + "<mark>" + esc(s.slice(h[0], h[1])) + "</mark>"; at = h[1]; });
+    return res + esc(s.slice(at));
+  }
+  function snippet(x, terms) {
+    var low = norm(x), i = -1;
+    for (var k = 0; k < terms.length && i < 0; k++) i = low.indexOf(terms[k]);
+    if (i < 0) return x.length > 140 ? x.slice(0, 140) + "…" : x;
+    var from = Math.max(0, i - 50), to = Math.min(x.length, i + 90);
+    return (from > 0 ? "…" : "") + x.slice(from, to) + (to < x.length ? "…" : "");
+  }
+  function run(q) {
+    q = (q || "").trim();
+    var terms = norm(q).split(/\s+/).filter(Boolean);
+    out.innerHTML = "";
+    if (!terms.length) { info.textContent = ""; return; }
+    var found = [];
+    data.forEach(function (r) {
+      var t = norm(r.t), all = t + " " + norm(r.g) + " " + norm(r.x), score = 0;
+      for (var k = 0; k < terms.length; k++) {
+        var w = terms[k];
+        if (all.indexOf(w) < 0) return;
+        score += t === w ? 100 : t.indexOf(w) === 0 ? 40 : t.indexOf(w) >= 0 ? 25 : 1;
+      }
+      found.push([score, r]);
+    });
+    found.sort(function (a, b) { return b[0] - a[0]; });
+    if (!found.length) { info.textContent = W.none.replace("%s", q); return; }
+    info.textContent = W.found.replace("%d", found.length) + (found.length > MAX ? " " + W.more.replace("%d", MAX) : "");
+    found.slice(0, MAX).forEach(function (f) {
+      var r = f[1], li = document.createElement("li");
+      li.innerHTML = '<a href="' + esc(r.u) + '"><span class="where">' + esc(r.p + (r.g && r.g !== r.t ? " › " + r.g : "")) + "</span>" +
+        "<b>" + mark(r.t || r.p, terms) + "</b><span class=\"snip\">" + mark(snippet(r.x, terms), terms) + "</span></a>";
+      out.appendChild(li);
+    });
+  }
+  function fromUrl() { var m = /[?&]q=([^&]*)/.exec(location.search); return m ? decodeURIComponent(m[1].replace(/\+/g, " ")) : ""; }
+  info.textContent = W.loading;
+  fetch("search.json").then(function (r) { return r.json(); }).then(function (d) {
+    data = d; var q = fromUrl(); box.value = q; run(q);
+  }).catch(function () { info.textContent = W.fail; });
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault(); if (!data) return;
+    history.replaceState(null, "", "?q=" + encodeURIComponent(box.value.trim())); run(box.value);
+  });
+  var timer = null;
+  box.addEventListener("input", function () { if (!data) return; clearTimeout(timer); timer = setTimeout(function () { if (!box.value.trim() || box.value.trim().length >= 1) run(box.value); }, 200); });
+  document.querySelectorAll(".try a").forEach(function (a) { a.addEventListener("click", function (ev) { if (!data) return; ev.preventDefault(); box.value = a.textContent; history.replaceState(null, "", "?q=" + encodeURIComponent(a.textContent)); run(a.textContent); }); });
+})();
+</script>
+<footer class="foot"><div class="wrap"><div>© 2026 星芽の物語製作團隊<small>畫面為開發中版本，上架時可能有些不同。</small></div><nav aria-label="頁尾"><a href="faq.html">遊戲問答</a><a href="support.html">支援與常見問題</a><a href="privacy.html">隱私權政策</a><a href="https://www.facebook.com/profile.php?id=61596832208574" rel="noopener">Facebook</a><a href="zh-cn/search.html" lang="zh-Hans">简体中文</a><a href="en/search.html" lang="en">English</a><a href="ja/search.html" lang="ja">日本語</a><a href="ko/search.html" lang="ko">한국어</a></nav></div></footer>
+</body>
+</html>

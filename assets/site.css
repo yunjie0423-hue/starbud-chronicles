@@ -435,3 +435,38 @@ p { margin: 0; }
 }
 .world .cls table { table-layout: fixed; width: 100%; }
 .world .cls thead th:nth-child(1) { width: 42%; } .world .cls thead th:nth-child(2) { width: 14%; } .world .cls thead th:nth-child(3) { width: 18%; }
+
+/* ---- keyword search (2026-12-21) */
+.bar nav a.find { white-space: nowrap; }
+.bar nav a.find .w { margin-left: 4px; }
+@media (max-width: 520px) { .bar nav a.find { padding: 6px 11px; } .bar nav a.find .w { display: none; } }
+.bar nav a.find[aria-current] { background: #fff; color: var(--ink); }
+.search form { margin-top: 22px; }
+.search label { display: block; font-family: var(--display); font-size: 18px; margin-bottom: 6px; }
+.search .sbox { display: flex; gap: 8px; }
+.search input {
+  flex: 1; min-width: 0; font: inherit; font-size: 18px; color: var(--ink); background: #fff;
+  border: 2px solid var(--dusk); border-radius: 14px; padding: 11px 14px;
+}
+.search input:focus { outline: 3px solid var(--ink); outline-offset: 2px; border-color: var(--ink); }
+.search button {
+  font-family: var(--display); font-size: 18px; color: #fff; background: var(--sprout-deep);
+  border: 0; border-radius: 14px; padding: 0 20px; cursor: pointer;
+}
+.search button:hover { background: var(--sprout); }
+.search .try { margin-top: 12px; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.search .try a { background: #f3edff; border-radius: 999px; padding: 3px 12px; text-decoration: none; }
+.search .sinfo { margin-top: 18px; font-weight: 700; min-height: 1.5em; }
+.search .results { list-style: none; margin: 8px 0 40px; padding: 0; display: grid; gap: 10px; }
+.search .results a {
+  display: grid; gap: 3px; text-decoration: none; color: var(--ink); background: #fff;
+  border-radius: 14px; padding: 12px 16px; border: 1px solid #e7dfc6;
+}
+.search .results a:hover { border-color: var(--sprout); }
+.search .results .where { font-size: 14px; color: var(--ink-soft); }
+.search .results b { font-size: 18px; }
+.search .results .snip { font-size: 15px; color: var(--ink-soft); line-height: 1.6; }
+.search mark { background: #ffe58a; color: inherit; border-radius: 3px; padding: 0 1px; }
+:target { scroll-margin-top: 16px; }
+tr:target, tr:target th, tr:target td { background: #fff3c4; }
+h2:target, h3:target, article:target { background: #fff3c4; border-radius: 10px; }

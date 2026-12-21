@@ -226,8 +226,35 @@ def bar(t, lang, depth, page):
     # on a phone the page links fold into one 「選單」 button (no script: a <details>), next to the language menu
     menu = '<details class="menu"><summary>%s</summary><div>%s</div></details>' % (MENU_WORD[lang], "".join(links))
     return ('<header class="bar"><a class="home" href="%s"><img src="%sassets/favicon.png" alt="" width="40" height="40"><span>%s</span></a>'
-            '<nav aria-label="%s"><span class="links">%s</span>%s%s</nav></header>') % (
-        "index.html" if page != "index.html" else "#top", up, e(t["home"]), t.get("site", "Site"), "".join(links), menu, lang_menu(lang, depth, page))
+            '<nav aria-label="%s"><span class="links">%s</span>%s%s%s</nav></header>') % (
+        "index.html" if page != "index.html" else "#top", up, e(t["home"]), t.get("site", "Site"), "".join(links), find_link(lang, page), menu, lang_menu(lang, depth, page))
+
+
+def find_link(lang, page):
+    """v2026-12-21: keyword search (a friend asked whether the site had one). Shown on phones too, next to the menu."""
+    import site_search
+    word = site_search.T[lang]["title"]
+    return '<a class="find" href="search.html"%s aria-label="%s"><span aria-hidden="true">🔍</span><span class="w">%s</span></a>' % (
+        ' aria-current="page"' if page == "search.html" else "", e(word), e(word))
+
+
+SEARCH_TRY = {
+    "zh": ["炎炎龍", "魔力水", "心得書", "暗雷", "釣魚"],
+    "zh-cn": ["炎炎龙", "魔力水", "心得书", "暗雷", "钓鱼"],
+    "en": ["Emberling", "Ether", "skill book", "Fishing"],
+    "ja": ["エンエンリュウ", "魔力水", "釣り"],
+    "ko": ["활활용", "마력수", "낚시"],
+}
+
+
+def search_page(lang):
+    import site_search
+    t = T[lang]
+    st = site_search.T[lang]
+    depth = depth_of(lang)
+    title = "%s | %s" % (st["title"], t["home"]) if west(lang) else "%s｜%s" % (st["title"], t["home"])
+    return "\n".join([head(t, lang, title, st["desc"], depth, "search.html"), '<body class="page">', bar(t, lang, depth, "search.html"),
+                      site_search.body(lang, SEARCH_TRY[lang]), foot(t, lang, depth, "search.html"), "</body>\n</html>\n"])
 
 
 MENU_WORD = {"zh": "選單", "zh-cn": "菜单", "en": "Menu", "ja": "メニュー", "ko": "메뉴"}
@@ -1012,10 +1039,13 @@ def main():
             "support.html": plain(lang, "support.html", SUPPORT[lang][0], "", SUPPORT[lang][1], True),
             "faq.html": plain(lang, "faq.html", FAQ[lang][0], "", FAQ[lang][1], True),
             "privacy.html": plain(lang, "privacy.html", PRIVACY[lang][0], PRIVACY[lang][1], PRIVACY[lang][2], False),
+            "search.html": search_page(lang),
         }
         for name, text in pages.items():
             with open(os.path.join(base, name), "w", encoding="utf-8") as f:
                 f.write(stamp(text))
+    import site_search
+    site_search.build(ROOT, {l: LANG_DIR[l] for l in LANGS})   # ids on rows and headings, then <lang>/search.json
     print("site written")
 
 
