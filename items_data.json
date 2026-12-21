@@ -444,8 +444,8 @@
     "Morningdew Flower Tea"
    ],
    "effect": [
-    "HP 回復 90，MP 回復 15",
-    "Restores 90 HP; Restores 15 MP"
+    "HP 回復 90，MP 回復 20",
+    "Restores 90 HP; Restores 20 MP"
    ],
    "price": 70,
    "special": true,
@@ -465,8 +465,8 @@
     "Nectar Water"
    ],
    "effect": [
-    "HP 回復 150，MP 回復 30，治好中毒",
-    "Restores 150 HP; Restores 30 MP; Cures Poison"
+    "HP 回復 150，MP 回復 40，治好中毒",
+    "Restores 150 HP; Restores 40 MP; Cures Poison"
    ],
    "price": 130,
    "special": true,
@@ -528,8 +528,8 @@
     "Spiced Hot Soup"
    ],
    "effect": [
-    "HP 回復 380，MP 回復 40，治好冰凍",
-    "Restores 380 HP; Restores 40 MP; Cures Freeze"
+    "HP 回復 380，MP 回復 95，治好冰凍",
+    "Restores 380 HP; Restores 95 MP; Cures Freeze"
    ],
    "price": 300,
    "special": true,
@@ -549,8 +549,8 @@
     "Golden Maple Syrup"
    ],
    "effect": [
-    "HP 回復 480，MP 回復 60",
-    "Restores 480 HP; Restores 60 MP"
+    "HP 回復 480，MP 回復 120",
+    "Restores 480 HP; Restores 120 MP"
    ],
    "price": 420,
    "special": true,
@@ -591,8 +591,8 @@
     "Snowmoon Hot Milk"
    ],
    "effect": [
-    "HP 回復 700，MP 回復 80，治好冰凍、緩速",
-    "Restores 700 HP; Restores 80 MP; Cures Freeze, Slow"
+    "HP 回復 700，MP 回復 175，治好冰凍、緩速",
+    "Restores 700 HP; Restores 175 MP; Cures Freeze, Slow"
    ],
    "price": 620,
    "special": true,
@@ -633,8 +633,8 @@
     "Stargleam Nectar"
    ],
    "effect": [
-    "HP 回復 1500，MP 回復 300，治好中毒、燃燒",
-    "Restores 1500 HP; Restores 300 MP; Cures Poison, Burn"
+    "HP 回復 1500，MP 回復 375，治好中毒、燃燒",
+    "Restores 1500 HP; Restores 375 MP; Cures Poison, Burn"
    ],
    "price": 1800,
    "special": true,
@@ -654,8 +654,8 @@
     "Dawnglow Citrus Tea"
    ],
    "effect": [
-    "HP 回復 1900，MP 回復 380，治好燃燒、睡眠",
-    "Restores 1900 HP; Restores 380 MP; Cures Burn, Sleep"
+    "HP 回復 1900，MP 回復 475，治好燃燒、睡眠",
+    "Restores 1900 HP; Restores 475 MP; Cures Burn, Sleep"
    ],
    "price": 2300,
    "special": true,
@@ -717,8 +717,8 @@
     "Moonlight Nectar"
    ],
    "effect": [
-    "HP 回復 1200，MP 回復 600，治好中毒、燃燒、緩速",
-    "Restores 1200 HP; Restores 600 MP; Cures Poison, Burn, Slow"
+    "HP 回復 2400，MP 回復 600，治好中毒、燃燒、緩速",
+    "Restores 2400 HP; Restores 600 MP; Cures Poison, Burn, Slow"
    ],
    "price": 3200,
    "special": true,
