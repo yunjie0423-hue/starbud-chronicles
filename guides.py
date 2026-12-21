@@ -113,7 +113,7 @@ RAISE_T = {
                    "牧場裡的設施。把星靈寄放在星靈小屋，再送去上學，之後你每打贏一場，牠就拿到那場一半的經驗，最高練到隊伍裡最高等的星靈。要付學費。"]),
                ("awaken", "Lv.100 之後：覺醒", [
                    "Lv.100、親密度 1000 的星靈，可以用星芽結晶覺醒，最多 5 星。每一星全部能力 +2%；3 星時可以選一項特性（堅毅、迅捷、強襲、靈力、守護其中之一）；5 星的星靈走路時會發光。",
-                   "每一星需要的星芽結晶是 3、4、5、6、8 個。星芽結晶只能在星蝕挑戰和試煉塔 100 層以上拿到，商店不賣。"]),
+                   "每一星需要的星芽結晶是 3、4、5、6、8 個。星芽結晶只能在星蝕挑戰和試煉塔 101 層以上拿到，商店不賣。"]),
            ]},
     "en": {"title": "Raising spirits", "desc": "How to raise spirits in Starbud Chronicles: the bag, bond, evolution, skills, strengthening, eggs, house pets, rare and shiny spirits, and awakening after Lv.100.",
            "lede": "Catching a spirit is only the start. This page gathers every way to make your spirits stronger: feeding, evolving and new moves, strengthening and eggs, and awakening after Lv.100.",
@@ -266,7 +266,7 @@ RAISE_T = {
                    "목장에 있는 시설입니다. 성령을 성령 오두막에 맡기고 학교에 보내면, 네가 전투에서 이길 때마다 그 전투 경험치의 절반을 받습니다. 파티에서 가장 레벨이 높은 성령까지만 오릅니다. 수업료가 듭니다."]),
                ("awaken", "Lv.100 이후: 각성", [
                    "Lv.100에 친밀도 1000인 성령은 별싹 결정으로 각성할 수 있습니다(최대 5성). 별 하나마다 모든 능력치 +2%. 3성에서 특성을 하나 고릅니다(견고·신속·강습·영력·수호). 5성 성령은 걸을 때 빛납니다.",
-                   "별마다 필요한 별싹 결정은 3·4·5·6·8개입니다. 별싹 결정은 성식 도전과 시련의 탑 100층 이상에서만 얻을 수 있고, 상점에서는 팔지 않습니다."]),
+                   "별마다 필요한 별싹 결정은 3·4·5·6·8개입니다. 별싹 결정은 성식 도전과 시련의 탑 101층 이상에서만 얻을 수 있고, 상점에서는 팔지 않습니다."]),
            ]},
 }
 
@@ -392,7 +392,7 @@ FAQ_MORE = {
         ("旅人是誰？可以一起冒險嗎？", ["旅人是遊戲裡的其他冒險者。他們會在野外打星靈，也會在星光王城的中央大街擺攤，賣你商店買不到的東西；「收購單」是旅人缺素材時貼的，價錢比賣給商店好。",
                                     "在市集的「旅人名冊」可以雇用等級不比你高的旅人，最多 3 位，陪你打一段戰鬥。隊伍（玩家加上雇用的旅人）最多 4 人。"]),
         ("試煉塔是什麼？", ["在星光王城的冒險公會。一層一層往上打，每 5 層有守護者，每 10 層是存檔點，輸了會回到存檔點。塔裡不能逃跑，也不能捕捉。",
-                         "一共 100 層；Lv.100 之後還能往上爬，拿到星芽結晶。",
+                         "一共 100 層；打過第 100 層之後還能一直往上爬到 999 層，101 層以上拿得到星芽結晶。",
                          "和朋友連線時，房主可以在房間選「合作挑戰：試煉塔」一起打房主那一層（不會推進層數）。那一層的敵人等級不低於隊伍主角的平均等級時，打贏後每個人各有 5% 的機會帶回一隻稀有星靈：家寵、蓬蓬雲、六翼天使或墮天使。"]),
         ("競技場和 PK 怎麼玩？", ["競技場在冒險公會：選一個等級段，再選一位旅人當對手。對手和你差不多等級或更高，才會計入競技場積分，等級從青銅、白銀、黃金、白金到星鑽。",
                                "在野外或街上遇到旅人，也可以找他切磋。打贏之前用星靈球抓到對手的星靈，那隻就真的歸你；對方的星靈比野生的難抓。和朋友連線時也可以友誼對戰，或 2 對 2。"]),
@@ -412,7 +412,7 @@ FAQ_MORE = {
         ("Who are the travellers? Can they join me?", ["Travellers are the world's other adventurers. They hunt spirits in the fields and run stalls on the Central Street of the Starlight Capital, selling things the shops do not have. Their buying notices, posted when they need materials, pay better than a shop does.",
                                                         "From the Travelers list at the market you can hire travellers no higher in level than you, up to 3, to fight beside you for a while. A party (players and hired travellers) holds up to 4."]),
         ("What is the Trial Tower?", ["It is at the Adventurers' Guild in the Starlight Capital. Fight your way up floor by floor: every 5th floor has a guardian and every 10th is a checkpoint you return to if you lose. You cannot run or catch spirits in the tower.",
-                                      "There are 100 floors, and after Lv.100 you can keep climbing for Starbud Crystals.",
+                                      "There are 100 floors; once floor 100 is cleared you can keep climbing to floor 999, and from floor 101 up you find Starbud Crystals.",
                                       "When linked with friends, the host can pick Co-op challenge: Trial Tower in the room to fight the host's floor together (it does not move anyone's floor on). When that floor's foes are at least the average level of the party's heroes, each player has a 5% chance after a win of a rare spirit: a house pet, the Puffcloud, the Six-Winged Seraph or the Fallen Angel."]),
         ("How do the Arena and duels work?", ["The Arena is at the Adventurers' Guild: choose a level band, then a traveller to face. Only opponents about your level or higher count toward your Arena points, which rank you from Bronze through Silver, Gold and Platinum to Star Diamond.",
                                               "You can also challenge travellers you meet in the fields or the street. Catch a foe's spirit with a ball before you win and it is really yours, though a trainer's spirit is harder to catch than a wild one. With friends you can hold friendly matches, or fight two against two."]),
@@ -432,7 +432,7 @@ FAQ_MORE = {
         ("旅人ってだれ？いっしょに冒険できる？", ["旅人は、この世界のほかの冒険者たちです。野外で星霊と戦ったり、星明かりの王都の中央大通りに露店を出して、お店にないものを売ったりしています。素材が足りない旅人が出す「買取票」は、お店に売るより高く買ってくれます。",
                                               "市場の「旅人名簿」で、きみよりレベルが高くない旅人を3人まで雇えます。しばらくいっしょに戦ってくれます。パーティ（プレイヤーと雇った旅人）は4人までです。"]),
         ("試練の塔って？", ["星明かりの王都の冒険者ギルドにあります。1階ずつ上を目指し、5階ごとに守護者、10階ごとにセーブポイントがあります。負けるとセーブポイントにもどります。塔の中では逃げることも捕まえることもできません。",
-                          "全部で100階。Lv.100からはさらに上へのぼれて、星芽の結晶が手に入ります。",
+                          "全部で100階。100階をクリアすると999階まで上へのぼれて、101階から上では星芽の結晶が手に入ります。",
                           "仲間とつないでいるときは、ホストがルームで「協力チャレンジ：試練の塔」を選ぶと、ホストの階をみんなで戦えます（階は進みません）。その階の敵のレベルがパーティの主人公の平均レベル以上なら、勝つとそれぞれ 5% の確率でレアな星霊（おうちペット、モコモコグモ、六翼の天使、堕天使）が仲間になります。"]),
         ("闘技場と対戦はどうやるの？", ["闘技場は冒険者ギルドにあります。レベル帯をえらび、相手の旅人をえらびます。自分と同じくらいか上のレベルの相手だけがポイントになり、ブロンズ、シルバー、ゴールド、プラチナ、スターダイヤとランクが上がります。",
                                      "野外や街で出会った旅人とも手合わせできます。勝つ前に相手の星霊を星霊ボールで捕まえると、本当にきみのものになります（野生より捕まえにくい）。友だちとは、友好対戦や2対2もできます。"]),
@@ -452,7 +452,7 @@ FAQ_MORE = {
         ("여행자는 누구인가요? 함께 모험할 수 있나요?", ["여행자는 이 세계의 다른 모험가들입니다. 야외에서 성령과 싸우고, 별빛 왕성의 중앙 거리에 노점을 열어 상점에 없는 물건을 팝니다. 재료가 부족한 여행자가 올리는 「매입서」은 상점에 파는 것보다 비싸게 사 줍니다.",
                                                     "시장의 「여행자 명부」에서 나보다 레벨이 높지 않은 여행자를 3명까지 고용할 수 있습니다. 한동안 함께 싸워 줍니다. 파티(플레이어와 고용한 여행자)는 4명까지입니다."]),
         ("시련의 탑은 무엇인가요?", ["별빛 왕성의 모험가 길드에 있습니다. 한 층씩 올라가며, 5층마다 수호자가, 10층마다 저장 지점이 있습니다. 지면 저장 지점으로 돌아갑니다. 탑 안에서는 도망칠 수도 포획할 수도 없습니다.",
-                                   "모두 100층이고, Lv.100 이후에는 더 위로 올라가 별싹 결정을 얻을 수 있습니다.",
+                                   "모두 100층이고, 100층을 클리어하면 999층까지 더 올라갈 수 있으며 101층부터는 별싹 결정을 얻을 수 있습니다.",
                                    "친구와 연결했을 때는 방장이 방에서 '협동 도전: 시련의 탑'을 골라 방장의 층을 함께 싸울 수 있습니다(층은 올라가지 않습니다). 그 층의 적 레벨이 파티 주인공들의 평균 레벨 이상이면, 이긴 뒤 각자 5% 확률로 희귀 성령(집 펫, 몽실구름, 육익 천사, 타천사)을 데려옵니다."]),
         ("투기장과 대전은 어떻게 하나요?", ["투기장은 모험가 길드에 있습니다. 레벨대를 고르고 상대할 여행자를 고릅니다. 나와 비슷하거나 더 높은 레벨의 상대만 투기장 점수에 들어가며, 브론즈, 실버, 골드, 플래티넘, 스타 다이아로 등급이 오릅니다.",
                                           "야외나 거리에서 만난 여행자와도 겨룰 수 있습니다. 이기기 전에 상대의 성령을 성령 볼로 포획하면 정말 내 것이 됩니다(야생보다 포획하기 어렵습니다). 친구와는 친선전이나 2대2도 할 수 있습니다."]),
