@@ -114,6 +114,11 @@ RAISE_T = {
                ("awaken", "Lv.100 之後：覺醒", [
                    "Lv.100、親密度 1000 的星靈，可以用星芽結晶覺醒，最多 5 星。每一星全部能力 +2%；3 星時可以選一項特性（堅毅、迅捷、強襲、靈力、守護其中之一）；5 星的星靈走路時會發光。",
                    "每一星需要的星芽結晶是 3、4、5、6、8 個。星芽結晶只能在星蝕挑戰和試煉塔 101 層以上拿到，商店不賣。"]),
+               ("eclipse", "Lv.100 之後：星蝕挑戰", [
+                   "用 Lv.100 的隊伍，挑戰變強的遠古遺跡和四季神獸（春、夏、秋、冬）。難度分 1～10 級，一次開一級：打贏這一級，下一級才會開。每一級敵人體力 +12%、傷害 +6%，不能捕捉。",
+                   "獎勵是星芽結晶：每打贏一次，拿到的數量約等於星蝕等級（打四季神獸多 1 個），星蝕 1 拿 1～2 個，星蝕 10 拿 10～11 個。星蝕 6 以上還會拿到遠古精華（星蝕 9 以上 2 個），可以讓傳說裝備變成遠古品質。",
+                   "難度在冒險公會的「星芽成長 › 星蝕挑戰」選，選好的難度也會用在試煉塔 101 層以上：每 5 層拿星芽結晶，星蝕等級越高拿越多（最多 4 個）。連線時，房主也可以開「合作挑戰：星蝕」和朋友一起打。",
+                   "開放條件：第二周目（翻開《物語之書》）走完第十二章「說給月亮聽」。一周目可以先到試煉塔 101 層以上拿星芽結晶。"]),
            ]},
     "en": {"title": "Raising spirits", "desc": "How to raise spirits in Starbud Chronicles: the bag, bond, evolution, skills, strengthening, eggs, house pets, rare and shiny spirits, and awakening after Lv.100.",
            "lede": "Catching a spirit is only the start. This page gathers every way to make your spirits stronger: feeding, evolving and new moves, strengthening and eggs, and awakening after Lv.100.",
@@ -165,6 +170,11 @@ RAISE_T = {
                ("awaken", "After Lv.100: awakening", [
                    "A spirit at Lv.100 with bond 1000 can be awakened with Starbud Crystals, up to 5 stars. Each star adds 2% to every stat; at 3 stars you choose a trait (Tough, Swift, Fierce, Mystic or Guard); a 5-star spirit glows as it walks.",
                    "The stars cost 3, 4, 5, 6 and 8 crystals. Starbud Crystals come only from eclipse challenges and from the Trial Tower past floor 100; no shop sells them."]),
+               ("eclipse", "After Lv.100: Eclipse", [
+                   "Take a Lv.100 party against stronger versions of the Ancient Ruins and the four Season Beasts (spring, summer, autumn and winter). There are ten levels, opened one at a time: win a level to open the next. Each level gives foes +12% HP and +6% damage, and nothing can be caught.",
+                   "The reward is Starbud Crystals: each win gives about as many as the Eclipse level (one more against a Season Beast), from 1–2 at Eclipse 1 to 10–11 at Eclipse 10. From Eclipse 6 you also get Ancient Essence (two from Eclipse 9), which raises a legendary piece to Ancient quality.",
+                   "Pick the level under Starbud Growth › Eclipse at the Adventurers' Guild. The level you pick also applies to the Trial Tower past floor 100, where every fifth floor gives Starbud Crystals, more the higher the Eclipse level (up to 4). When playing together, the host can open \"Co-op challenge: Eclipse\" for the whole party.",
+                   "Opens once Chapter 12, Tell It to the Moon, is finished in a later telling (open The Book of Tales). In the first telling, Starbud Crystals can already be found from floor 101 of the Trial Tower up."]),
            ]},
     "ja": {"title": "星霊の育て方", "desc": "星芽の物語の星霊の育て方。バッグ、なかよし度、進化、技、強化、タマゴ、家ペット、レアと色違いの星霊、Lv.100からの覚醒まで。",
            "lede": "星霊を捕まえたら、そこからが本番。ごはんや進化、新しい技から、強化とタマゴ、Lv.100からの覚醒まで、星霊を強くする方法をこのページにまとめました。",
@@ -216,6 +226,11 @@ RAISE_T = {
                ("awaken", "Lv.100から：覚醒", [
                    "Lv.100でなかよし度1000の星霊は、星芽の結晶で覚醒できます（最大5つ星）。星1つごとに全能力+2%。3つ星で特性を1つ選べます（堅毅・迅捷・強襲・霊力・守護）。5つ星の星霊は歩くと光ります。",
                    "必要な星芽の結晶は、星ごとに3・4・5・6・8個。星芽の結晶は星食チャレンジと試練の塔の100階より上でしか手に入らず、お店では売っていません。"]),
+               ("eclipse", "Lv.100から：星食チャレンジ", [
+                   "Lv.100のパーティで、強くなった太古の遺跡と四季の神獣（春・夏・秋・冬）に挑みます。難易度は1〜10で、ひとつずつ解放：その難易度に勝つと次が開きます。1段階ごとに敵のHP+12%、ダメージ+6%、捕獲はできません。",
+                   "報酬は星芽の結晶：1回勝つごとに、星食の難易度とほぼ同じ数（四季の神獣なら1個多い）。星食1で1〜2個、星食10で10〜11個。星食6以上では太古のエッセンス（星食9以上は2個）も手に入り、伝説の装備を太古の品質に上げられます。",
+                   "難易度は冒険者ギルドの「星芽の成長 › 星食チャレンジ」で選びます。選んだ難易度は試練の塔の101階から上にも使われ、5階ごとに星芽の結晶がもらえます（難易度が高いほど多く、最大4個）。通信プレイでは、ホストが「協力チャレンジ：星食」を開いてみんなで挑めます。",
+                   "解放条件：2周目以降（物語の書を開く）で第十二章「月に話して」をクリア。1周目でも、試練の塔の101階から上で星芽の結晶が手に入ります。"]),
            ]},
     "ko": {"title": "성령 키우기", "desc": "별싹 이야기의 성령 키우는 법. 가방, 친밀도, 진화, 기술, 강화, 알, 반려동물, 희귀·이로치 성령, Lv.100 이후의 각성까지.",
            "lede": "성령을 포획하는 건 시작일 뿐입니다. 먹이 주기와 진화, 새 기술부터 강화와 알, Lv.100 이후의 각성까지 성령을 강하게 만드는 방법을 이 페이지에 모았습니다.",
@@ -267,6 +282,11 @@ RAISE_T = {
                ("awaken", "Lv.100 이후: 각성", [
                    "Lv.100에 친밀도 1000인 성령은 별싹 결정으로 각성할 수 있습니다(최대 5성). 별 하나마다 모든 능력치 +2%. 3성에서 특성을 하나 고릅니다(견고·신속·강습·영력·수호). 5성 성령은 걸을 때 빛납니다.",
                    "별마다 필요한 별싹 결정은 3·4·5·6·8개입니다. 별싹 결정은 성식 도전과 시련의 탑 101층 이상에서만 얻을 수 있고, 상점에서는 팔지 않습니다."]),
+               ("eclipse", "Lv.100 이후: 성식 도전", [
+                   "Lv.100 파티로 강해진 태고 유적과 사계 신수(봄·여름·가을·겨울)에 도전합니다. 난이도는 1~10이며 한 단계씩 열립니다: 그 단계를 이기면 다음 단계가 열립니다. 단계마다 적의 HP +12%, 피해 +6%, 포획은 할 수 없습니다.",
+                   "보상은 별싹 결정: 한 번 이길 때마다 성식 단계와 거의 같은 수(사계 신수는 1개 더)를 받습니다. 성식 1은 1~2개, 성식 10은 10~11개. 성식 6 이상은 태고의 정수(성식 9 이상은 2개)도 주며, 전설 장비를 태고 품질로 올릴 수 있습니다.",
+                   "난이도는 모험가 길드의 '별싹 성장 › 성식 도전'에서 고릅니다. 고른 난이도는 시련의 탑 101층 이상에도 적용되어, 5층마다 별싹 결정을 받습니다(단계가 높을수록 많이, 최대 4개). 통신 플레이에서는 호스트가 '협력 도전: 성식'을 열어 함께 도전할 수 있습니다.",
+                   "개방 조건: 2회차 이후(이야기의 책 펼치기)에 제12장 '달에게 말해 줘'를 클리어. 1회차에도 시련의 탑 101층부터 별싹 결정을 얻을 수 있습니다."]),
            ]},
 }
 
