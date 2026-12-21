@@ -48,6 +48,28 @@ def en(zh):
     return NAME_EN.get(zh) or EN.get(zh, zh)
 
 
+# v118 (a friend: 「官網心得書標記商店，但商店好像沒賣，技能書完全沒備註」「官網那邊備註那圖，商人好了」): where only a
+# few merchants sell a thing, name them and where they stand instead of just 「商店」
+_MAPS = {m["id"]: m for m in load("maps.json")}
+SELLERS = {}                                      # shop id -> [(name, place)]
+for _n in load("npcs.json"):
+    if _n.get("shop_id") and _n.get("map"):
+        SELLERS.setdefault(_n["shop_id"], []).append((_n["name"], _MAPS.get(_n["map"], {}).get("name", "")))
+NAMED_UP_TO = 3                                   # more merchants than this: "Shops" says enough
+
+
+def _shop_words(it):
+    who = []
+    for s in it.get("sources", []):
+        if s.startswith("shop:"):
+            for w in SELLERS.get(s.split(":", 1)[1], []):
+                if w not in who:
+                    who.append(w)
+    if not who or len(who) > NAMED_UP_TO:
+        return SOURCE["shop"]
+    return ("、".join("%s（%s）" % (n, p) for n, p in who), ", ".join("%s (%s)" % (en(n), en(p)) for n, p in who))
+
+
 def sources(it):
     kinds = []
     for s in it.get("sources", []):
@@ -56,7 +78,8 @@ def sources(it):
             kinds.append(k)
     order = list(SOURCE)
     kinds.sort(key=order.index)
-    return ["、".join(SOURCE[k][0] for k in kinds), ", ".join(SOURCE[k][1] for k in kinds)]
+    words = [_shop_words(it) if k == "shop" else SOURCE[k] for k in kinds]
+    return ["、".join(w[0] for w in words), ", ".join(w[1] for w in words)]
 
 
 def x(bp):

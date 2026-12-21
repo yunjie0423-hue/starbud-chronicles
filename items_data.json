@@ -139,8 +139,8 @@
     "Summer Isle"
    ],
    "from": [
-    "商店、製作、戰鬥掉落、任務",
-    "Shops, Crafting, Battle drops, Quests"
+    "王城藥師（王城道具店）、哈山（綠洲市集）、製作、戰鬥掉落、任務",
+    "Capital Apothecary (Capital Item Shop), Hasan (Oasis Market), Crafting, Battle drops, Quests"
    ]
   },
   {
@@ -160,8 +160,8 @@
     "Autumn Isle"
    ],
    "from": [
-    "商店、製作、任務",
-    "Shops, Crafting, Quests"
+    "馬可（金楓村）、製作、任務",
+    "Marco (Golden Maple Village), Crafting, Quests"
    ]
   },
   {
@@ -181,8 +181,8 @@
     "Winter Isle"
    ],
    "from": [
-    "商店、製作、任務、寶箱",
-    "Shops, Crafting, Quests, Chests"
+    "月子（望月鎮）、日向（曙光鎮）、多恩（雪月村）、製作、任務、寶箱",
+    "Tsukiko (Moonview Town), Hinata (Dawn Town), Dorn (Snowmoon Village), Crafting, Quests, Chests"
    ]
   },
   {
@@ -202,8 +202,8 @@
     "Spring Isle"
    ],
    "from": [
-    "商店、製作、戰鬥掉落、任務、寶箱",
-    "Shops, Crafting, Battle drops, Quests, Chests"
+    "王城藥師（王城道具店）、艾莉（花語村）、製作、戰鬥掉落、任務、寶箱",
+    "Capital Apothecary (Capital Item Shop), Ellie (Bloom Village), Crafting, Battle drops, Quests, Chests"
    ]
   },
   {
@@ -223,8 +223,8 @@
     "Summer Isle"
    ],
    "from": [
-    "商店、製作、寶箱",
-    "Shops, Crafting, Chests"
+    "哈山（綠洲市集）、製作、寶箱",
+    "Hasan (Oasis Market), Crafting, Chests"
    ]
   },
   {
@@ -244,8 +244,8 @@
     "Autumn Isle"
    ],
    "from": [
-    "商店、製作、戰鬥掉落、任務、寶箱",
-    "Shops, Crafting, Battle drops, Quests, Chests"
+    "馬可（金楓村）、製作、戰鬥掉落、任務、寶箱",
+    "Marco (Golden Maple Village), Crafting, Battle drops, Quests, Chests"
    ]
   },
   {
@@ -265,8 +265,8 @@
     "Winter Isle"
    ],
    "from": [
-    "商店、製作、任務、寶箱",
-    "Shops, Crafting, Quests, Chests"
+    "月子（望月鎮）、日向（曙光鎮）、多恩（雪月村）、製作、任務、寶箱",
+    "Tsukiko (Moonview Town), Hinata (Dawn Town), Dorn (Snowmoon Village), Crafting, Quests, Chests"
    ]
   },
   {
@@ -286,8 +286,8 @@
     "Spring Isle"
    ],
    "from": [
-    "商店、製作、戰鬥掉落、任務、寶箱",
-    "Shops, Crafting, Battle drops, Quests, Chests"
+    "艾莉（花語村）、製作、戰鬥掉落、任務、寶箱",
+    "Ellie (Bloom Village), Crafting, Battle drops, Quests, Chests"
    ]
   },
   {
@@ -307,8 +307,8 @@
     "Forgotten Isle"
    ],
    "from": [
-    "商店、製作、任務、寶箱",
-    "Shops, Crafting, Quests, Chests"
+    "歐米（浮空古城）、月子（望月鎮）、日向（曙光鎮）、製作、任務、寶箱",
+    "Omi (The Sky Ruins), Tsukiko (Moonview Town), Hinata (Dawn Town), Crafting, Quests, Chests"
    ]
   },
   {
@@ -328,8 +328,8 @@
     "Summer Isle"
    ],
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "哈山（綠洲市集）、任務",
+    "Hasan (Oasis Market), Quests"
    ]
   },
   {
@@ -349,8 +349,8 @@
     "Winter Isle"
    ],
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "多恩（雪月村）、任務",
+    "Dorn (Snowmoon Village), Quests"
    ]
   },
   {
@@ -370,8 +370,8 @@
     "Spring Isle"
    ],
    "from": [
-    "商店",
-    "Shops"
+    "艾莉（花語村）",
+    "Ellie (Bloom Village)"
    ]
   },
   {
@@ -391,8 +391,8 @@
     "Autumn Isle"
    ],
    "from": [
-    "商店",
-    "Shops"
+    "馬可（金楓村）",
+    "Marco (Golden Maple Village)"
    ]
   },
   {
@@ -412,8 +412,8 @@
     "Autumn Isle"
    ],
    "from": [
-    "商店",
-    "Shops"
+    "馬可（金楓村）",
+    "Marco (Golden Maple Village)"
    ]
   },
   {
@@ -433,8 +433,8 @@
     "Forgotten Isle"
    ],
    "from": [
-    "商店、製作",
-    "Shops, Crafting"
+    "歐米（浮空古城）、月子（望月鎮）、日向（曙光鎮）、製作",
+    "Omi (The Sky Ruins), Tsukiko (Moonview Town), Hinata (Dawn Town), Crafting"
    ]
   },
   {
@@ -454,8 +454,8 @@
     "Central Isle"
    ],
    "from": [
-    "商店、製作",
-    "Shops, Crafting"
+    "王城藥師（王城道具店）、製作",
+    "Capital Apothecary (Capital Item Shop), Crafting"
    ]
   },
   {
@@ -475,8 +475,8 @@
     "Spring Isle"
    ],
    "from": [
-    "商店、製作、任務",
-    "Shops, Crafting, Quests"
+    "艾莉（花語村）、製作、任務",
+    "Ellie (Bloom Village), Crafting, Quests"
    ]
   },
   {
@@ -496,8 +496,8 @@
     "Spring Isle"
    ],
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "艾莉（花語村）、寶箱",
+    "Ellie (Bloom Village), Chests"
    ]
   },
   {
@@ -517,8 +517,8 @@
     "Summer Isle"
    ],
    "from": [
-    "商店、任務、寶箱",
-    "Shops, Quests, Chests"
+    "哈山（綠洲市集）、任務、寶箱",
+    "Hasan (Oasis Market), Quests, Chests"
    ]
   },
   {
@@ -538,8 +538,8 @@
     "Summer Isle"
    ],
    "from": [
-    "商店、製作",
-    "Shops, Crafting"
+    "哈山（綠洲市集）、製作",
+    "Hasan (Oasis Market), Crafting"
    ]
   },
   {
@@ -559,8 +559,8 @@
     "Autumn Isle"
    ],
    "from": [
-    "商店、製作、任務、寶箱",
-    "Shops, Crafting, Quests, Chests"
+    "馬可（金楓村）、製作、任務、寶箱",
+    "Marco (Golden Maple Village), Crafting, Quests, Chests"
    ]
   },
   {
@@ -580,8 +580,8 @@
     "Autumn Isle"
    ],
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "馬可（金楓村）、寶箱",
+    "Marco (Golden Maple Village), Chests"
    ]
   },
   {
@@ -601,8 +601,8 @@
     "Winter Isle"
    ],
    "from": [
-    "商店、製作",
-    "Shops, Crafting"
+    "多恩（雪月村）、製作",
+    "Dorn (Snowmoon Village), Crafting"
    ]
   },
   {
@@ -622,8 +622,8 @@
     "Winter Isle"
    ],
    "from": [
-    "商店",
-    "Shops"
+    "多恩（雪月村）",
+    "Dorn (Snowmoon Village)"
    ]
   },
   {
@@ -643,8 +643,8 @@
     "Forgotten Isle"
    ],
    "from": [
-    "商店、製作、寶箱",
-    "Shops, Crafting, Chests"
+    "歐米（浮空古城）、製作、寶箱",
+    "Omi (The Sky Ruins), Crafting, Chests"
    ]
   },
   {
@@ -664,8 +664,8 @@
     "Sunrise Isle"
    ],
    "from": [
-    "商店、製作、寶箱",
-    "Shops, Crafting, Chests"
+    "日向（曙光鎮）、製作、寶箱",
+    "Hinata (Dawn Town), Crafting, Chests"
    ]
   },
   {
@@ -685,8 +685,8 @@
     "Sunrise Isle"
    ],
    "from": [
-    "商店、製作、寶箱",
-    "Shops, Crafting, Chests"
+    "日向（曙光鎮）、製作、寶箱",
+    "Hinata (Dawn Town), Crafting, Chests"
    ]
   },
   {
@@ -706,8 +706,8 @@
     "Bright Moon Isle"
    ],
    "from": [
-    "商店、製作、寶箱",
-    "Shops, Crafting, Chests"
+    "月子（望月鎮）、製作、寶箱",
+    "Tsukiko (Moonview Town), Crafting, Chests"
    ]
   },
   {
@@ -727,8 +727,8 @@
     "Bright Moon Isle"
    ],
    "from": [
-    "商店、製作、寶箱",
-    "Shops, Crafting, Chests"
+    "月子（望月鎮）、製作、寶箱",
+    "Tsukiko (Moonview Town), Crafting, Chests"
    ]
   }
  ],
@@ -816,8 +816,8 @@
    ],
    "price": 39,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "王城星靈屋（王城星靈用品店）、任務",
+    "Capital Spirit House (Capital Spirit Supplies), Quests"
    ]
   },
   {
@@ -833,8 +833,8 @@
    ],
    "price": 53,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "蜜拉（花語村）、任務",
+    "Mila (Bloom Village), Quests"
    ]
   },
   {
@@ -850,8 +850,8 @@
    ],
    "price": 67,
    "from": [
-    "商店",
-    "Shops"
+    "蜜拉（花語村）",
+    "Mila (Bloom Village)"
    ]
   },
   {
@@ -867,8 +867,8 @@
    ],
    "price": 81,
    "from": [
-    "商店",
-    "Shops"
+    "蜜拉（花語村）",
+    "Mila (Bloom Village)"
    ]
   },
   {
@@ -884,8 +884,8 @@
    ],
    "price": 95,
    "from": [
-    "商店",
-    "Shops"
+    "蜜拉（花語村）",
+    "Mila (Bloom Village)"
    ]
   },
   {
@@ -901,8 +901,8 @@
    ],
    "price": 109,
    "from": [
-    "商店",
-    "Shops"
+    "珂珂（綠洲市集）",
+    "Coco (Oasis Market)"
    ]
   },
   {
@@ -918,8 +918,8 @@
    ],
    "price": 123,
    "from": [
-    "商店",
-    "Shops"
+    "珂珂（綠洲市集）",
+    "Coco (Oasis Market)"
    ]
   },
   {
@@ -935,8 +935,8 @@
    ],
    "price": 137,
    "from": [
-    "商店",
-    "Shops"
+    "珂珂（綠洲市集）",
+    "Coco (Oasis Market)"
    ]
   },
   {
@@ -952,8 +952,8 @@
    ],
    "price": 151,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "珂珂（綠洲市集）、任務",
+    "Coco (Oasis Market), Quests"
    ]
   },
   {
@@ -969,8 +969,8 @@
    ],
    "price": 165,
    "from": [
-    "商店",
-    "Shops"
+    "歐莉（金楓村）",
+    "Ollie (Golden Maple Village)"
    ]
   },
   {
@@ -986,8 +986,8 @@
    ],
    "price": 179,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "歐莉（金楓村）、任務",
+    "Ollie (Golden Maple Village), Quests"
    ]
   },
   {
@@ -1003,8 +1003,8 @@
    ],
    "price": 193,
    "from": [
-    "商店",
-    "Shops"
+    "歐莉（金楓村）",
+    "Ollie (Golden Maple Village)"
    ]
   },
   {
@@ -1020,8 +1020,8 @@
    ],
    "price": 207,
    "from": [
-    "商店",
-    "Shops"
+    "歐莉（金楓村）",
+    "Ollie (Golden Maple Village)"
    ]
   },
   {
@@ -1037,8 +1037,8 @@
    ],
    "price": 221,
    "from": [
-    "商店",
-    "Shops"
+    "卡雅（永夜雪原）",
+    "Kaya (Endless Night Snowfield)"
    ]
   },
   {
@@ -1054,8 +1054,8 @@
    ],
    "price": 235,
    "from": [
-    "商店",
-    "Shops"
+    "卡雅（永夜雪原）",
+    "Kaya (Endless Night Snowfield)"
    ]
   },
   {
@@ -1071,8 +1071,8 @@
    ],
    "price": 249,
    "from": [
-    "商店",
-    "Shops"
+    "卡雅（永夜雪原）",
+    "Kaya (Endless Night Snowfield)"
    ]
   },
   {
@@ -1088,8 +1088,8 @@
    ],
    "price": 263,
    "from": [
-    "商店",
-    "Shops"
+    "卡雅（永夜雪原）",
+    "Kaya (Endless Night Snowfield)"
    ]
   },
   {
@@ -1105,8 +1105,8 @@
    ],
    "price": 277,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -1122,8 +1122,8 @@
    ],
    "price": 291,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "歐米（浮空古城）、任務",
+    "Omi (The Sky Ruins), Quests"
    ]
   }
  ],
@@ -1147,8 +1147,8 @@
      "battles": 10,
      "price": 60,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1164,8 +1164,8 @@
      "battles": 10,
      "price": 68,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1181,8 +1181,8 @@
      "battles": 10,
      "price": 76,
      "from": [
-      "商店、製作、任務",
-      "Shops, Crafting, Quests"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作、任務",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting, Quests"
      ]
     },
     {
@@ -1198,8 +1198,8 @@
      "battles": 10,
      "price": 84,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1215,8 +1215,8 @@
      "battles": 10,
      "price": 92,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1232,8 +1232,8 @@
      "battles": 10,
      "price": 100,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1249,8 +1249,8 @@
      "battles": 10,
      "price": 108,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1266,8 +1266,8 @@
      "battles": 10,
      "price": 116,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1283,8 +1283,8 @@
      "battles": 10,
      "price": 124,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     },
     {
@@ -1300,8 +1300,8 @@
      "battles": 10,
      "price": 132,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "巴頓（王城食堂）、諾拉（晨露食堂）、製作",
+      "Barton (Capital Diner), Nora (Morningdew Diner), Crafting"
      ]
     }
    ]
@@ -1325,8 +1325,8 @@
      "battles": 10,
      "price": 150,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "拉娜（花語村）、製作、任務、寶箱",
+      "Lana (Bloom Village), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1342,8 +1342,8 @@
      "battles": 10,
      "price": 158,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "拉娜（花語村）、製作、任務、寶箱",
+      "Lana (Bloom Village), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1359,8 +1359,8 @@
      "battles": 10,
      "price": 166,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "拉娜（花語村）、製作、寶箱",
+      "Lana (Bloom Village), Crafting, Chests"
      ]
     },
     {
@@ -1376,8 +1376,8 @@
      "battles": 10,
      "price": 174,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "拉娜（花語村）、製作、寶箱",
+      "Lana (Bloom Village), Crafting, Chests"
      ]
     },
     {
@@ -1393,8 +1393,8 @@
      "battles": 10,
      "price": 182,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "拉娜（花語村）、製作",
+      "Lana (Bloom Village), Crafting"
      ]
     },
     {
@@ -1410,8 +1410,8 @@
      "battles": 10,
      "price": 190,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "拉娜（花語村）、製作、寶箱",
+      "Lana (Bloom Village), Crafting, Chests"
      ]
     },
     {
@@ -1427,8 +1427,8 @@
      "battles": 10,
      "price": 198,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "拉娜（花語村）、製作、寶箱",
+      "Lana (Bloom Village), Crafting, Chests"
      ]
     },
     {
@@ -1444,8 +1444,8 @@
      "battles": 10,
      "price": 206,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "拉娜（花語村）、製作、寶箱",
+      "Lana (Bloom Village), Crafting, Chests"
      ]
     },
     {
@@ -1461,8 +1461,8 @@
      "battles": 10,
      "price": 214,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "拉娜（花語村）、製作、寶箱",
+      "Lana (Bloom Village), Crafting, Chests"
      ]
     },
     {
@@ -1478,8 +1478,8 @@
      "battles": 10,
      "price": 222,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "拉娜（花語村）、製作",
+      "Lana (Bloom Village), Crafting"
      ]
     }
    ]
@@ -1503,8 +1503,8 @@
      "battles": 10,
      "price": 240,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "莎拉（綠洲市集）、製作、任務、寶箱",
+      "Sara (Oasis Market), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1520,8 +1520,8 @@
      "battles": 10,
      "price": 248,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "莎拉（綠洲市集）、製作、任務、寶箱",
+      "Sara (Oasis Market), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1537,8 +1537,8 @@
      "battles": 10,
      "price": 256,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "莎拉（綠洲市集）、製作、任務、寶箱",
+      "Sara (Oasis Market), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1554,8 +1554,8 @@
      "battles": 10,
      "price": 264,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "莎拉（綠洲市集）、製作、寶箱",
+      "Sara (Oasis Market), Crafting, Chests"
      ]
     },
     {
@@ -1571,8 +1571,8 @@
      "battles": 10,
      "price": 272,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "莎拉（綠洲市集）、製作、寶箱",
+      "Sara (Oasis Market), Crafting, Chests"
      ]
     },
     {
@@ -1588,8 +1588,8 @@
      "battles": 10,
      "price": 280,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "莎拉（綠洲市集）、製作、寶箱",
+      "Sara (Oasis Market), Crafting, Chests"
      ]
     },
     {
@@ -1605,8 +1605,8 @@
      "battles": 10,
      "price": 288,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "莎拉（綠洲市集）、製作",
+      "Sara (Oasis Market), Crafting"
      ]
     },
     {
@@ -1622,8 +1622,8 @@
      "battles": 10,
      "price": 296,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "莎拉（綠洲市集）、製作、寶箱",
+      "Sara (Oasis Market), Crafting, Chests"
      ]
     },
     {
@@ -1639,8 +1639,8 @@
      "battles": 10,
      "price": 304,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "莎拉（綠洲市集）、製作、寶箱",
+      "Sara (Oasis Market), Crafting, Chests"
      ]
     },
     {
@@ -1656,8 +1656,8 @@
      "battles": 10,
      "price": 312,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "莎拉（綠洲市集）、製作",
+      "Sara (Oasis Market), Crafting"
      ]
     }
    ]
@@ -1681,8 +1681,8 @@
      "battles": 10,
      "price": 330,
      "from": [
-      "商店、製作、任務",
-      "Shops, Crafting, Quests"
+      "瑪莎（豐收農田）、製作、任務",
+      "Masha (Harvest Fields), Crafting, Quests"
      ]
     },
     {
@@ -1698,8 +1698,8 @@
      "battles": 10,
      "price": 338,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "瑪莎（豐收農田）、製作",
+      "Masha (Harvest Fields), Crafting"
      ]
     },
     {
@@ -1715,8 +1715,8 @@
      "battles": 10,
      "price": 346,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "瑪莎（豐收農田）、製作、寶箱",
+      "Masha (Harvest Fields), Crafting, Chests"
      ]
     },
     {
@@ -1732,8 +1732,8 @@
      "battles": 10,
      "price": 354,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "瑪莎（豐收農田）、製作、寶箱",
+      "Masha (Harvest Fields), Crafting, Chests"
      ]
     },
     {
@@ -1749,8 +1749,8 @@
      "battles": 10,
      "price": 362,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "瑪莎（豐收農田）、製作、任務、寶箱",
+      "Masha (Harvest Fields), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1766,8 +1766,8 @@
      "battles": 10,
      "price": 370,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "瑪莎（豐收農田）、製作",
+      "Masha (Harvest Fields), Crafting"
      ]
     },
     {
@@ -1783,8 +1783,8 @@
      "battles": 10,
      "price": 378,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "瑪莎（豐收農田）、製作、寶箱",
+      "Masha (Harvest Fields), Crafting, Chests"
      ]
     },
     {
@@ -1800,8 +1800,8 @@
      "battles": 10,
      "price": 386,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "瑪莎（豐收農田）、製作、寶箱",
+      "Masha (Harvest Fields), Crafting, Chests"
      ]
     },
     {
@@ -1817,8 +1817,8 @@
      "battles": 10,
      "price": 394,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "瑪莎（豐收農田）、製作、寶箱",
+      "Masha (Harvest Fields), Crafting, Chests"
      ]
     },
     {
@@ -1834,8 +1834,8 @@
      "battles": 10,
      "price": 402,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "瑪莎（豐收農田）、製作、寶箱",
+      "Masha (Harvest Fields), Crafting, Chests"
      ]
     }
    ]
@@ -1859,8 +1859,8 @@
      "battles": 10,
      "price": 420,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "鐵叔（冰橋）、製作、任務、寶箱",
+      "Uncle Tetsu (The Ice Bridge), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1876,8 +1876,8 @@
      "battles": 10,
      "price": 428,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "鐵叔（冰橋）、製作",
+      "Uncle Tetsu (The Ice Bridge), Crafting"
      ]
     },
     {
@@ -1893,8 +1893,8 @@
      "battles": 10,
      "price": 436,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "鐵叔（冰橋）、製作、寶箱",
+      "Uncle Tetsu (The Ice Bridge), Crafting, Chests"
      ]
     },
     {
@@ -1910,8 +1910,8 @@
      "battles": 10,
      "price": 444,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "鐵叔（冰橋）、製作、任務、寶箱",
+      "Uncle Tetsu (The Ice Bridge), Crafting, Quests, Chests"
      ]
     },
     {
@@ -1927,8 +1927,8 @@
      "battles": 10,
      "price": 452,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "鐵叔（冰橋）、製作",
+      "Uncle Tetsu (The Ice Bridge), Crafting"
      ]
     },
     {
@@ -1944,8 +1944,8 @@
      "battles": 10,
      "price": 460,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "鐵叔（冰橋）、製作",
+      "Uncle Tetsu (The Ice Bridge), Crafting"
      ]
     },
     {
@@ -1961,8 +1961,8 @@
      "battles": 10,
      "price": 468,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "鐵叔（冰橋）、製作、寶箱",
+      "Uncle Tetsu (The Ice Bridge), Crafting, Chests"
      ]
     },
     {
@@ -1978,8 +1978,8 @@
      "battles": 10,
      "price": 476,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "鐵叔（冰橋）、製作、寶箱",
+      "Uncle Tetsu (The Ice Bridge), Crafting, Chests"
      ]
     },
     {
@@ -1995,8 +1995,8 @@
      "battles": 10,
      "price": 484,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "鐵叔（冰橋）、製作、任務、寶箱",
+      "Uncle Tetsu (The Ice Bridge), Crafting, Quests, Chests"
      ]
     },
     {
@@ -2012,8 +2012,8 @@
      "battles": 10,
      "price": 492,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "鐵叔（冰橋）、製作",
+      "Uncle Tetsu (The Ice Bridge), Crafting"
      ]
     }
    ]
@@ -2037,8 +2037,8 @@
      "battles": 10,
      "price": 510,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "歐米（浮空古城）、製作、寶箱",
+      "Omi (The Sky Ruins), Crafting, Chests"
      ]
     },
     {
@@ -2054,8 +2054,8 @@
      "battles": 10,
      "price": 518,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "歐米（浮空古城）、製作、寶箱",
+      "Omi (The Sky Ruins), Crafting, Chests"
      ]
     },
     {
@@ -2071,8 +2071,8 @@
      "battles": 10,
      "price": 526,
      "from": [
-      "商店、製作、任務",
-      "Shops, Crafting, Quests"
+      "歐米（浮空古城）、製作、任務",
+      "Omi (The Sky Ruins), Crafting, Quests"
      ]
     },
     {
@@ -2088,8 +2088,8 @@
      "battles": 10,
      "price": 534,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "歐米（浮空古城）、製作",
+      "Omi (The Sky Ruins), Crafting"
      ]
     },
     {
@@ -2105,8 +2105,8 @@
      "battles": 10,
      "price": 542,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "歐米（浮空古城）、製作、任務、寶箱",
+      "Omi (The Sky Ruins), Crafting, Quests, Chests"
      ]
     },
     {
@@ -2122,8 +2122,8 @@
      "battles": 10,
      "price": 550,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "歐米（浮空古城）、製作",
+      "Omi (The Sky Ruins), Crafting"
      ]
     },
     {
@@ -2139,8 +2139,8 @@
      "battles": 10,
      "price": 558,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "歐米（浮空古城）、製作、寶箱",
+      "Omi (The Sky Ruins), Crafting, Chests"
      ]
     },
     {
@@ -2156,8 +2156,8 @@
      "battles": 10,
      "price": 566,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "歐米（浮空古城）、製作、任務、寶箱",
+      "Omi (The Sky Ruins), Crafting, Quests, Chests"
      ]
     },
     {
@@ -2173,8 +2173,8 @@
      "battles": 10,
      "price": 574,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "歐米（浮空古城）、製作、寶箱",
+      "Omi (The Sky Ruins), Crafting, Chests"
      ]
     },
     {
@@ -2190,8 +2190,8 @@
      "battles": 10,
      "price": 582,
      "from": [
-      "商店、製作、任務、寶箱",
-      "Shops, Crafting, Quests, Chests"
+      "歐米（浮空古城）、製作、任務、寶箱",
+      "Omi (The Sky Ruins), Crafting, Quests, Chests"
      ]
     }
    ]
@@ -2215,8 +2215,8 @@
      "battles": 10,
      "price": 600,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "日向（曙光鎮）、製作、寶箱",
+      "Hinata (Dawn Town), Crafting, Chests"
      ]
     },
     {
@@ -2232,8 +2232,8 @@
      "battles": 10,
      "price": 608,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "日向（曙光鎮）、製作、寶箱",
+      "Hinata (Dawn Town), Crafting, Chests"
      ]
     },
     {
@@ -2249,8 +2249,8 @@
      "battles": 10,
      "price": 616,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "日向（曙光鎮）、製作",
+      "Hinata (Dawn Town), Crafting"
      ]
     },
     {
@@ -2266,8 +2266,8 @@
      "battles": 10,
      "price": 624,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "日向（曙光鎮）、製作、寶箱",
+      "Hinata (Dawn Town), Crafting, Chests"
      ]
     },
     {
@@ -2283,8 +2283,8 @@
      "battles": 10,
      "price": 632,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "日向（曙光鎮）、製作、寶箱",
+      "Hinata (Dawn Town), Crafting, Chests"
      ]
     },
     {
@@ -2300,8 +2300,8 @@
      "battles": 10,
      "price": 640,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "日向（曙光鎮）、製作",
+      "Hinata (Dawn Town), Crafting"
      ]
     },
     {
@@ -2317,8 +2317,8 @@
      "battles": 10,
      "price": 648,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "日向（曙光鎮）、製作、寶箱",
+      "Hinata (Dawn Town), Crafting, Chests"
      ]
     },
     {
@@ -2334,8 +2334,8 @@
      "battles": 10,
      "price": 656,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "日向（曙光鎮）、製作、寶箱",
+      "Hinata (Dawn Town), Crafting, Chests"
      ]
     }
    ]
@@ -2359,8 +2359,8 @@
      "battles": 10,
      "price": 690,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "月子（望月鎮）、製作、寶箱",
+      "Tsukiko (Moonview Town), Crafting, Chests"
      ]
     },
     {
@@ -2376,8 +2376,8 @@
      "battles": 10,
      "price": 698,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "月子（望月鎮）、製作、寶箱",
+      "Tsukiko (Moonview Town), Crafting, Chests"
      ]
     },
     {
@@ -2393,8 +2393,8 @@
      "battles": 10,
      "price": 706,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "月子（望月鎮）、製作、寶箱",
+      "Tsukiko (Moonview Town), Crafting, Chests"
      ]
     },
     {
@@ -2410,8 +2410,8 @@
      "battles": 10,
      "price": 714,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "月子（望月鎮）、製作、寶箱",
+      "Tsukiko (Moonview Town), Crafting, Chests"
      ]
     },
     {
@@ -2427,8 +2427,8 @@
      "battles": 10,
      "price": 722,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "月子（望月鎮）、製作",
+      "Tsukiko (Moonview Town), Crafting"
      ]
     },
     {
@@ -2444,8 +2444,8 @@
      "battles": 10,
      "price": 730,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "月子（望月鎮）、製作、寶箱",
+      "Tsukiko (Moonview Town), Crafting, Chests"
      ]
     },
     {
@@ -2461,8 +2461,8 @@
      "battles": 10,
      "price": 738,
      "from": [
-      "商店、製作",
-      "Shops, Crafting"
+      "月子（望月鎮）、製作",
+      "Tsukiko (Moonview Town), Crafting"
      ]
     },
     {
@@ -2478,8 +2478,8 @@
      "battles": 10,
      "price": 746,
      "from": [
-      "商店、製作、寶箱",
-      "Shops, Crafting, Chests"
+      "月子（望月鎮）、製作、寶箱",
+      "Tsukiko (Moonview Town), Crafting, Chests"
      ]
     }
    ]
@@ -2504,8 +2504,8 @@
    ],
    "price": 300,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2526,8 +2526,8 @@
    ],
    "price": 930,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2548,8 +2548,8 @@
    ],
    "price": 1020,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2570,8 +2570,8 @@
    ],
    "price": 1065,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2592,8 +2592,8 @@
    ],
    "price": 345,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2614,8 +2614,8 @@
    ],
    "price": 975,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -2636,8 +2636,8 @@
    ],
    "price": 1110,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2658,8 +2658,8 @@
    ],
    "price": 1200,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2680,8 +2680,8 @@
    ],
    "price": 1245,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2702,8 +2702,8 @@
    ],
    "price": 1335,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2724,8 +2724,8 @@
    ],
    "price": 1695,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -2746,8 +2746,8 @@
    ],
    "price": 390,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2768,8 +2768,8 @@
    ],
    "price": 840,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2790,8 +2790,8 @@
    ],
    "price": 1470,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -2812,8 +2812,8 @@
    ],
    "price": 480,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2834,8 +2834,8 @@
    ],
    "price": 570,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -2856,8 +2856,8 @@
    ],
    "price": 885,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2878,8 +2878,8 @@
    ],
    "price": 1605,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -2900,8 +2900,8 @@
    ],
    "price": 615,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2922,8 +2922,8 @@
    ],
    "price": 705,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -2944,8 +2944,8 @@
    ],
    "price": 1740,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -2966,8 +2966,8 @@
    ],
    "price": 435,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -2988,8 +2988,8 @@
    ],
    "price": 525,
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "費南（星光王城）、寶箱",
+    "Fernan (Starlight Capital), Chests"
    ]
   },
   {
@@ -3010,8 +3010,8 @@
    ],
    "price": 660,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3032,8 +3032,8 @@
    ],
    "price": 750,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3054,8 +3054,8 @@
    ],
    "price": 795,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3076,8 +3076,8 @@
    ],
    "price": 1155,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3098,8 +3098,8 @@
    ],
    "price": 1290,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3120,8 +3120,8 @@
    ],
    "price": 1380,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -3142,8 +3142,8 @@
    ],
    "price": 1425,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -3164,8 +3164,8 @@
    ],
    "price": 1515,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -3186,8 +3186,8 @@
    ],
    "price": 1560,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -3208,8 +3208,8 @@
    ],
    "price": 1650,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   }
  ],
@@ -3226,8 +3226,8 @@
    ],
    "price": 500,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3242,8 +3242,8 @@
    ],
    "price": 560,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3258,8 +3258,8 @@
    ],
    "price": 620,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3274,8 +3274,8 @@
    ],
    "price": 680,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3290,8 +3290,8 @@
    ],
    "price": 740,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3306,8 +3306,8 @@
    ],
    "price": 800,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3322,8 +3322,8 @@
    ],
    "price": 860,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3338,8 +3338,8 @@
    ],
    "price": 920,
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "費南（星光王城）、寶箱",
+    "Fernan (Starlight Capital), Chests"
    ]
   },
   {
@@ -3354,8 +3354,8 @@
    ],
    "price": 980,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3370,8 +3370,8 @@
    ],
    "price": 1040,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3386,8 +3386,8 @@
    ],
    "price": 1100,
    "from": [
-    "商店",
-    "Shops"
+    "費南（星光王城）",
+    "Fernan (Starlight Capital)"
    ]
   },
   {
@@ -3402,8 +3402,8 @@
    ],
    "price": 1160,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3418,8 +3418,8 @@
    ],
    "price": 1220,
    "from": [
-    "商店、任務、寶箱",
-    "Shops, Quests, Chests"
+    "費南（星光王城）、任務、寶箱",
+    "Fernan (Starlight Capital), Quests, Chests"
    ]
   },
   {
@@ -3434,8 +3434,8 @@
    ],
    "price": 1280,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3450,8 +3450,8 @@
    ],
    "price": 1340,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3466,8 +3466,8 @@
    ],
    "price": 1400,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3482,8 +3482,8 @@
    ],
    "price": 1460,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3498,8 +3498,8 @@
    ],
    "price": 1520,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3514,8 +3514,8 @@
    ],
    "price": 1580,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "費南（星光王城）、任務",
+    "Fernan (Starlight Capital), Quests"
    ]
   },
   {
@@ -3530,8 +3530,8 @@
    ],
    "price": 1640,
    "from": [
-    "商店、任務",
-    "Shops, Quests"
+    "歐米（浮空古城）、任務",
+    "Omi (The Sky Ruins), Quests"
    ]
   },
   {
@@ -3546,8 +3546,8 @@
    ],
    "price": 1700,
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "歐米（浮空古城）、寶箱",
+    "Omi (The Sky Ruins), Chests"
    ]
   },
   {
@@ -3562,8 +3562,8 @@
    ],
    "price": 1760,
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "歐米（浮空古城）、寶箱",
+    "Omi (The Sky Ruins), Chests"
    ]
   },
   {
@@ -3578,8 +3578,8 @@
    ],
    "price": 1820,
    "from": [
-    "商店、寶箱",
-    "Shops, Chests"
+    "歐米（浮空古城）、寶箱",
+    "Omi (The Sky Ruins), Chests"
    ]
   },
   {
@@ -3594,8 +3594,8 @@
    ],
    "price": 1880,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -3610,8 +3610,8 @@
    ],
    "price": 1940,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -3626,8 +3626,8 @@
    ],
    "price": 2000,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   },
   {
@@ -3642,8 +3642,8 @@
    ],
    "price": 2060,
    "from": [
-    "商店",
-    "Shops"
+    "歐米（浮空古城）",
+    "Omi (The Sky Ruins)"
    ]
   }
  ],

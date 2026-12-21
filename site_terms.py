@@ -150,6 +150,11 @@ class Site:
         m = re.match(r"^×2 against (\w+) spirits$", a)
         if m:
             return ("%s属性の星霊に×2" if ja else "%s 속성 성령에게 ×2") % ELEM[self.lang].get(m.group(1).lower(), m.group(1))
+        m = re.match(r"^([^()]+) \(([^()]+)\)$", a)        # v118: a merchant and where they stand: "Fernan (Starlight Capital)"
+        if m:
+            who, where = self.t(m.group(1)), self.t(m.group(2))
+            if not misses(who) and not misses(where):
+                return ("%s（%s）" if ja else "%s (%s)") % (who, where)
         m = re.match(r"^(.+) line$", a)
         if m:
             n = self.t(m.group(1))
