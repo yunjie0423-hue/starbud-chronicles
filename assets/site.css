@@ -417,6 +417,12 @@ p { margin: 0; }
 .page main .sp .where { margin: 0; padding: 0; list-style: none; font-size: 13.5px; line-height: 1.45; color: var(--ink); }
 .page main .sp .where li + li { margin-top: 3px; }
 .page main .sp .evo { margin: 6px 0 0; font-size: 13.5px; color: var(--sprout-deep); }
+.sp .tags .ride { background: #d9efff; }
+.sp .sk { margin: 6px 0 0; font-size: 13.5px; }
+.sp .sk summary { cursor: pointer; line-height: 1.45; color: var(--ink); padding: 4px 0; }
+.page main .sp .sk ul { margin: 2px 0 0; padding: 0; list-style: none; line-height: 1.4; }
+.page main .sp .sk li + li { margin-top: 5px; }
+.sp .sk i { font-style: normal; color: var(--ink-soft); font-size: 12px; }
 .sp-grid.small { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
 .sp.q { align-items: center; }
 .sp.q > span { width: 96px; height: 96px; border-radius: 50%; background: #e9e0fb; color: #8a6fc4; display: grid; place-items: center; font: 700 44px var(--display); }

@@ -857,16 +857,39 @@ def spirits_page(lang):
     btn = lambda f, label, on="": '<button type="button" data-f="%s"%s>%s</button>' % (f, ' aria-pressed="true"' if on else ' aria-pressed="false"', e(label))
     out.append('<div class="filters" role="group"><div><b>%s</b>%s%s</div><div><b>%s</b>%s%s</div><p class="count" aria-live="polite" data-tpl="%s"></p></div>' % (
         e(k["isle"]), btn("all", k["all"], 1), "".join(btn("isle:" + i, isle_name[i]) for i in ISLE_IDS),
-        e(k["element"]), btn("el:all", k["all"], 1) + btn("el:rare", k["rare"]), "".join(btn("el:" + x, el_name.get(x, x)) for x in EL_IDS), e(k["count"])))
+        e(k["element"]), btn("el:all", k["all"], 1) + btn("el:rare", k["rare"]) + btn("el:ride", k["ride"]), "".join(btn("el:" + x, el_name.get(x, x)) for x in EL_IDS), e(k["count"])))
     cards = []
     sep = " · " if west(lang) else "・"
+
+    def skill_box(sp):
+        """The moves: names on the closed line, what each does (the game's own words) when opened."""
+        ln = {"zh": "zh_TW", "zh-cn": "zh_TW"}.get(lang, lang)
+        say = lambda s: CN(s["line"][ln]) if lang == "zh-cn" else s["line"][ln]
+        rows = "".join("<li><b>%s</b> <i>MP %d</i><br>%s</li>" % (e(s["name"][li]), s["mp"], e(say(s))) for s in sp["skills"])
+        return '<details class="sk"><summary>%s</summary><ul>%s</ul></details>' % (
+            e((k["skills"] + (": " if west(lang) else "：")) + (", " if west(lang) else "、").join(s["name"][li] for s in sp["skills"])), rows)
+
+    def evo_line(v):
+        extra = [k["bond"] % v["bond"]] if v["bond"] else []
+        if v["item"]:
+            extra.append(k["item"] % v["item"][li])
+        return k["evo"].format(lv=v["lv"], to=v["to"][li]) + (("（%s）" if not west(lang) else " (%s)") % ("、".join(extra) if not west(lang) else ", ".join(extra)) if extra else "")
+
+    def plain_card(sp, line):
+        tags = ['<span class="el %s">%s</span>' % (sp["el"], e(sp["element"][li])), '<span>%s</span>' % e(k["roles"][sp["role"]])]
+        if sp.get("ride"):
+            tags.append('<span class="ride">%s</span>' % e(k["ride"]))
+        pic = '<img src="%sassets/spirits/%s.webp" alt="" width="96" height="96" loading="lazy">' % (up, sp["id"]) if sp["pic"] else ""
+        return '<article class="sp" id="%s">%s<div><h3>%s</h3><p class="tags">%s</p>%s%s</div></article>' % (
+            sp["id"], pic, e(sp["name"][li]), "".join(tags), '<p class="evo">%s</p>' % e(line) if line else "", skill_box(sp))
+
     for sp in d["spirits"]:
         isles = list(sp["isles"]) + [a[1] for a in sp["ambush"]]
         tags = ['<span class="el %s">%s</span>' % (sp["el"], e(sp["element"][li])), '<span>%s</span>' % e(k["roles"][sp["role"]])]
         if sp["rare"]:
             tags.append('<span class="rare">%s</span>' % e(k["rare"]))
         if sp["ride"]:
-            tags.append('<span>%s</span>' % e(k["ride"]))
+            tags.append('<span class="ride">%s</span>' % e(k["ride"]))
         lines = []
         for pl in sp["places"]:
             lines.append("<li>%s%s%s　%s</li>" % (e(pl["isle"][li]), sep, e(pl["map"][li]), e(k["wild"] % pl["lv"])))
@@ -882,23 +905,20 @@ def spirits_page(lang):
             lines.append("<li>%s</li>" % e(k["from"] % sp["from"][li]))
         evo = ""
         if sp["evo"]:
-            v = sp["evo"]
-            extra = [k["bond"] % v["bond"]] if v["bond"] else []
-            if v["item"]:
-                extra.append(k["item"] % v["item"][li])
-            evo = k["evo"].format(lv=v["lv"], to=v["to"][li]) + (("（%s）" if not west(lang) else " (%s)") % ("、".join(extra) if not west(lang) else ", ".join(extra)) if extra else "")
+            evo = evo_line(sp["evo"])
         elif sp["prime"]:
             evo = k["prime"].format(lv=sp["prime"]["lv"], to=sp["prime"]["name"][li])
         pic = '<img src="%sassets/spirits/%s.webp" alt="" width="96" height="96" loading="lazy">' % (up, sp["id"]) if sp["pic"] else ""
-        cards.append('<article class="sp" id="%s" data-isle="%s" data-el="%s%s">%s<div><p class="no">No.%03d</p><h3>%s</h3><p class="tags">%s</p><ul class="where">%s</ul>%s</div></article>' % (
-            sp["id"], " ".join(sorted(set(isles))), sp["el"], " rare" if sp["rare"] else "", pic, sp["no"], e(sp["name"][li]), "".join(tags), "".join(lines),
-            '<p class="evo">%s</p>' % e(evo) if evo else ""))
+        cards.append('<article class="sp" id="%s" data-isle="%s" data-el="%s%s">%s<div><p class="no">No.%03d</p><h3>%s</h3><p class="tags">%s</p><ul class="where">%s</ul>%s%s</div></article>' % (
+            sp["id"], " ".join(sorted(set(isles))), sp["el"], (" rare" if sp["rare"] else "") + (" ride" if sp["ride"] else ""), pic, sp["no"], e(sp["name"][li]), "".join(tags), "".join(lines),
+            '<p class="evo">%s</p>' % e(evo) if evo else "", skill_box(sp)))
     out.append('<div class="sp-grid">%s</div>' % "".join(cards))
     out.append('<section class="cls" id="hidden"><h2>%s</h2><p>%s</p><div class="sp-grid small">%s</div></section>' % (
         e(k["hidden_h"]), e(k["hidden_p"] % c["hidden"]), "".join('<article class="sp q"><span>？</span><div><h3>？？？</h3></div></article>' for _ in range(c["hidden"]))))
-    out.append('<section class="cls" id="house"><h2>%s</h2><p>%s</p><ul class="pics">%s</ul></section>' % (
-        e(k["house_h"]), e(k["house_p"] % c["house"]), "".join('<li><img src="%sassets/spirits/%s.webp" alt="" width="96" height="96" loading="lazy"><span>%s</span></li>' % (
-            up, h["id"], e(h["name"][li])) for h in d["house"] if h["pic"])))
+    out.append('<section class="cls" id="pages"><h2>%s</h2><p>%s</p><div class="sp-grid">%s</div></section>' % (
+        e(k["pages_h"]), e(k["pages_p"]), "".join(plain_card(h, k["pages_at"] % h["isle"][li]) for h in d["pages"])))
+    out.append('<section class="cls" id="house"><h2>%s</h2><p>%s</p><p>%s</p><div class="sp-grid">%s</div></section>' % (
+        e(k["house_h"]), e(k["house_p"] % c["house"]), e(k["house_119"]), "".join(plain_card(h, evo_line(h["evo"]) if h["evo"] else "") for h in d["house"])))
     out.append("""<script>
 (function(){var g=document.querySelector('.sp-grid'),cards=[].slice.call(g.querySelectorAll('.sp')),c=document.querySelector('.filters .count'),isle='all',el='all';
 function show(){var n=0;cards.forEach(function(a){var ok=(isle==='all'||(' '+a.dataset.isle+' ').indexOf(' '+isle+' ')>=0)&&(el==='all'||(' '+a.dataset.el+' ').indexOf(' '+el+' ')>=0);a.hidden=!ok;if(ok)n++;});c.textContent=c.dataset.tpl.replace('%s',n);}

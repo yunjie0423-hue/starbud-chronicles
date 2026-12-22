@@ -33,6 +33,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -120,6 +148,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "烈焰翼",
+      "Blaze Wing"
+     ],
+     "mp": 9,
+     "line": {
+      "en": "All foes, fire magic, power 85",
+      "ja": "敵全体火属性魔法、威力 85",
+      "ko": "적 전체 불 속성 마법, 위력 85",
+      "zh_TW": "全體敵人火屬性魔法，威力 85"
+     }
+    }
+   ],
    "from": [
     "炎炎龍",
     "Emberling"
@@ -167,6 +236,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "烈焰翼",
+      "Blaze Wing"
+     ],
+     "mp": 9,
+     "line": {
+      "en": "All foes, fire magic, power 85",
+      "ja": "敵全体火属性魔法、威力 85",
+      "ko": "적 전체 불 속성 마법, 위력 85",
+      "zh_TW": "全體敵人火屬性魔法，威力 85"
+     }
+    }
+   ],
    "from": [
     "赤翼龍",
     "Crimsonwing"
@@ -206,6 +316,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -279,6 +417,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "潮汐",
+      "Tidal Wave"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 90",
+      "ja": "敵全体水属性魔法、威力 90",
+      "ko": "적 전체 물 속성 마법, 위력 90",
+      "zh_TW": "全體敵人水屬性魔法，威力 90"
+     }
+    }
+   ],
    "from": [
     "泡泡龜",
     "Bubbleturt"
@@ -326,6 +505,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "潮汐",
+      "Tidal Wave"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 90",
+      "ja": "敵全体水属性魔法、威力 90",
+      "ko": "적 전체 물 속성 마법, 위력 90",
+      "zh_TW": "全體敵人水屬性魔法，威力 90"
+     }
+    }
+   ],
    "from": [
     "潮甲龜",
     "Tideshell"
@@ -365,6 +585,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -452,6 +700,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "芽芽鹿",
     "Sproutfawn"
@@ -491,6 +780,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "青葉鹿",
     "Leafdeer"
@@ -530,6 +860,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -600,6 +958,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    }
+   ],
    "from": [
     "草團獸",
     "Tuftling"
@@ -630,6 +1029,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    }
+   ],
    "from": [
     "絨葉獸",
     "Fuzzleaf"
@@ -669,6 +1109,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "孢子",
+      "Spore"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe: 70% chance: Poison 3 rounds",
+      "ja": "単体：70%の確率で毒 3ターン",
+      "ko": "단일: 70% 확률로 중독 3턴",
+      "zh_TW": "單體：70% 機率中毒 3 回合"
+     }
+    },
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -739,6 +1207,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "孢子",
+      "Spore"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe: 70% chance: Poison 3 rounds",
+      "ja": "単体：70%の確率で毒 3ターン",
+      "ko": "단일: 70% 확률로 중독 3턴",
+      "zh_TW": "單體：70% 機率中毒 3 回合"
+     }
+    },
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "菇菇仔",
     "Shroomlet"
@@ -786,6 +1295,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "孢子",
+      "Spore"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe: 70% chance: Poison 3 rounds",
+      "ja": "単体：70%の確率で毒 3ターン",
+      "ko": "단일: 70% 확률로 중독 3턴",
+      "zh_TW": "單體：70% 機率中毒 3 回合"
+     }
+    },
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "花傘菇",
     "Parasolcap"
@@ -842,6 +1392,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "蜂針",
+      "Sting"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Poison 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で毒 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 중독 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率中毒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -912,6 +1490,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "蜂針",
+      "Sting"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Poison 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で毒 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 중독 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率中毒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    }
+   ],
    "from": [
     "蜜蜜蜂",
     "Honeybuzz"
@@ -959,6 +1578,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "蜂針",
+      "Sting"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Poison 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で毒 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 중독 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率中毒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    }
+   ],
    "from": [
     "金翼蜂",
     "Goldwing Bee"
@@ -998,6 +1658,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -1068,6 +1756,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": [
     "蹦蹦兔",
     "Hophop"
@@ -1115,6 +1844,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": [
     "花耳兔",
     "Petalear"
@@ -1171,6 +1941,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -1241,6 +2039,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    }
+   ],
    "from": [
     "石豆仔",
     "Pebblet"
@@ -1288,6 +2127,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    }
+   ],
    "from": [
     "圓岩獸",
     "Roundrock"
@@ -1327,6 +2207,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -1397,6 +2305,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "小雲雀",
     "Cloudlark"
@@ -1427,6 +2376,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "風羽雀",
     "Windfeather"
@@ -1466,6 +2456,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "spring"
@@ -1522,6 +2540,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "露滴靈",
     "Dewdrop"
@@ -1552,6 +2611,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "水紋靈",
     "Ripple"
@@ -1608,6 +2708,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -1664,6 +2792,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": [
     "火球仔",
     "Sparkball"
@@ -1711,6 +2880,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": [
     "焰尾蜥",
     "Flametail"
@@ -1767,6 +2977,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "揚沙",
+      "Sand Throw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe: 65% chance: Armor Break (defense down) 3 rounds",
+      "ja": "単体：65%の確率で鎧砕き（防御ダウン） 3ターン",
+      "ko": "단일: 65% 확률로 갑옷 부수기(방어 감소) 3턴",
+      "zh_TW": "單體：65% 機率破甲（防禦降低） 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -1823,6 +3061,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "揚沙",
+      "Sand Throw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe: 65% chance: Armor Break (defense down) 3 rounds",
+      "ja": "単体：65%の確率で鎧砕き（防御ダウン） 3ターン",
+      "ko": "단일: 65% 확률로 갑옷 부수기(방어 감소) 3턴",
+      "zh_TW": "單體：65% 機率破甲（防禦降低） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "齒輪旋擊",
+      "Gear Spin"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, earth physical, power 140",
+      "ja": "単体土属性物理、威力 140",
+      "ko": "단일 땅 속성 물리, 위력 140",
+      "zh_TW": "單體土屬性物理，威力 140"
+     }
+    }
+   ],
    "from": [
     "沙沙蠍",
     "Sandscuttle"
@@ -1870,6 +3149,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "揚沙",
+      "Sand Throw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe: 65% chance: Armor Break (defense down) 3 rounds",
+      "ja": "単体：65%の確率で鎧砕き（防御ダウン） 3ターン",
+      "ko": "단일: 65% 확률로 갑옷 부수기(방어 감소) 3턴",
+      "zh_TW": "單體：65% 機率破甲（防禦降低） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "齒輪旋擊",
+      "Gear Spin"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, earth physical, power 140",
+      "ja": "単体土属性物理、威力 140",
+      "ko": "단일 땅 속성 물리, 위력 140",
+      "zh_TW": "單體土屬性物理，威力 140"
+     }
+    }
+   ],
    "from": [
     "銅鉗蠍",
     "Brasspincer"
@@ -1926,6 +3246,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -1982,6 +3330,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "椰椰獸",
     "Cocopup"
@@ -2029,6 +3418,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "綠洲獸",
     "Oasis Beast"
@@ -2085,6 +3515,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -2141,6 +3599,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    }
+   ],
    "from": [
     "赤喙鳥",
     "Redbeak"
@@ -2188,6 +3687,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    }
+   ],
    "from": [
     "炎羽鳥",
     "Flamefeather"
@@ -2244,6 +3784,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -2300,6 +3868,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "小鯨球",
     "Whalepuff"
@@ -2347,6 +3956,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "浪花鯨",
     "Sprayfin"
@@ -2417,6 +4067,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -2473,6 +4151,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "珊瑚仔",
     "Coralbud"
@@ -2520,6 +4239,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "珊枝靈",
     "Coralbranch"
@@ -2576,6 +4336,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -2632,6 +4420,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "砂丸犀",
     "Sandball Rhino"
@@ -2679,6 +4508,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "岩角犀",
     "Rockhorn"
@@ -2735,6 +4605,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -2791,6 +4689,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": [
     "燈芯靈",
     "Wickling"
@@ -2838,6 +4777,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": [
     "金焰靈",
     "Goldflame"
@@ -2894,6 +4874,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn"
@@ -2950,6 +4958,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "楓葉鼠",
     "Maplemouse"
@@ -2997,6 +5046,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "赤尾松鼠",
     "Redtail Squirrel"
@@ -3053,6 +5143,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn"
@@ -3109,6 +5227,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "栗栗怪",
     "Chestnip"
@@ -3156,6 +5315,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "刺球獸",
     "Spikeball"
@@ -3195,6 +5395,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -3243,6 +5471,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "地鳴",
+      "Quake"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, earth physical, power 90",
+      "ja": "敵全体土属性物理、威力 90",
+      "ko": "적 전체 땅 속성 물리, 위력 90",
+      "zh_TW": "全體敵人土屬性物理，威力 90"
+     }
+    }
+   ],
    "from": [
     "齒輪仔",
     "Cogling"
@@ -3290,6 +5559,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "地鳴",
+      "Quake"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, earth physical, power 90",
+      "ja": "敵全体土属性物理、威力 90",
+      "ko": "적 전체 땅 속성 물리, 위력 90",
+      "zh_TW": "全體敵人土屬性物理，威力 90"
+     }
+    }
+   ],
    "from": [
     "銅輪獸",
     "Brasswheel"
@@ -3346,6 +5656,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -3394,6 +5732,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "星雨",
+      "Star Rain"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, light magic, power 90",
+      "ja": "敵全体光属性魔法、威力 90",
+      "ko": "적 전체 빛 속성 마법, 위력 90",
+      "zh_TW": "全體敵人光屬性魔法，威力 90"
+     }
+    }
+   ],
    "from": [
     "發條鳥",
     "Windup Bird"
@@ -3424,6 +5803,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "星雨",
+      "Star Rain"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, light magic, power 90",
+      "ja": "敵全体光属性魔法、威力 90",
+      "ko": "적 전체 빛 속성 마법, 위력 90",
+      "zh_TW": "全體敵人光屬性魔法，威力 90"
+     }
+    }
+   ],
    "from": [
     "銅羽鳥",
     "Copperfeather"
@@ -3480,6 +5900,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "低語",
+      "Whisper"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 60% chance: Silence 2 rounds",
+      "ja": "単体：60%の確率で沈黙 2ターン",
+      "ko": "단일: 60% 확률로 침묵 2턴",
+      "zh_TW": "單體：60% 機率沉默 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn"
@@ -3536,6 +5984,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "低語",
+      "Whisper"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 60% chance: Silence 2 rounds",
+      "ja": "単体：60%の確率で沈黙 2ターン",
+      "ko": "단일: 60% 확률로 침묵 2턴",
+      "zh_TW": "單體：60% 機率沉默 2 回合"
+     }
+    },
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    }
+   ],
    "from": [
     "幽幽燈",
     "Glimmerlamp"
@@ -3583,6 +6072,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "低語",
+      "Whisper"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 60% chance: Silence 2 rounds",
+      "ja": "単体：60%の確率で沈黙 2ターン",
+      "ko": "단일: 60% 확률로 침묵 2턴",
+      "zh_TW": "單體：60% 機率沉默 2 回合"
+     }
+    },
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    }
+   ],
    "from": [
     "燭影靈",
     "Candleshade"
@@ -3653,6 +6183,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn"
@@ -3709,6 +6267,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "稻草仔",
     "Strawkin"
@@ -3756,6 +6355,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "麥穗靈",
     "Wheatear"
@@ -3812,6 +6452,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn"
@@ -3868,6 +6536,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    }
+   ],
    "from": [
     "琥珀貓",
     "Amber Cat"
@@ -3915,6 +6624,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    }
+   ],
    "from": [
     "琥珀豹",
     "Amber Leopard"
@@ -3971,6 +6721,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    },
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn"
@@ -4027,6 +6805,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    },
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "夜幕",
+      "Night Veil"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, dark magic, power 88",
+      "ja": "敵全体闇属性魔法、威力 88",
+      "ko": "적 전체 어둠 속성 마법, 위력 88",
+      "zh_TW": "全體敵人暗屬性魔法，威力 88"
+     }
+    }
+   ],
    "from": [
     "胡桃鴞",
     "Walnut Owl"
@@ -4074,6 +6893,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    },
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "夜幕",
+      "Night Veil"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, dark magic, power 88",
+      "ja": "敵全体闇属性魔法、威力 88",
+      "ko": "적 전체 어둠 속성 마법, 위력 88",
+      "zh_TW": "全體敵人暗屬性魔法，威力 88"
+     }
+    }
+   ],
    "from": [
     "月羽鴞",
     "Moonfeather Owl"
@@ -4144,6 +7004,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "winter"
@@ -4200,6 +7088,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "雪球熊",
     "Snowball Bear"
@@ -4247,6 +7176,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "雪掌熊",
     "Snowpaw Bear"
@@ -4303,6 +7273,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -4351,6 +7349,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "冰晶兔",
     "Crystal Bunny"
@@ -4398,6 +7437,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "冰耳兔",
     "Frostear"
@@ -4468,6 +7548,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -4516,6 +7624,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "企鵝仔",
     "Pengling"
@@ -4563,6 +7712,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "冰帽企鵝",
     "Icecap Penguin"
@@ -4633,6 +7823,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "winter"
@@ -4689,6 +7907,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "寒息",
+      "Frost Breath"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 85, 12% chance: Freeze 1 rounds",
+      "ja": "敵全体水属性魔法、威力 85、12%の確率でこおり 1ターン",
+      "ko": "적 전체 물 속성 마법, 위력 85, 12% 확률로 빙결 1턴",
+      "zh_TW": "全體敵人水屬性魔法，威力 85，12% 機率冰凍 1 回合"
+     }
+    }
+   ],
    "from": [
     "雪絨狼",
     "Snowfluff Wolf"
@@ -4736,6 +7995,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "寒息",
+      "Frost Breath"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 85, 12% chance: Freeze 1 rounds",
+      "ja": "敵全体水属性魔法、威力 85、12%の確率でこおり 1ターン",
+      "ko": "적 전체 물 속성 마법, 위력 85, 12% 확률로 빙결 1턴",
+      "zh_TW": "全體敵人水屬性魔法，威力 85，12% 機率冰凍 1 回合"
+     }
+    }
+   ],
    "from": [
     "霜牙狼",
     "Frostfang"
@@ -4792,6 +8092,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "月光",
+      "Moonlight"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -4840,6 +8168,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "月光",
+      "Moonlight"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    }
+   ],
    "from": [
     "月月靈",
     "Moonlet"
@@ -4887,6 +8256,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "月光",
+      "Moonlight"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    }
+   ],
    "from": [
     "月影靈",
     "Moonshade"
@@ -4971,6 +8381,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -5019,6 +8457,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "晶石仔",
     "Shardling"
@@ -5066,6 +8545,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    }
+   ],
    "from": [
     "冰晶石獸",
     "Ice Crystal Beast"
@@ -5122,6 +8642,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "winter"
@@ -5178,6 +8726,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    }
+   ],
    "from": [
     "暖暖羊",
     "Cozy Lamb"
@@ -5225,6 +8814,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    }
+   ],
    "from": [
     "赤絨羊",
     "Redwool Sheep"
@@ -5295,6 +8925,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -5343,6 +9001,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "夜幕",
+      "Night Veil"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, dark magic, power 88",
+      "ja": "敵全体闇属性魔法、威力 88",
+      "ko": "적 전체 어둠 속성 마법, 위력 88",
+      "zh_TW": "全體敵人暗屬性魔法，威力 88"
+     }
+    }
+   ],
    "from": [
     "影球",
     "Shadeball"
@@ -5373,6 +9072,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "夜幕",
+      "Night Veil"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, dark magic, power 88",
+      "ja": "敵全体闇属性魔法、威力 88",
+      "ko": "적 전체 어둠 속성 마법, 위력 88",
+      "zh_TW": "全體敵人暗屬性魔法，威力 88"
+     }
+    }
+   ],
    "from": [
     "夜影獸",
     "Nightshade Beast"
@@ -5443,6 +9183,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -5491,6 +9259,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "小星偶",
     "Starlet Doll"
@@ -5521,6 +9330,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "星光偶",
     "Starlight Doll"
@@ -5605,6 +9455,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -5653,6 +9531,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    }
+   ],
    "from": [
     "麒麟仔",
     "Kirin Cub"
@@ -5700,6 +9619,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    }
+   ],
    "from": [
     "星角麒麟",
     "Starhorn Kirin"
@@ -5739,6 +9699,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -5787,6 +9775,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "花冠鹿仔",
     "Crown Fawn"
@@ -5817,6 +9846,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "翠冠靈鹿",
     "Verdant Crown Deer"
@@ -5873,6 +9943,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -5921,6 +10019,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": [
     "赤焰龍仔",
     "Crimson Drakeling"
@@ -5951,6 +10090,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": [
     "赤焰飛龍",
     "Crimson Wyvern"
@@ -6021,6 +10201,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -6069,6 +10277,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    }
+   ],
    "from": [
     "金羽獅仔",
     "Goldfeather Cub"
@@ -6099,6 +10348,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    }
+   ],
    "from": [
     "金羽獅鷹",
     "Goldfeather Hippogriff"
@@ -6169,6 +10459,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -6217,6 +10535,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "冰晶狐仔",
     "Crystal Kit"
@@ -6247,6 +10606,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": [
     "冰晶靈狐",
     "Crystal Spirit Fox"
@@ -6317,6 +10717,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "central",
@@ -6387,6 +10815,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    }
+   ],
    "from": [
     "鈴鐺貓",
     "Bell Kitten"
@@ -6448,6 +10917,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    }
+   ],
    "from": [
     "銅鈴貓",
     "Bronze Bell Cat"
@@ -6518,6 +11028,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "鐵壁",
+      "Iron Wall"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+      "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+      "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+      "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "spring"
@@ -6574,6 +11112,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "鐵壁",
+      "Iron Wall"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+      "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+      "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+      "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    }
+   ],
    "from": [
     "鐵甲蟲",
     "Iron Beetle"
@@ -6621,6 +11200,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "鐵壁",
+      "Iron Wall"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+      "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+      "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+      "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    }
+   ],
    "from": [
     "鋼角蟲",
     "Steelhorn Beetle"
@@ -6677,6 +11297,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer"
@@ -6733,6 +11381,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "刃嵐",
+      "Blade Storm"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, metal physical, power 88",
+      "ja": "敵全体金属性物理、威力 88",
+      "ko": "적 전체 금속 속성 물리, 위력 88",
+      "zh_TW": "全體敵人金屬性物理，威力 88"
+     }
+    }
+   ],
    "from": [
     "銀針蝟",
     "Silver Quill"
@@ -6780,6 +11469,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "刃嵐",
+      "Blade Storm"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, metal physical, power 88",
+      "ja": "敵全体金属性物理、威力 88",
+      "ko": "적 전체 금속 속성 물리, 위력 88",
+      "zh_TW": "全體敵人金屬性物理，威力 88"
+     }
+    }
+   ],
    "from": [
     "鋼刺蝟",
     "Steel Hedgehog"
@@ -6850,6 +11580,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn"
@@ -6906,6 +11664,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "錫兵仔",
     "Tin Soldier"
@@ -6953,6 +11752,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": [
     "銅衛兵",
     "Copper Guard"
@@ -7023,6 +11863,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "磁力",
+      "Magnet"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 70% chance: Slow 3 rounds",
+      "ja": "単体：70%の確率で鈍足 3ターン",
+      "ko": "단일: 70% 확률로 둔화 3턴",
+      "zh_TW": "單體：70% 機率緩速 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "winter"
@@ -7079,6 +11947,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "磁力",
+      "Magnet"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 70% chance: Slow 3 rounds",
+      "ja": "単体：70%の確率で鈍足 3ターン",
+      "ko": "단일: 70% 확률로 둔화 3턴",
+      "zh_TW": "單體：70% 機率緩速 3 回合"
+     }
+    },
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    }
+   ],
    "from": [
     "鎖鏈蛇",
     "Chain Snake"
@@ -7126,6 +12035,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "磁力",
+      "Magnet"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 70% chance: Slow 3 rounds",
+      "ja": "単体：70%の確率で鈍足 3ターン",
+      "ko": "단일: 70% 확률로 둔화 3턴",
+      "zh_TW": "單體：70% 機率緩速 3 回合"
+     }
+    },
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    }
+   ],
    "from": [
     "鋼環蛇",
     "Steel Ring Snake"
@@ -7196,6 +12146,34 @@
     "item": null
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "lost"
@@ -7252,6 +12230,47 @@
     ]
    },
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "刃嵐",
+      "Blade Storm"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, metal physical, power 88",
+      "ja": "敵全体金属性物理、威力 88",
+      "ko": "적 전체 금속 속성 물리, 위력 88",
+      "zh_TW": "全體敵人金屬性物理，威力 88"
+     }
+    }
+   ],
    "from": [
     "鏡鏡靈",
     "Little Mirror"
@@ -7299,6 +12318,47 @@
    "stage": 3,
    "evo": null,
    "prime": null,
+   "skills": [
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "刃嵐",
+      "Blade Storm"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, metal physical, power 88",
+      "ja": "敵全体金属性物理、威力 88",
+      "ko": "적 전체 금속 속성 물리, 위력 88",
+      "zh_TW": "全體敵人金屬性物理，威力 88"
+     }
+    }
+   ],
    "from": [
     "銀鏡靈",
     "Silver Mirror"
@@ -7366,6 +12426,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "鐵壁",
+      "Iron Wall"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+      "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+      "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+      "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+     }
+    },
+    {
+     "name": [
+      "刃嵐",
+      "Blade Storm"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, metal physical, power 88",
+      "ja": "敵全体金属性物理、威力 88",
+      "ko": "적 전체 금속 속성 물리, 위력 88",
+      "zh_TW": "全體敵人金屬性物理，威力 88"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "lost",
@@ -7430,6 +12531,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "銀彈",
+      "Silver Shot"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, metal magic, power 128",
+      "ja": "単体金属性魔法、威力 128",
+      "ko": "단일 금속 속성 마법, 위력 128",
+      "zh_TW": "單體金屬性魔法，威力 128"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn",
@@ -7494,6 +12636,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer",
@@ -7558,6 +12741,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn",
@@ -7622,6 +12846,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "潮汐",
+      "Tidal Wave"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 90",
+      "ja": "敵全体水属性魔法、威力 90",
+      "ko": "적 전체 물 속성 마법, 위력 90",
+      "zh_TW": "全體敵人水屬性魔法，威力 90"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "moon",
@@ -7686,6 +12951,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    },
+    {
+     "name": [
+      "寒息",
+      "Frost Breath"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 85, 12% chance: Freeze 1 rounds",
+      "ja": "敵全体水属性魔法、威力 85、12%の確率でこおり 1ターン",
+      "ko": "적 전체 물 속성 마법, 위력 85, 12% 확률로 빙결 1턴",
+      "zh_TW": "全體敵人水屬性魔法，威力 85，12% 機率冰凍 1 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "moon",
@@ -7750,6 +13056,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "苔盾",
+      "Moss Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn",
@@ -7814,6 +13161,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "蜂針",
+      "Sting"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Poison 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で毒 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 중독 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率中毒 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "moon",
@@ -7878,6 +13266,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "揚沙",
+      "Sand Throw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe: 65% chance: Armor Break (defense down) 3 rounds",
+      "ja": "単体：65%の確率で鎧砕き（防御ダウン） 3ターン",
+      "ko": "단일: 65% 확률로 갑옷 부수기(방어 감소) 3턴",
+      "zh_TW": "單體：65% 機率破甲（防禦降低） 3 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "summer",
@@ -7942,6 +13371,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "地鳴",
+      "Quake"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, earth physical, power 90",
+      "ja": "敵全体土属性物理、威力 90",
+      "ko": "적 전체 땅 속성 물리, 위력 90",
+      "zh_TW": "全體敵人土屬性物理，威力 90"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "sun",
@@ -8006,6 +13476,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "光盾",
+      "Light Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "sun",
@@ -8070,6 +13581,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "星雨",
+      "Star Rain"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, light magic, power 90",
+      "ja": "敵全体光属性魔法、威力 90",
+      "ko": "적 전체 빛 속성 마법, 위력 90",
+      "zh_TW": "全體敵人光屬性魔法，威力 90"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "lost",
@@ -8134,6 +13686,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "autumn",
@@ -8198,6 +13791,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "黑晶爪",
+      "Dark Crystal Claw"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark physical, power 135",
+      "ja": "単体闇属性物理、威力 135",
+      "ko": "단일 어둠 속성 물리, 위력 135",
+      "zh_TW": "單體暗屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "夜幕",
+      "Night Veil"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, dark magic, power 88",
+      "ja": "敵全体闇属性魔法、威力 88",
+      "ko": "적 전체 어둠 속성 마법, 위력 88",
+      "zh_TW": "全體敵人暗屬性魔法，威力 88"
+     }
+    }
+   ],
    "from": null,
    "regions": [
     "lost",
@@ -8262,6 +13896,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "閃光",
+      "Flash"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, light magic, power 115, 15% chance: Stun 1 rounds",
+      "ja": "単体光属性魔法、威力 115、15%の確率でまひ 1ターン",
+      "ko": "단일 빛 속성 마법, 위력 115, 15% 확률로 기절 1턴",
+      "zh_TW": "單體光屬性魔法，威力 115，15% 機率暈眩 1 回合"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "星雨",
+      "Star Rain"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, light magic, power 90",
+      "ja": "敵全体光属性魔法、威力 90",
+      "ko": "적 전체 빛 속성 마법, 위력 90",
+      "zh_TW": "全體敵人光屬性魔法，威力 90"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8298,6 +13973,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8334,6 +14050,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "火花",
+      "Ember"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire magic, power 125",
+      "ja": "単体火属性魔法、威力 125",
+      "ko": "단일 불 속성 마법, 위력 125",
+      "zh_TW": "單體火屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "烈焰翼",
+      "Blaze Wing"
+     ],
+     "mp": 9,
+     "line": {
+      "en": "All foes, fire magic, power 85",
+      "ja": "敵全体火属性魔法、威力 85",
+      "ko": "적 전체 불 속성 마법, 위력 85",
+      "zh_TW": "全體敵人火屬性魔法，威力 85"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8370,6 +14127,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "地鳴",
+      "Quake"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, earth physical, power 90",
+      "ja": "敵全体土属性物理、威力 90",
+      "ko": "적 전체 땅 속성 물리, 위력 90",
+      "zh_TW": "全體敵人土屬性物理，威力 90"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8406,6 +14204,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "寒息",
+      "Frost Breath"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 85, 12% chance: Freeze 1 rounds",
+      "ja": "敵全体水属性魔法、威力 85、12%の確率でこおり 1ターン",
+      "ko": "적 전체 물 속성 마법, 위력 85, 12% 확률로 빙결 1턴",
+      "zh_TW": "全體敵人水屬性魔法，威力 85，12% 機率冰凍 1 回合"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8442,6 +14281,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "鐵壁",
+      "Iron Wall"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+      "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+      "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+      "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+     }
+    },
+    {
+     "name": [
+      "刃嵐",
+      "Blade Storm"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, metal physical, power 88",
+      "ja": "敵全体金属性物理、威力 88",
+      "ko": "적 전체 금속 속성 물리, 위력 88",
+      "zh_TW": "全體敵人金屬性物理，威力 88"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8478,6 +14358,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "翼斬",
+      "Wing Slash"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, light physical, power 135",
+      "ja": "単体光属性物理、威力 135",
+      "ko": "단일 빛 속성 물리, 위력 135",
+      "zh_TW": "單體光屬性物理，威力 135"
+     }
+    },
+    {
+     "name": [
+      "烈焰翼",
+      "Blaze Wing"
+     ],
+     "mp": 9,
+     "line": {
+      "en": "All foes, fire magic, power 85",
+      "ja": "敵全体火属性魔法、威力 85",
+      "ko": "적 전체 불 속성 마법, 위력 85",
+      "zh_TW": "全體敵人火屬性魔法，威力 85"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8514,6 +14435,47 @@
     ],
     "lv": 60
    },
+   "skills": [
+    {
+     "name": [
+      "夜幕",
+      "Night Veil"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, dark magic, power 88",
+      "ja": "敵全体闇属性魔法、威力 88",
+      "ko": "적 전체 어둠 속성 마법, 위력 88",
+      "zh_TW": "全體敵人暗屬性魔法，威力 88"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    },
+    {
+     "name": [
+      "影球",
+      "Shadow Ball"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, dark magic, power 130",
+      "ja": "単体闇属性魔法、威力 130",
+      "ko": "단일 어둠 속성 마법, 위력 130",
+      "zh_TW": "單體暗屬性魔法，威力 130"
+     }
+    }
+   ],
    "from": null,
    "regions": [],
    "places": [],
@@ -8538,7 +14500,48 @@
     "火",
     "Fire"
    ],
+   "el": "fire",
    "stage": 1,
+   "role": "atk",
+   "ride": false,
+   "evo": {
+    "to": [
+     "橘麻糬",
+     "Tangerine Mochi"
+    ],
+    "to_id": "fam64_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8551,7 +14554,64 @@
     "火",
     "Fire"
    ],
+   "el": "fire",
    "stage": 2,
+   "role": "atk",
+   "ride": false,
+   "evo": {
+    "to": [
+     "橘大福",
+     "Tangerine Daifuku"
+    ],
+    "to_id": "fam64_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8564,7 +14624,65 @@
     "火",
     "Fire"
    ],
+   "el": "fire",
    "stage": 3,
+   "role": "atk",
+   "ride": true,
+   "evo": null,
+   "skills": [
+    {
+     "name": [
+      "火焰咬",
+      "Flame Bite"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+      "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+      "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+      "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+     }
+    },
+    {
+     "name": [
+      "鋼爪",
+      "Steel Claw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+      "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+      "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+      "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "熔岩噴發",
+      "Lava Burst"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+      "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+      "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+      "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8577,7 +14695,48 @@
     "土",
     "Earth"
    ],
+   "el": "earth",
    "stage": 1,
+   "role": "tank",
+   "ride": false,
+   "evo": {
+    "to": [
+     "法鬥墩",
+     "Frenchie Block"
+    ],
+    "to_id": "fam65_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8590,7 +14749,64 @@
     "土",
     "Earth"
    ],
+   "el": "earth",
    "stage": 2,
+   "role": "tank",
+   "ride": false,
+   "evo": {
+    "to": [
+     "法鬥饅頭",
+     "Frenchie Bun"
+    ],
+    "to_id": "fam65_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "鐵壁",
+      "Iron Wall"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+      "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+      "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+      "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8603,7 +14819,65 @@
     "土",
     "Earth"
    ],
+   "el": "earth",
    "stage": 3,
+   "role": "tank",
+   "ride": true,
+   "evo": null,
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "鐵壁",
+      "Iron Wall"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+      "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+      "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+      "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+     }
+    },
+    {
+     "name": [
+      "地鳴",
+      "Quake"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, earth physical, power 90",
+      "ja": "敵全体土属性物理、威力 90",
+      "ko": "적 전체 땅 속성 물리, 위력 90",
+      "zh_TW": "全體敵人土屬性物理，威力 90"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8616,7 +14890,48 @@
     "木",
     "Wood"
    ],
+   "el": "wood",
    "stage": 1,
+   "role": "spd",
+   "ride": false,
+   "evo": {
+    "to": [
+     "柴吐司",
+     "Shiba Toast"
+    ],
+    "to_id": "fam66_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8629,7 +14944,64 @@
     "木",
     "Wood"
    ],
+   "el": "wood",
    "stage": 2,
+   "role": "spd",
+   "ride": false,
+   "evo": {
+    "to": [
+     "柴大福",
+     "Shiba Daifuku"
+    ],
+    "to_id": "fam66_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8642,7 +15014,65 @@
     "木",
     "Wood"
    ],
+   "el": "wood",
    "stage": 3,
+   "role": "spd",
+   "ride": true,
+   "evo": null,
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    },
+    {
+     "name": [
+      "藤鞭",
+      "Vine Whip"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+      "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+      "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+     }
+    },
+    {
+     "name": [
+      "猛撞",
+      "Body Slam"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 130",
+      "ja": "単体物理、威力 130",
+      "ko": "단일 물리, 위력 130",
+      "zh_TW": "單體物理，威力 130"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8655,7 +15085,48 @@
     "光",
     "Light"
    ],
+   "el": "light",
    "stage": 1,
+   "role": "support",
+   "ride": false,
+   "evo": {
+    "to": [
+     "博美雲",
+     "Pom Cloud"
+    ],
+    "to_id": "fam67_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8668,7 +15139,64 @@
     "光",
     "Light"
    ],
+   "el": "light",
    "stage": 2,
+   "role": "support",
+   "ride": false,
+   "evo": {
+    "to": [
+     "博美太陽",
+     "Pom Sun"
+    ],
+    "to_id": "fam67_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "光盾",
+      "Light Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8681,7 +15209,65 @@
     "光",
     "Light"
    ],
+   "el": "light",
    "stage": 3,
+   "role": "support",
+   "ride": true,
+   "evo": null,
+   "skills": [
+    {
+     "name": [
+      "旋風",
+      "Gust"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, light magic, power 125",
+      "ja": "単体光属性魔法、威力 125",
+      "ko": "단일 빛 속성 마법, 위력 125",
+      "zh_TW": "單體光屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    },
+    {
+     "name": [
+      "光盾",
+      "Light Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "星雨",
+      "Star Rain"
+     ],
+     "mp": 11,
+     "line": {
+      "en": "All foes, light magic, power 90",
+      "ja": "敵全体光属性魔法、威力 90",
+      "ko": "적 전체 빛 속성 마법, 위력 90",
+      "zh_TW": "全體敵人光屬性魔法，威力 90"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8694,7 +15280,48 @@
     "水",
     "Water"
    ],
+   "el": "water",
    "stage": 1,
+   "role": "heal",
+   "ride": false,
+   "evo": {
+    "to": [
+     "捲捲雲",
+     "Curly Cloud"
+    ],
+    "to_id": "fam68_b",
+    "lv": 25,
+    "bond": 200,
+    "item": null
+   },
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8707,7 +15334,64 @@
     "水",
     "Water"
    ],
+   "el": "water",
    "stage": 2,
+   "role": "heal",
+   "ride": false,
+   "evo": {
+    "to": [
+     "捲捲泡芙",
+     "Curly Cream Puff"
+    ],
+    "to_id": "fam68_c",
+    "lv": 55,
+    "bond": 500,
+    "item": [
+     "進化結晶",
+     "Evolution Crystal"
+    ]
+   },
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    }
+   ],
    "pic": true
   },
   {
@@ -8720,7 +15404,303 @@
     "水",
     "Water"
    ],
+   "el": "water",
    "stage": 3,
+   "role": "heal",
+   "ride": true,
+   "evo": null,
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "縮殼",
+      "Withdraw"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "Self: Shield 2 rounds",
+      "ja": "自分：シールド 2ターン",
+      "ko": "자신: 보호막 2턴",
+      "zh_TW": "自己：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "潮汐",
+      "Tidal Wave"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 90",
+      "ja": "敵全体水属性魔法、威力 90",
+      "ko": "적 전체 물 속성 마법, 위력 90",
+      "zh_TW": "全體敵人水屬性魔法，威力 90"
+     }
+    }
+   ],
+   "pic": true
+  }
+ ],
+ "pages": [
+  {
+   "id": "fam81_a",
+   "name": [
+    "花箋栗鼠",
+    "Pressed-Petal Squirrel"
+   ],
+   "element": [
+    "木",
+    "Wood"
+   ],
+   "el": "wood",
+   "role": "support",
+   "isle": [
+    "春島",
+    "Spring Isle"
+   ],
+   "skills": [
+    {
+     "name": [
+      "葉刃",
+      "Leaf Blade"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, wood physical, power 125",
+      "ja": "単体木属性物理、威力 125",
+      "ko": "단일 나무 속성 물리, 위력 125",
+      "zh_TW": "單體木屬性物理，威力 125"
+     }
+    },
+    {
+     "name": [
+      "朝露",
+      "Morning Dew"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: restores HP",
+      "ja": "味方1人のHPを回復",
+      "ko": "아군 1명 HP 회복",
+      "zh_TW": "一名隊友回復 HP"
+     }
+    },
+    {
+     "name": [
+      "打氣",
+      "Cheer"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One ally: Regen (heals each round) 3 rounds",
+      "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+      "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+      "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+     }
+    }
+   ],
+   "pic": true
+  },
+  {
+   "id": "fam82_a",
+   "name": [
+    "墨浪紙蛙",
+    "Ink-Wave Paper Frog"
+   ],
+   "element": [
+    "水",
+    "Water"
+   ],
+   "el": "water",
+   "role": "matk",
+   "isle": [
+    "夏島",
+    "Summer Isle"
+   ],
+   "skills": [
+    {
+     "name": [
+      "泡泡",
+      "Bubble"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, water magic, power 125",
+      "ja": "単体水属性魔法、威力 125",
+      "ko": "단일 물 속성 마법, 위력 125",
+      "zh_TW": "單體水屬性魔法，威力 125"
+     }
+    },
+    {
+     "name": [
+      "潮汐",
+      "Tidal Wave"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, water magic, power 90",
+      "ja": "敵全体水属性魔法、威力 90",
+      "ko": "적 전체 물 속성 마법, 위력 90",
+      "zh_TW": "全體敵人水屬性魔法，威力 90"
+     }
+    },
+    {
+     "name": [
+      "跳踢",
+      "Hop Kick"
+     ],
+     "mp": 4,
+     "line": {
+      "en": "One foe, physical, power 120",
+      "ja": "単体物理、威力 120",
+      "ko": "단일 물리, 위력 120",
+      "zh_TW": "單體物理，威力 120"
+     }
+    }
+   ],
+   "pic": true
+  },
+  {
+   "id": "fam83_a",
+   "name": [
+    "楓籤書梟",
+    "Maple-Bookmark Owl"
+   ],
+   "element": [
+    "土",
+    "Earth"
+   ],
+   "el": "earth",
+   "role": "control",
+   "isle": [
+    "秋島",
+    "Autumn Isle"
+   ],
+   "skills": [
+    {
+     "name": [
+      "落石",
+      "Rock Drop"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, earth physical, power 130",
+      "ja": "単体土属性物理、威力 130",
+      "ko": "단일 땅 속성 물리, 위력 130",
+      "zh_TW": "單體土屬性物理，威力 130"
+     }
+    },
+    {
+     "name": [
+      "搖籃曲",
+      "Lullaby"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe: 55% chance: Sleep 2 rounds",
+      "ja": "単体：55%の確率でねむり 2ターン",
+      "ko": "단일: 55% 확률로 수면 2턴",
+      "zh_TW": "單體：55% 機率睡眠 2 回合"
+     }
+    },
+    {
+     "name": [
+      "地鳴",
+      "Quake"
+     ],
+     "mp": 10,
+     "line": {
+      "en": "All foes, earth physical, power 90",
+      "ja": "敵全体土属性物理、威力 90",
+      "ko": "적 전체 땅 속성 물리, 위력 90",
+      "zh_TW": "全體敵人土屬性物理，威力 90"
+     }
+    }
+   ],
+   "pic": true
+  },
+  {
+   "id": "fam84_a",
+   "name": [
+    "雪頁企鵝",
+    "Snow-Page Penguin"
+   ],
+   "element": [
+    "光",
+    "Light"
+   ],
+   "el": "light",
+   "role": "tank",
+   "isle": [
+    "冬島",
+    "Winter Isle"
+   ],
+   "skills": [
+    {
+     "name": [
+      "閃光",
+      "Flash"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One foe, light magic, power 115, 15% chance: Stun 1 rounds",
+      "ja": "単体光属性魔法、威力 115、15%の確率でまひ 1ターン",
+      "ko": "단일 빛 속성 마법, 위력 115, 15% 확률로 기절 1턴",
+      "zh_TW": "單體光屬性魔法，威力 115，15% 機率暈眩 1 回合"
+     }
+    },
+    {
+     "name": [
+      "光盾",
+      "Light Guard"
+     ],
+     "mp": 6,
+     "line": {
+      "en": "One ally: Shield 2 rounds",
+      "ja": "味方1人：シールド 2ターン",
+      "ko": "아군 1명: 보호막 2턴",
+      "zh_TW": "一名隊友：護盾 2 回合"
+     }
+    },
+    {
+     "name": [
+      "冰刺",
+      "Ice Shard"
+     ],
+     "mp": 5,
+     "line": {
+      "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+      "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+      "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+      "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+     }
+    }
+   ],
    "pic": true
   }
  ]

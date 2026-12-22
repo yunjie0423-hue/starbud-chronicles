@@ -1,0 +1,236 @@
+{
+ "p_blade_storm": {
+  "en": "All foes, metal physical, power 88",
+  "ja": "敵全体金属性物理、威力 88",
+  "ko": "적 전체 금속 속성 물리, 위력 88",
+  "zh_TW": "全體敵人金屬性物理，威力 88"
+ },
+ "p_body_slam": {
+  "en": "One foe, physical, power 130",
+  "ja": "単体物理、威力 130",
+  "ko": "단일 물리, 위력 130",
+  "zh_TW": "單體物理，威力 130"
+ },
+ "p_bubble": {
+  "en": "One foe, water magic, power 125",
+  "ja": "単体水属性魔法、威力 125",
+  "ko": "단일 물 속성 마법, 위력 125",
+  "zh_TW": "單體水屬性魔法，威力 125"
+ },
+ "p_cheer": {
+  "en": "One ally: Regen (heals each round) 3 rounds",
+  "ja": "味方1人：リジェネ（毎ターン回復） 3ターン",
+  "ko": "아군 1명: 재생(매 턴 회복) 3턴",
+  "zh_TW": "一名隊友：再生（每回合回血） 3 回合"
+ },
+ "p_curse": {
+  "en": "One foe: 60% chance: Silence 2 rounds",
+  "ja": "単体：60%の確率で沈黙 2ターン",
+  "ko": "단일: 60% 확률로 침묵 2턴",
+  "zh_TW": "單體：60% 機率沉默 2 回合"
+ },
+ "p_dark_claw": {
+  "en": "One foe, dark physical, power 135",
+  "ja": "単体闇属性物理、威力 135",
+  "ko": "단일 어둠 속성 물리, 위력 135",
+  "zh_TW": "單體暗屬性物理，威力 135"
+ },
+ "p_dew_heal": {
+  "en": "One ally: restores HP",
+  "ja": "味方1人のHPを回復",
+  "ko": "아군 1명 HP 회복",
+  "zh_TW": "一名隊友回復 HP"
+ },
+ "p_ember": {
+  "en": "One foe, fire magic, power 125",
+  "ja": "単体火属性魔法、威力 125",
+  "ko": "단일 불 속성 마법, 위력 125",
+  "zh_TW": "單體火屬性魔法，威力 125"
+ },
+ "p_fire_bite": {
+  "en": "One foe, fire physical, power 130, 20% chance: Burn 2 rounds",
+  "ja": "単体火属性物理、威力 130、20%の確率でやけど 2ターン",
+  "ko": "단일 불 속성 물리, 위력 130, 20% 확률로 화상 2턴",
+  "zh_TW": "單體火屬性物理，威力 130，20% 機率燃燒 2 回合"
+ },
+ "p_flame_wing": {
+  "en": "All foes, fire magic, power 85",
+  "ja": "敵全体火属性魔法、威力 85",
+  "ko": "적 전체 불 속성 마법, 위력 85",
+  "zh_TW": "全體敵人火屬性魔法，威力 85"
+ },
+ "p_flash": {
+  "en": "One foe, light magic, power 115, 15% chance: Stun 1 rounds",
+  "ja": "単体光属性魔法、威力 115、15%の確率でまひ 1ターン",
+  "ko": "단일 빛 속성 마법, 위력 115, 15% 확률로 기절 1턴",
+  "zh_TW": "單體光屬性魔法，威力 115，15% 機率暈眩 1 回合"
+ },
+ "p_frost_breath": {
+  "en": "All foes, water magic, power 85, 12% chance: Freeze 1 rounds",
+  "ja": "敵全体水属性魔法、威力 85、12%の確率でこおり 1ターン",
+  "ko": "적 전체 물 속성 마법, 위력 85, 12% 확률로 빙결 1턴",
+  "zh_TW": "全體敵人水屬性魔法，威力 85，12% 機率冰凍 1 回合"
+ },
+ "p_gear_spin": {
+  "en": "One foe, earth physical, power 140",
+  "ja": "単体土属性物理、威力 140",
+  "ko": "단일 땅 속성 물리, 위력 140",
+  "zh_TW": "單體土屬性物理，威力 140"
+ },
+ "p_gust": {
+  "en": "One foe, light magic, power 125",
+  "ja": "単体光属性魔法、威力 125",
+  "ko": "단일 빛 속성 마법, 위력 125",
+  "zh_TW": "單體光屬性魔法，威力 125"
+ },
+ "p_holy_guard": {
+  "en": "One ally: Shield 2 rounds",
+  "ja": "味方1人：シールド 2ターン",
+  "ko": "아군 1명: 보호막 2턴",
+  "zh_TW": "一名隊友：護盾 2 回合"
+ },
+ "p_hop_kick": {
+  "en": "One foe, physical, power 120",
+  "ja": "単体物理、威力 120",
+  "ko": "단일 물리, 위력 120",
+  "zh_TW": "單體物理，威力 120"
+ },
+ "p_ice_shard": {
+  "en": "One foe, water physical, power 120, 30% chance: Slow 2 rounds",
+  "ja": "単体水属性物理、威力 120、30%の確率で鈍足 2ターン",
+  "ko": "단일 물 속성 물리, 위력 120, 30% 확률로 둔화 2턴",
+  "zh_TW": "單體水屬性物理，威力 120，30% 機率緩速 2 回合"
+ },
+ "p_iron_wall": {
+  "en": "Self: Shield 2 rounds, Defense up 3 rounds",
+  "ja": "自分：シールド 2ターン、防御アップ 3ターン",
+  "ko": "자신: 보호막 2턴, 방어 상승 3턴",
+  "zh_TW": "自己：護盾 2 回合，防禦提升 3 回合"
+ },
+ "p_lava": {
+  "en": "All foes, fire magic, power 92, 20% chance: Burn 2 rounds",
+  "ja": "敵全体火属性魔法、威力 92、20%の確率でやけど 2ターン",
+  "ko": "적 전체 불 속성 마법, 위력 92, 20% 확률로 화상 2턴",
+  "zh_TW": "全體敵人火屬性魔法，威力 92，20% 機率燃燒 2 回合"
+ },
+ "p_leaf": {
+  "en": "One foe, wood physical, power 125",
+  "ja": "単体木属性物理、威力 125",
+  "ko": "단일 나무 속성 물리, 위력 125",
+  "zh_TW": "單體木屬性物理，威力 125"
+ },
+ "p_lullaby": {
+  "en": "One foe: 55% chance: Sleep 2 rounds",
+  "ja": "単体：55%の確率でねむり 2ターン",
+  "ko": "단일: 55% 확률로 수면 2턴",
+  "zh_TW": "單體：55% 機率睡眠 2 回合"
+ },
+ "p_magnet": {
+  "en": "One foe: 70% chance: Slow 3 rounds",
+  "ja": "単体：70%の確率で鈍足 3ターン",
+  "ko": "단일: 70% 확률로 둔화 3턴",
+  "zh_TW": "單體：70% 機率緩速 3 回合"
+ },
+ "p_metal_shot": {
+  "en": "One foe, metal magic, power 128",
+  "ja": "単体金属性魔法、威力 128",
+  "ko": "단일 금속 속성 마법, 위력 128",
+  "zh_TW": "單體金屬性魔法，威力 128"
+ },
+ "p_moon_heal": {
+  "en": "One ally: restores HP",
+  "ja": "味方1人のHPを回復",
+  "ko": "아군 1명 HP 회복",
+  "zh_TW": "一名隊友回復 HP"
+ },
+ "p_moss_guard": {
+  "en": "One ally: Shield 2 rounds",
+  "ja": "味方1人：シールド 2ターン",
+  "ko": "아군 1명: 보호막 2턴",
+  "zh_TW": "一名隊友：護盾 2 回合"
+ },
+ "p_night_veil": {
+  "en": "All foes, dark magic, power 88",
+  "ja": "敵全体闇属性魔法、威力 88",
+  "ko": "적 전체 어둠 속성 마법, 위력 88",
+  "zh_TW": "全體敵人暗屬性魔法，威力 88"
+ },
+ "p_quake": {
+  "en": "All foes, earth physical, power 90",
+  "ja": "敵全体土属性物理、威力 90",
+  "ko": "적 전체 땅 속성 물리, 위력 90",
+  "zh_TW": "全體敵人土屬性物理，威力 90"
+ },
+ "p_rock": {
+  "en": "One foe, earth physical, power 130",
+  "ja": "単体土属性物理、威力 130",
+  "ko": "단일 땅 속성 물리, 위력 130",
+  "zh_TW": "單體土屬性物理，威力 130"
+ },
+ "p_sand": {
+  "en": "One foe: 65% chance: Armor Break (defense down) 3 rounds",
+  "ja": "単体：65%の確率で鎧砕き（防御ダウン） 3ターン",
+  "ko": "단일: 65% 확률로 갑옷 부수기(방어 감소) 3턴",
+  "zh_TW": "單體：65% 機率破甲（防禦降低） 3 回合"
+ },
+ "p_shadow_ball": {
+  "en": "One foe, dark magic, power 130",
+  "ja": "単体闇属性魔法、威力 130",
+  "ko": "단일 어둠 속성 마법, 위력 130",
+  "zh_TW": "單體暗屬性魔法，威力 130"
+ },
+ "p_shell": {
+  "en": "Self: Shield 2 rounds",
+  "ja": "自分：シールド 2ターン",
+  "ko": "자신: 보호막 2턴",
+  "zh_TW": "自己：護盾 2 回合"
+ },
+ "p_spore": {
+  "en": "One foe: 70% chance: Poison 3 rounds",
+  "ja": "単体：70%の確率で毒 3ターン",
+  "ko": "단일: 70% 확률로 중독 3턴",
+  "zh_TW": "單體：70% 機率中毒 3 回合"
+ },
+ "p_star_rain": {
+  "en": "All foes, light magic, power 90",
+  "ja": "敵全体光属性魔法、威力 90",
+  "ko": "적 전체 빛 속성 마법, 위력 90",
+  "zh_TW": "全體敵人光屬性魔法，威力 90"
+ },
+ "p_steel_claw": {
+  "en": "One foe, metal physical, power 130, 20% chance: Armor Break (defense down) 2 rounds",
+  "ja": "単体金属性物理、威力 130、20%の確率で鎧砕き（防御ダウン） 2ターン",
+  "ko": "단일 금속 속성 물리, 위력 130, 20% 확률로 갑옷 부수기(방어 감소) 2턴",
+  "zh_TW": "單體金屬性物理，威力 130，20% 機率破甲（防禦降低） 2 回合"
+ },
+ "p_sting": {
+  "en": "One foe, wood physical, power 110, 30% chance: Poison 2 rounds",
+  "ja": "単体木属性物理、威力 110、30%の確率で毒 2ターン",
+  "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 중독 2턴",
+  "zh_TW": "單體木屬性物理，威力 110，30% 機率中毒 2 回合"
+ },
+ "p_thunder": {
+  "en": "One foe, magic, power 120, 20% chance: Stun 1 rounds",
+  "ja": "単体魔法、威力 120、20%の確率でまひ 1ターン",
+  "ko": "단일 마법, 위력 120, 20% 확률로 기절 1턴",
+  "zh_TW": "單體魔法，威力 120，20% 機率暈眩 1 回合"
+ },
+ "p_tidal": {
+  "en": "All foes, water magic, power 90",
+  "ja": "敵全体水属性魔法、威力 90",
+  "ko": "적 전체 물 속성 마법, 위력 90",
+  "zh_TW": "全體敵人水屬性魔法，威力 90"
+ },
+ "p_vine_whip": {
+  "en": "One foe, wood physical, power 110, 30% chance: Slow 2 rounds",
+  "ja": "単体木属性物理、威力 110、30%の確率で鈍足 2ターン",
+  "ko": "단일 나무 속성 물리, 위력 110, 30% 확률로 둔화 2턴",
+  "zh_TW": "單體木屬性物理，威力 110，30% 機率緩速 2 回合"
+ },
+ "p_wing_slash": {
+  "en": "One foe, light physical, power 135",
+  "ja": "単体光属性物理、威力 135",
+  "ko": "단일 빛 속성 물리, 위력 135",
+  "zh_TW": "單體光屬性物理，威力 135"
+ }
+}

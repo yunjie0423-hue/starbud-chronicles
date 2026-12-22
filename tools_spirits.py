@@ -91,6 +91,25 @@ def picture(sp):
     return True
 
 
+SKILLS = {s["id"]: s for s in load("skills.json")}
+# the game's own one-line descriptions: run tools_godot/dump_pet_skill_lines.gd in the game, copy /tmp/pet_skill_lines.json here
+LINES = json.load(open(os.path.join(ROOT, "pet_skill_lines.json"), encoding="utf-8"))
+
+
+def skills_of(p):
+    return [{"name": pair(SKILLS[s]["name"], SKILLS[s].get("name_en")), "mp": SKILLS[s]["mp_cost"], "line": LINES[s]} for s in p["skill_pool"]]
+
+
+def evo_of(p):
+    nxt = p.get("evolve_to") or ""
+    if nxt not in PETS or PETS[nxt].get("prime"):
+        return None
+    rq = p.get("requirements", {})
+    item = rq.get("item")
+    return {"to": pair(PETS[nxt]["name"]), "to_id": nxt, "lv": rq.get("level", 0), "bond": rq.get("bond", 0),
+            "item": pair(ITEMS[item]["name"], ITEMS[item].get("name_en")) if item in ITEMS else None}
+
+
 def main():
     where = where_of()
     # v116 site (2026-12-20): the second journey's own rare spirits are the reward of each isle's fresh-start quests
@@ -107,7 +126,7 @@ def main():
                     FRESH[sid] = npc_region[q.get("giver_npc")]
     hid = ambush()
     came_from = {p["evolve_to"]: sp for sp, p in PETS.items() if p.get("evolve_to")}
-    guide, house, hidden = [], [], 0
+    guide, house, pages, hidden = [], [], [], 0
     for sp in sorted(PETS):
         p = PETS[sp]
         if p.get("guardian") or p.get("prime"):
@@ -116,15 +135,15 @@ def main():
             hidden += 1
             continue
         if p.get("house"):
-            house.append({"id": sp, "name": pair(p["name"]), "element": list(ELEM[p["element"]]), "stage": p["stage"], "pic": picture(sp)})
+            house.append({"id": sp, "name": pair(p["name"]), "element": list(ELEM[p["element"]]), "el": p["element"], "stage": p["stage"],
+                          "role": ROLE.get(p.get("role", ""), "atk"), "ride": bool(p.get("rideable")), "evo": evo_of(p), "skills": skills_of(p), "pic": picture(sp)})
             continue
-        evo = None
+        if p.get("page"):                       # game 118: the four book-page spirits have a page of their own, as in the game
+            pages.append({"id": sp, "name": pair(p["name"]), "element": list(ELEM[p["element"]]), "el": p["element"], "role": ROLE.get(p.get("role", ""), "atk"),
+                          "isle": list(REGION[p["page_isle"]]), "skills": skills_of(p), "pic": picture(sp)})
+            continue
+        evo = evo_of(p)
         nxt = p.get("evolve_to") or ""
-        if nxt in PETS and not PETS[nxt].get("prime"):
-            rq = p.get("requirements", {})
-            item = rq.get("item")
-            evo = {"to": pair(PETS[nxt]["name"]), "to_id": nxt, "lv": rq.get("level", 0), "bond": rq.get("bond", 0),
-                   "item": pair(ITEMS[item]["name"], ITEMS[item].get("name_en")) if item in ITEMS else None}
         prime = None
         if nxt in PETS and PETS[nxt].get("prime"):
             prime = {"name": pair(PETS[nxt]["name"]), "lv": p.get("requirements", {}).get("level", 60)}
@@ -137,7 +156,7 @@ def main():
                 places.append({"isle_id": rg, "isle": list(REGION[rg]), "map": pair(m["name"], m.get("name_en")), "lv": "%d–%d" % (lr[0], lr[1])})
         guide.append({"id": sp, "no": len(guide) + 1, "name": pair(p["name"]), "element": list(ELEM[p["element"]]), "el": p["element"],
                       "role": ROLE.get(p.get("role", ""), "atk"), "rare": bool(p.get("rare")), "ride": bool(p.get("rideable")),
-                      "stage": p["stage"], "evo": evo, "prime": prime,
+                      "stage": p["stage"], "evo": evo, "prime": prime, "skills": skills_of(p),
                       "from": pair(PETS[prev]["name"]) if prev and not PETS[prev].get("prime") else None,
                       "regions": sorted({MAPS[m]["region"] for m, _ in where.get(sp, {}).values()}),
                       "places": places, "pic": picture(sp), "isles": [p_["isle_id"] for p_ in places],
@@ -145,7 +164,7 @@ def main():
                       "fresh": list(REGION[FRESH[sp]]) if sp in FRESH else None,
                       "ambush": [[k, rg, list(REGION[rg])] for k, rg in hid.get(sp, [])]})
     data = {"counts": {"guide": len(guide), "hidden": hidden, "rare": sum(1 for g in guide if g["rare"]), "house": len(house) // 3},
-            "spirits": guide, "house": house}
+            "spirits": guide, "house": house, "pages": pages}
     with open(os.path.join(ROOT, "spirits_data.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     print("spirits", len(guide), "hidden", hidden, "house", len(house))
