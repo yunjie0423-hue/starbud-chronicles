@@ -19,7 +19,7 @@ CREW_T = {
         "sections": [
             ("what", "牧場變熱鬧了", "牧場上有釣魚碼頭、礦場、伐木區和藥草田。出去工作的星靈會待在自己的工作區，頭上寫著去了哪座島；休息中的星靈在中間的草地上走來走去。", [
                 "先在「星靈小屋」把星靈寄放到牧場，寄放的星靈才能加入採集隊。",
-                "採集隊一開始最多 3 隻。到王城的星靈用品店買「工具棚」和「釣魚台」放進牧場，各多 1 隻，最多 5 隻。",
+                "採集隊最多 3 隻。在選單的「商店」可以開到 6 隻，買一次就永久有效；以前放了「工具棚」或「釣魚台」多出來的名額會保留。",
                 "上學中的星靈不能同時去打工。"],
              [("01_ranch.webp", "牧場隊長米卡、工作區和休息的星靈"), ("03_dock.webp", "去夏島釣魚中的星靈站在釣魚碼頭")]),
             ("mika", "找牧場隊長米卡", "第一次跟米卡說話，她會介紹採集隊。之後找她就能派工和收成果。", [
@@ -69,7 +69,7 @@ CREW_T = {
         "sections": [
             ("what", "A busy ranch", "The ranch has a fishing dock, a quarry, a wood lot and a herb field. Spirits at work stand at their job's place with the isle they went to over their heads; the ones resting wander the meadow in the middle.", [
                 "Leave spirits at the ranch first, at the Spirit House. Only spirits staying at the ranch can join the crew.",
-                "The crew starts with room for 3. A Tool Shed and a Fishing Dock from the spirit shop in the capital, placed at the ranch, add one each: up to 5.",
+                "The crew has room for 3. The Shop in the menu opens it to 6, bought once and for good; places you already had from a Tool Shed or a Fishing Dock are kept.",
                 "A spirit at school can't go out gathering at the same time."],
              [("01_ranch.webp", "Mika, the work places and the spirits resting"), ("03_dock.webp", "A spirit fishing on Summer Isle, at the fishing dock")]),
             ("mika", "Talk to Mika, the crew leader", "The first time, Mika tells you about the crew. After that she sends spirits out and hands over what they bring back.", [
@@ -119,7 +119,7 @@ CREW_T = {
         "sections": [
             ("what", "にぎやかになった牧場", "牧場には釣り桟橋、採掘場、木こり場、薬草畑があります。仕事中の星霊は自分の仕事場にいて、頭の上に行き先の島が出ます。休んでいる星霊は真ん中の草地を歩き回ります。", [
                 "まず「星霊の小屋」で星霊を牧場に預けましょう。預けた星霊だけが採集隊に入れます。",
-                "採集隊は最初 3 匹まで。王都の星霊用品店で「道具小屋」と「釣り台」を買って牧場に置くと 1 匹ずつ増え、最大 5 匹になります。",
+                "採集隊は 3 匹まで。メニューの「ショップ」で 6 匹まで増やせます（一度買えばずっと有効）。「道具小屋」や「釣り台」で増えていた枠はそのまま残ります。",
                 "学校に通っている星霊は、同時におしごとには行けません。"],
              [("01_ranch.webp", "隊長ミカ、仕事場、休んでいる星霊"), ("03_dock.webp", "夏の島で釣り中の星霊は釣り桟橋に")]),
             ("mika", "牧場の隊長ミカに話しかける", "初めて話しかけると、ミカが採集隊について教えてくれます。その後は仕事を頼んだり、成果を受け取ったりできます。", [
@@ -169,7 +169,7 @@ CREW_T = {
         "sections": [
             ("what", "북적이는 목장", "목장에는 낚시 부두, 채굴장, 벌목장, 약초 농장이 있습니다. 일하는 성령은 자기 일터에 있고 머리 위에 간 섬이 표시됩니다. 쉬는 성령은 가운데 풀밭을 돌아다닙니다.", [
                 "먼저 「성령 오두막」에서 성령을 목장에 맡기세요. 맡긴 성령만 채집대에 들어갈 수 있습니다.",
-                "채집대는 처음에 3마리까지입니다. 왕성의 성령 용품점에서 「공구 창고」와 「낚시터」를 사서 목장에 두면 한 마리씩 늘어 최대 5마리가 됩니다.",
+                "채집대는 3마리까지입니다. 메뉴의 「상점」에서 6마리까지 늘릴 수 있고, 한 번 사면 계속 유지됩니다. 전에 「공구 창고」나 「낚시터」로 늘린 자리는 그대로 남습니다.",
                 "학교에 다니는 성령은 동시에 아르바이트를 할 수 없습니다."],
              [("01_ranch.webp", "대장 미카, 일터, 쉬는 성령들"), ("03_dock.webp", "여름 섬에서 낚시 중인 성령은 낚시 부두에")]),
             ("mika", "목장 대장 미카에게 말 걸기", "처음 말을 걸면 미카가 채집대를 소개해 줍니다. 그다음부터는 일을 맡기고 성과를 받을 수 있습니다.", [
