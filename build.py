@@ -274,14 +274,9 @@ def lang_menu(lang, depth, page):
     return '<details class="langs"><summary>%s</summary><div>%s</div></details>' % (e(LANG_NAME[lang]), items)
 
 
-# 2026-12-25 (Jaychen: 「先更新官網」): the site is ahead of the stores while 1.0.9 is in review. "" takes the line away.
-NOTICE = {
-    "zh": "這裡寫的是 1.0.9 版的內容。新版正在審核，通過後就能更新；商店等新功能也從那一版開始。",
-    "en": "These pages describe version 1.0.9, which is in review. Once it is approved you can update; the Shop and the other new things start with it.",
-    "ja": "このサイトの内容はバージョン1.0.9のものです。いま審査中で、承認されるとアップデートできます。ショップなどの新機能もそのバージョンからです。",
-    "ko": "이 사이트는 1.0.9 버전 내용입니다. 지금 심사 중이며 승인되면 업데이트할 수 있습니다. 상점 등 새 기능도 그 버전부터입니다.",
-    "zh-cn": "这里写的是 1.0.9 版的内容。新版正在审核，通过后就能更新；商店等新功能也从那一版开始。",
-}
+# One line under the bar on every page while the site is ahead of the stores (used 2026-12-25 while 1.0.9 was in review):
+# {"zh": "…", "en": "…", "ja": "…", "ko": "…", "zh-cn": "…"}. Empty = no line.
+NOTICE = {}
 
 
 def notice(lang):
