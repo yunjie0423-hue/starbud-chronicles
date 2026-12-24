@@ -1,7 +1,7 @@
 {
  "counts": {
   "side": 78,
-  "again": 12,
+  "again": 20,
   "trial": 24
  },
  "regions": [
@@ -688,162 +688,6 @@
    ],
    "groups": [
     {
-     "map": "sprout_plain",
-     "pic": "map_sprout_plain.webp",
-     "name": [
-      "翠芽草原",
-      "Sprout Plain"
-     ],
-     "quests": [
-      {
-       "id": "s_s01",
-       "name": [
-        "偷吃菜的星靈",
-        "Vegetable Thieves"
-       ],
-       "intro": [
-        "那些星靈又來偷吃菜了……把牠們趕回草原就好，別傷到牠們。",
-        "Those spirits are at my vegetables again... just shoo them back to the plain, don't hurt them."
-       ],
-       "giver": {
-        "id": "bobo",
-        "pic": "npc_bobo.webp",
-        "name": [
-         "波波",
-         "Bobo"
-        ]
-       },
-       "level": 6,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "在翠芽草原打贏 4 場戰鬥",
-         "en": "Win 4 battles in Sprout Plain",
-         "ja": "翠芽草原でバトルに4回勝つ",
-         "ko": "취아 초원에서 전투 4번 승리"
-        }
-       ],
-       "gold": 260,
-       "xp": 240,
-       "items": [
-        {
-         "icon": "dish_spring_2",
-         "name": [
-          "嫩芽沙拉",
-          "Sprout Salad"
-         ],
-         "qty": 2
-        }
-       ]
-      },
-      {
-       "id": "s_s08",
-       "name": [
-        "可愛的照片",
-        "A Cute Photo"
-       ],
-       "intro": [
-        "別動別動——啊，牠跑了。幫我捕捉一隻當模特兒好不好？",
-        "Hold still, hold still— oh, it ran. Would you catch one to be my model?"
-       ],
-       "giver": {
-        "id": "hikari",
-        "pic": "npc_hikari.webp",
-        "name": [
-         "小光",
-         "Hikari"
-        ]
-       },
-       "level": 6,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "捕捉 1 隻星靈",
-         "en": "Catch 1 spirit",
-         "ja": "星霊を1匹捕まえる",
-         "ko": "성령 1마리 포획"
-        }
-       ],
-       "gold": 300,
-       "xp": 240,
-       "items": [
-        {
-         "icon": "col_photo_2",
-         "name": [
-          "星靈照片 02",
-          "Spirit Photo 02"
-         ],
-         "qty": 1
-        },
-        {
-         "icon": "key_38",
-         "name": [
-          "相機",
-          "Camera"
-         ],
-         "qty": 1
-        }
-       ]
-      },
-      {
-       "id": "s_t02",
-       "name": [
-        "幼獸的眼神",
-        "The Look in the Cub's Eyes"
-       ],
-       "intro": [
-        "那隻幼獸看到人還是會發抖。我想讓牠知道，人也可以很溫柔。你照顧星靈的時候都怎麼做的？餵五次給牠看好不好？",
-        "The cub still trembles when it sees people. I want it to know people can be gentle. How do you look after your spirits? Feed them five times so it can watch?"
-       ],
-       "giver": {
-        "id": "peach",
-        "pic": "npc_peach.webp",
-        "name": [
-         "小桃",
-         "Peach"
-        ]
-       },
-       "level": 10,
-       "after": [
-        "引回幼獸",
-        "Leading the Cubs Home"
-       ],
-       "again": true,
-       "objectives": [
-        {
-         "zh": "餵食星靈 5 次",
-         "en": "Feed spirits 5 times",
-         "ja": "星霊にエサを5回あげる",
-         "ko": "성령에게 먹이 5번 주기"
-        }
-       ],
-       "gold": 400,
-       "xp": 400,
-       "items": [
-        {
-         "icon": "snack_3",
-         "name": [
-          "嫩葉零食",
-          "Tender Leaf Snack"
-         ],
-         "qty": 4
-        },
-        {
-         "icon": "potion_m",
-         "name": [
-          "回復藥",
-          "Potion"
-         ],
-         "qty": 3
-        }
-       ]
-      }
-     ],
-     "lv": 6
-    },
-    {
      "map": "bloom_village",
      "pic": "map_bloom_village.webp",
      "name": [
@@ -960,7 +804,7 @@
         {
          "zh": "前往哭泣森林",
          "en": "Go to Weeping Forest",
-         "ja": "泣き声の森へ行く",
+         "ja": "泣いている森へ行く",
          "ko": "흐느끼는 숲 방문"
         }
        ],
@@ -1155,9 +999,246 @@
          "qty": 2
         }
        ]
+      },
+      {
+       "id": "s3_sp1",
+       "name": [
+        "雪裡的花苗",
+        "Seedlings in the Snow"
+       ],
+       "intro": [
+        "花苗都快凍死了。拜託你幫我收集一些春島的材料，我要替它們蓋一個小溫室。",
+        "The seedlings are about to freeze. Please gather some Spring Isle materials for me; I'm going to build them a little greenhouse."
+       ],
+       "giver": {
+        "id": "haru",
+        "pic": "npc_haru.webp",
+        "name": [
+         "哈魯",
+         "Haru"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "花上的雪",
+        "Snow on the Flowers"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "在春島採集 3 次",
+         "en": "Gather 3 times on the Spring Isle",
+         "ja": "春の島で3回採集する",
+         "ko": "봄 섬에서 채집 3번"
+        }
+       ],
+       "gold": 800,
+       "xp": 1500,
+       "items": [
+        {
+         "icon": "cure_sleep",
+         "name": [
+          "醒神鈴",
+          "Waking Bell"
+         ],
+         "qty": 2
+        }
+       ]
+      },
+      {
+       "id": "s3_sp2",
+       "name": [
+        "給冷壞的人",
+        "For Those Who Are Freezing"
+       ],
+       "intro": [
+        "村裡沒有人準備冬天的東西。可以分我兩壺暖暖薑茶嗎？給老人家喝。",
+        "No one in the village is ready for winter. Could you spare two pots of warm ginger tea? They're for the old folk."
+       ],
+       "giver": {
+        "id": "mila",
+        "pic": "npc_mila.webp",
+        "name": [
+         "蜜拉",
+         "Mila"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "花上的雪",
+        "Snow on the Flowers"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "帶來暖暖薑茶 ×2",
+         "en": "Bring Warm Ginger Tea ×2",
+         "ja": "ぽかぽかしょうが湯を2個届ける",
+         "ko": "따끈한 생강차 2개 가져오기"
+        }
+       ],
+       "gold": 1000,
+       "xp": 1500,
+       "items": []
       }
      ],
-     "lv": 8
+     "lv": 1
+    },
+    {
+     "map": "sprout_plain",
+     "pic": "map_sprout_plain.webp",
+     "name": [
+      "翠芽草原",
+      "Sprout Plain"
+     ],
+     "quests": [
+      {
+       "id": "s_s01",
+       "name": [
+        "偷吃菜的星靈",
+        "Vegetable Thieves"
+       ],
+       "intro": [
+        "那些星靈又來偷吃菜了……把牠們趕回草原就好，別傷到牠們。",
+        "Those spirits are at my vegetables again... just shoo them back to the plain, don't hurt them."
+       ],
+       "giver": {
+        "id": "bobo",
+        "pic": "npc_bobo.webp",
+        "name": [
+         "波波",
+         "Bobo"
+        ]
+       },
+       "level": 6,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "在翠芽草原打贏 4 場戰鬥",
+         "en": "Win 4 battles in Sprout Plain",
+         "ja": "翠芽草原でバトルに4回勝つ",
+         "ko": "새싹 초원에서 전투 4번 승리"
+        }
+       ],
+       "gold": 260,
+       "xp": 240,
+       "items": [
+        {
+         "icon": "dish_spring_2",
+         "name": [
+          "嫩芽沙拉",
+          "Sprout Salad"
+         ],
+         "qty": 2
+        }
+       ]
+      },
+      {
+       "id": "s_s08",
+       "name": [
+        "可愛的照片",
+        "A Cute Photo"
+       ],
+       "intro": [
+        "別動別動——啊，牠跑了。幫我捕捉一隻當模特兒好不好？",
+        "Hold still, hold still— oh, it ran. Would you catch one to be my model?"
+       ],
+       "giver": {
+        "id": "hikari",
+        "pic": "npc_hikari.webp",
+        "name": [
+         "小光",
+         "Hikari"
+        ]
+       },
+       "level": 6,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "捕捉 1 隻星靈",
+         "en": "Catch 1 spirit",
+         "ja": "星霊を1匹捕まえる",
+         "ko": "성령 1마리 포획"
+        }
+       ],
+       "gold": 300,
+       "xp": 240,
+       "items": [
+        {
+         "icon": "col_photo_2",
+         "name": [
+          "星靈照片 02",
+          "Spirit Photo 02"
+         ],
+         "qty": 1
+        },
+        {
+         "icon": "key_38",
+         "name": [
+          "相機",
+          "Camera"
+         ],
+         "qty": 1
+        }
+       ]
+      },
+      {
+       "id": "s_t02",
+       "name": [
+        "幼獸的眼神",
+        "The Look in the Cub's Eyes"
+       ],
+       "intro": [
+        "那隻幼獸看到人還是會發抖。我想讓牠知道，人也可以很溫柔。你照顧星靈的時候都怎麼做的？餵五次給牠看好不好？",
+        "The cub still trembles when it sees people. I want it to know people can be gentle. How do you look after your spirits? Feed them five times so it can watch?"
+       ],
+       "giver": {
+        "id": "peach",
+        "pic": "npc_peach.webp",
+        "name": [
+         "小桃",
+         "Peach"
+        ]
+       },
+       "level": 10,
+       "after": [
+        "引回幼獸",
+        "Leading the Cubs Home"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "餵食星靈 5 次",
+         "en": "Feed spirits 5 times",
+         "ja": "星霊にエサを5回あげる",
+         "ko": "성령에게 먹이 5번 주기"
+        }
+       ],
+       "gold": 400,
+       "xp": 400,
+       "items": [
+        {
+         "icon": "snack_3",
+         "name": [
+          "嫩葉零食",
+          "Tender Leaf Snack"
+         ],
+         "qty": 4
+        },
+        {
+         "icon": "potion_m",
+         "name": [
+          "回復藥",
+          "Potion"
+         ],
+         "qty": 3
+        }
+       ]
+      }
+     ],
+     "lv": 6
     },
     {
      "map": "weeping_forest",
@@ -1192,7 +1273,7 @@
         {
          "zh": "在哭泣森林打贏 3 場戰鬥",
          "en": "Win 3 battles in Weeping Forest",
-         "ja": "泣き声の森でバトルに3回勝つ",
+         "ja": "泣いている森でバトルに3回勝つ",
          "ko": "흐느끼는 숲에서 전투 3번 승리"
         }
        ],
@@ -1234,7 +1315,7 @@
         {
          "zh": "在根鬚巢穴打贏 4 場戰鬥",
          "en": "Win 4 battles in Root Nest",
-         "ja": "根っこの巣でバトルに4回勝つ",
+         "ja": "根の巣でバトルに4回勝つ",
          "ko": "뿌리 둥지에서 전투 4번 승리"
         }
        ],
@@ -1438,9 +1519,81 @@
          "qty": 1
         }
        ]
+      },
+      {
+       "id": "s3_su1",
+       "name": [
+        "沙漠裡的落葉",
+        "Leaves in the Desert"
+       ],
+       "intro": [
+        "落葉把水井都塞住了。去沙海打幾場，順便把井邊的葉子清一清。",
+        "Fallen leaves have clogged the wells. Fight a few battles on the Sand Sea and clear the leaves from the wells while you're there."
+       ],
+       "giver": {
+        "id": "hasan",
+        "pic": "npc_hasan.webp",
+        "name": [
+         "哈山",
+         "Hasan"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "落葉的沙海",
+        "Fallen Leaves on the Sand Sea"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "在沙海打贏 3 場戰鬥",
+         "en": "Win 3 battles in Sand Sea",
+         "ja": "砂の海でバトルに3回勝つ",
+         "ko": "모래 바다에서 전투 3번 승리"
+        }
+       ],
+       "gold": 1500,
+       "xp": 3000,
+       "items": []
+      },
+      {
+       "id": "s3_su2",
+       "name": [
+        "秋天的味道",
+        "A Taste of Autumn"
+       ],
+       "intro": [
+        "既然秋天來了，我想做一道秋天的料理給商隊吃。你會做菜吧？做一道給我看看。",
+        "Since autumn has come, I want to cook an autumn dish for the caravans. You can cook, can't you? Make one for me."
+       ],
+       "giver": {
+        "id": "coco",
+        "pic": "npc_coco.webp",
+        "name": [
+         "珂珂",
+         "Coco"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "落葉的沙海",
+        "Fallen Leaves on the Sand Sea"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "製作料理 1 道",
+         "en": "Cook 1 dish",
+         "ja": "料理を1品作る",
+         "ko": "요리 1개 만들기"
+        }
+       ],
+       "gold": 1500,
+       "xp": 3000,
+       "items": []
       }
      ],
-     "lv": 21
+     "lv": 1
     },
     {
      "map": "sand_sea",
@@ -1559,7 +1712,7 @@
         {
          "zh": "帶來仙人掌水 ×3",
          "en": "Bring Cactus Water ×3",
-         "ja": "サボテン水を3個届ける",
+         "ja": "サボテンの水を3個届ける",
          "ko": "선인장 물 3개 가져오기"
         }
        ],
@@ -1885,101 +2038,6 @@
    ],
    "groups": [
     {
-     "map": "harvest_fields",
-     "pic": "map_harvest_fields.webp",
-     "name": [
-      "豐收農田",
-      "Harvest Fields"
-     ],
-     "quests": [
-      {
-       "id": "s_a01",
-       "name": [
-        "誰撿得多",
-        "Who Picks More"
-       ],
-       "intro": [
-        "我撿到的栗子比較多！——才怪！你來當裁判，採六次給我們看。",
-        "I picked more chestnuts! —No you didn't! You judge: gather six times and show us."
-       ],
-       "giver": {
-        "id": "kuri",
-        "pic": "npc_kuri.webp",
-        "name": [
-         "栗栗與栗子",
-         "Kuri and Chestnut"
-        ]
-       },
-       "level": 37,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "在秋島採集 6 次",
-         "en": "Gather 6 times on the Autumn Isle",
-         "ja": "秋の島で6回採集する",
-         "ko": "가을 섬에서 채집 6번"
-        }
-       ],
-       "gold": 900,
-       "xp": 1480,
-       "items": [
-        {
-         "icon": "snack_12",
-         "name": [
-          "栗子零食",
-          "Chestnut Snack"
-         ],
-         "qty": 4
-        }
-       ]
-      },
-      {
-       "id": "s_a04",
-       "name": [
-        "祭典的料理",
-        "Festival Cooking"
-       ],
-       "intro": [
-        "今年的祭典一定要趕上！做三道料理，越香越好。",
-        "We must be ready for the festival this year! Cook three dishes, the more fragrant the better."
-       ],
-       "giver": {
-        "id": "masha",
-        "pic": "npc_masha.webp",
-        "name": [
-         "瑪莎",
-         "Masha"
-        ]
-       },
-       "level": 38,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "製作料理 3 道",
-         "en": "Cook 3 dishes",
-         "ja": "料理を3品作る",
-         "ko": "요리 3개 만들기"
-        }
-       ],
-       "gold": 1000,
-       "xp": 1520,
-       "items": [
-        {
-         "icon": "dish_autumn_1",
-         "name": [
-          "楓糖烤栗",
-          "Maple Roast Chestnuts"
-         ],
-         "qty": 3
-        }
-       ]
-      }
-     ],
-     "lv": 37
-    },
-    {
      "map": "maple_village",
      "pic": "map_maple_village.webp",
      "name": [
@@ -2110,6 +2168,173 @@
           "Song Sheet 04"
          ],
          "qty": 1
+        }
+       ]
+      },
+      {
+       "id": "s3_au1",
+       "name": [
+        "消暑的東西",
+        "Mint for the Fields"
+       ],
+       "intro": [
+        "熱死了熱死了。你有清涼薄荷嗎？給我兩包，我要分給田裡的人。",
+        "So hot, so hot. Do you have any cooling mint? Give me two packs; I'll share them with the people in the fields."
+       ],
+       "giver": {
+        "id": "ollie",
+        "pic": "npc_ollie.webp",
+        "name": [
+         "歐莉",
+         "Ollie"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "楓葉轉綠",
+        "The Maples Turn Green"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "帶來清涼薄荷 ×2",
+         "en": "Bring Cooling Mint ×2",
+         "ja": "ひんやりミントを2個届ける",
+         "ko": "시원한 민트 2개 가져오기"
+        }
+       ],
+       "gold": 2500,
+       "xp": 5000,
+       "items": []
+      },
+      {
+       "id": "s3_au2",
+       "name": [
+        "夏天的魚",
+        "Summer Fish"
+       ],
+       "intro": [
+        "河裡跑來了夏天的魚！趁現在釣幾條，等秋天回來就釣不到了。",
+        "Summer fish have come up the river! Catch a few while you can; once autumn's back they'll be gone."
+       ],
+       "giver": {
+        "id": "filly",
+        "pic": "npc_filly.webp",
+        "name": [
+         "菲力",
+         "Filly"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "楓葉轉綠",
+        "The Maples Turn Green"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "釣到 3 條魚",
+         "en": "Catch 3 fish",
+         "ja": "魚を3匹釣る",
+         "ko": "물고기 3마리 낚기"
+        }
+       ],
+       "gold": 2500,
+       "xp": 5000,
+       "items": []
+      }
+     ],
+     "lv": 1
+    },
+    {
+     "map": "harvest_fields",
+     "pic": "map_harvest_fields.webp",
+     "name": [
+      "豐收農田",
+      "Harvest Fields"
+     ],
+     "quests": [
+      {
+       "id": "s_a01",
+       "name": [
+        "誰撿得多",
+        "Who Picks More"
+       ],
+       "intro": [
+        "我撿到的栗子比較多！——才怪！你來當裁判，採六次給我們看。",
+        "I picked more chestnuts! —No you didn't! You judge: gather six times and show us."
+       ],
+       "giver": {
+        "id": "kuri",
+        "pic": "npc_kuri.webp",
+        "name": [
+         "栗栗與栗子",
+         "Kuri and Chestnut"
+        ]
+       },
+       "level": 37,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "在秋島採集 6 次",
+         "en": "Gather 6 times on the Autumn Isle",
+         "ja": "秋の島で6回採集する",
+         "ko": "가을 섬에서 채집 6번"
+        }
+       ],
+       "gold": 900,
+       "xp": 1480,
+       "items": [
+        {
+         "icon": "snack_12",
+         "name": [
+          "栗子零食",
+          "Chestnut Snack"
+         ],
+         "qty": 4
+        }
+       ]
+      },
+      {
+       "id": "s_a04",
+       "name": [
+        "祭典的料理",
+        "Festival Cooking"
+       ],
+       "intro": [
+        "今年的祭典一定要趕上！做三道料理，越香越好。",
+        "We must be ready for the festival this year! Cook three dishes, the more fragrant the better."
+       ],
+       "giver": {
+        "id": "masha",
+        "pic": "npc_masha.webp",
+        "name": [
+         "瑪莎",
+         "Masha"
+        ]
+       },
+       "level": 38,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "製作料理 3 道",
+         "en": "Cook 3 dishes",
+         "ja": "料理を3品作る",
+         "ko": "요리 3개 만들기"
+        }
+       ],
+       "gold": 1000,
+       "xp": 1520,
+       "items": [
+        {
+         "icon": "dish_autumn_1",
+         "name": [
+          "楓糖烤栗",
+          "Maple Roast Chestnuts"
+         ],
+         "qty": 3
         }
        ]
       }
@@ -2298,7 +2523,7 @@
          "zh": "在風力神殿打贏 4 場戰鬥",
          "en": "Win 4 battles in Wind Temple",
          "ja": "風の神殿でバトルに4回勝つ",
-         "ko": "바람 신전에서 전투 4번 승리"
+         "ko": "바람의 신전에서 전투 4번 승리"
         }
        ],
        "gold": 1150,
@@ -2343,7 +2568,7 @@
          "zh": "前往風力神殿",
          "en": "Go to Wind Temple",
          "ja": "風の神殿へ行く",
-         "ko": "바람 신전 방문"
+         "ko": "바람의 신전 방문"
         }
        ],
        "gold": 2800,
@@ -2432,154 +2657,6 @@
     "Winter Isle"
    ],
    "groups": [
-    {
-     "map": "polar_snowfield",
-     "pic": "map_polar_snowfield.webp",
-     "name": [
-      "永夜雪原",
-      "Endless Night Snowfield"
-     ],
-     "quests": [
-      {
-       "id": "s_w05",
-       "name": [
-        "雪橇犬的訓練",
-        "Training the Sled Team"
-       ],
-       "intro": [
-        "跑起來！在雪原上贏六場，風會告訴你方向！",
-        "Run! Win six on the snowfield and the wind will tell you the way!"
-       ],
-       "giver": {
-        "id": "kaya",
-        "pic": "npc_kaya.webp",
-        "name": [
-         "卡雅",
-         "Kaya"
-        ]
-       },
-       "level": 53,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "在永夜雪原打贏 6 場戰鬥",
-         "en": "Win 6 battles in Endless Night Snowfield",
-         "ja": "永い夜の雪原でバトルに6回勝つ",
-         "ko": "영원한 밤의 설원에서 전투 6번 승리"
-        }
-       ],
-       "gold": 1550,
-       "xp": 2120,
-       "items": [
-        {
-         "icon": "pg_collar_9",
-         "name": [
-          "炎紋項圈",
-          "Flamemark Collar"
-         ],
-         "qty": 1
-        }
-       ]
-      },
-      {
-       "id": "s_w10",
-       "name": [
-        "雪地的腳印",
-        "Tracks in the Snow"
-       ],
-       "intro": [
-        "有種腳印我沒見過。你的圖鑑到七十種了嗎？",
-        "There's a track I've never seen. Has your guide reached seventy kinds?"
-       ],
-       "giver": {
-        "id": "ig",
-        "pic": "npc_ig.webp",
-        "name": [
-         "伊格",
-         "Ig"
-        ]
-       },
-       "level": 57,
-       "after": null,
-       "again": false,
-       "objectives": [
-        {
-         "zh": "見過 70 種星靈",
-         "en": "See 70 kinds of spirits",
-         "ja": "星霊を70種類見つける",
-         "ko": "성령 70종 발견"
-        }
-       ],
-       "gold": 2000,
-       "xp": 2280,
-       "items": [
-        {
-         "icon": "book_passive_12",
-         "name": [
-          "心得書：閃避",
-          "Manual: Evasion"
-         ],
-         "qty": 1
-        }
-       ]
-      },
-      {
-       "id": "s_t08",
-       "name": [
-        "雪地上的另一串腳印",
-        "Other Footprints in the Snow"
-       ],
-       "intro": [
-        "雪崩之後，雪原上還有幾隻星靈沒找到家。牠們不是迷路，是在等。幫我把牠們帶回來，兩隻就好。",
-        "After the avalanche a few spirits on the snowfield never found their way home. They are not lost. They are waiting. Bring two of them back for me."
-       ],
-       "giver": {
-        "id": "kaya",
-        "pic": "npc_kaya.webp",
-        "name": [
-         "卡雅",
-         "Kaya"
-        ]
-       },
-       "level": 55,
-       "after": [
-        "找回夥伴",
-        "Finding a Partner"
-       ],
-       "again": true,
-       "objectives": [
-        {
-         "zh": "捕捉 2 隻星靈",
-         "en": "Catch 2 spirits",
-         "ja": "星霊を2匹捕まえる",
-         "ko": "성령 2마리 포획"
-        }
-       ],
-       "gold": 3200,
-       "xp": 2200,
-       "items": [
-        {
-         "icon": "revive_flower",
-         "name": [
-          "復甦花",
-          "Revive Flower"
-         ],
-         "qty": 2
-        },
-        {
-         "icon": "potion_xl",
-         "name": [
-          "特效回復藥",
-          "Super Potion"
-         ],
-         "qty": 2
-        }
-       ]
-      }
-     ],
-     "lv": 53
-    },
     {
      "map": "snowmoon_village",
      "pic": "map_snowmoon_village.webp",
@@ -2892,6 +2969,226 @@
          "qty": 2
         }
        ]
+      },
+      {
+       "id": "s3_wi1",
+       "name": [
+        "雪地裡的花",
+        "Flowers Where the Snow Was"
+       ],
+       "intro": [
+        "雪原開花了！我想做一個押花書籤，留住今年的春天。幫我採一些冬島的材料好嗎？",
+        "Flowers on the snowfield! I want to make a pressed-flower bookmark to keep this year's spring. Would you gather some Winter Isle materials for me?"
+       ],
+       "giver": {
+        "id": "koharu",
+        "pic": "npc_koharu.webp",
+        "name": [
+         "小春",
+         "Koharu"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "雪融了",
+        "The Snow Has Melted"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "在冬島採集 3 次",
+         "en": "Gather 3 times on the Winter Isle",
+         "ja": "冬の島で3回採集する",
+         "ko": "겨울 섬에서 채집 3번"
+        }
+       ],
+       "gold": 3500,
+       "xp": 7000,
+       "items": []
+      },
+      {
+       "id": "s3_wi2",
+       "name": [
+        "第一次見到春天的星靈",
+        "Spirits Seeing Spring for the First Time"
+       ],
+       "intro": [
+        "我們村的星靈從來沒看過春天，都嚇壞了。帶你的星靈陪牠們玩一玩——餵牠們吃點東西吧。",
+        "The spirits in our village have never seen spring, and they're frightened. Bring your spirits to play with them, and give them something to eat."
+       ],
+       "giver": {
+        "id": "poko",
+        "pic": "npc_poko.webp",
+        "name": [
+         "波可",
+         "Poko"
+        ]
+       },
+       "level": 1,
+       "after": [
+        "雪融了",
+        "The Snow Has Melted"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "餵食星靈 2 次",
+         "en": "Feed spirits 2 times",
+         "ja": "星霊にエサを2回あげる",
+         "ko": "성령에게 먹이 2번 주기"
+        }
+       ],
+       "gold": 3500,
+       "xp": 7000,
+       "items": []
+      }
+     ],
+     "lv": 1
+    },
+    {
+     "map": "polar_snowfield",
+     "pic": "map_polar_snowfield.webp",
+     "name": [
+      "永夜雪原",
+      "Endless Night Snowfield"
+     ],
+     "quests": [
+      {
+       "id": "s_w05",
+       "name": [
+        "雪橇犬的訓練",
+        "Training the Sled Team"
+       ],
+       "intro": [
+        "跑起來！在雪原上贏六場，風會告訴你方向！",
+        "Run! Win six on the snowfield and the wind will tell you the way!"
+       ],
+       "giver": {
+        "id": "kaya",
+        "pic": "npc_kaya.webp",
+        "name": [
+         "卡雅",
+         "Kaya"
+        ]
+       },
+       "level": 53,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "在永夜雪原打贏 6 場戰鬥",
+         "en": "Win 6 battles in Endless Night Snowfield",
+         "ja": "永い夜の雪原でバトルに6回勝つ",
+         "ko": "영원한 밤의 설원에서 전투 6번 승리"
+        }
+       ],
+       "gold": 1550,
+       "xp": 2120,
+       "items": [
+        {
+         "icon": "pg_collar_9",
+         "name": [
+          "炎紋項圈",
+          "Flamemark Collar"
+         ],
+         "qty": 1
+        }
+       ]
+      },
+      {
+       "id": "s_w10",
+       "name": [
+        "雪地的腳印",
+        "Tracks in the Snow"
+       ],
+       "intro": [
+        "有種腳印我沒見過。你的圖鑑到七十種了嗎？",
+        "There's a track I've never seen. Has your guide reached seventy kinds?"
+       ],
+       "giver": {
+        "id": "ig",
+        "pic": "npc_ig.webp",
+        "name": [
+         "伊格",
+         "Ig"
+        ]
+       },
+       "level": 57,
+       "after": null,
+       "again": false,
+       "objectives": [
+        {
+         "zh": "見過 70 種星靈",
+         "en": "See 70 kinds of spirits",
+         "ja": "星霊を70種類見つける",
+         "ko": "성령 70종 발견"
+        }
+       ],
+       "gold": 2000,
+       "xp": 2280,
+       "items": [
+        {
+         "icon": "book_passive_12",
+         "name": [
+          "心得書：閃避",
+          "Manual: Evasion"
+         ],
+         "qty": 1
+        }
+       ]
+      },
+      {
+       "id": "s_t08",
+       "name": [
+        "雪地上的另一串腳印",
+        "Other Footprints in the Snow"
+       ],
+       "intro": [
+        "雪崩之後，雪原上還有幾隻星靈沒找到家。牠們不是迷路，是在等。幫我把牠們帶回來，兩隻就好。",
+        "After the avalanche a few spirits on the snowfield never found their way home. They are not lost. They are waiting. Bring two of them back for me."
+       ],
+       "giver": {
+        "id": "kaya",
+        "pic": "npc_kaya.webp",
+        "name": [
+         "卡雅",
+         "Kaya"
+        ]
+       },
+       "level": 55,
+       "after": [
+        "找回夥伴",
+        "Finding a Partner"
+       ],
+       "again": true,
+       "objectives": [
+        {
+         "zh": "捕捉 2 隻星靈",
+         "en": "Catch 2 spirits",
+         "ja": "星霊を2匹捕まえる",
+         "ko": "성령 2마리 포획"
+        }
+       ],
+       "gold": 3200,
+       "xp": 2200,
+       "items": [
+        {
+         "icon": "revive_flower",
+         "name": [
+          "復甦花",
+          "Revive Flower"
+         ],
+         "qty": 2
+        },
+        {
+         "icon": "potion_xl",
+         "name": [
+          "特效回復藥",
+          "Super Potion"
+         ],
+         "qty": 2
+        }
+       ]
       }
      ],
      "lv": 53
@@ -2971,8 +3268,8 @@
         {
          "zh": "前往冰晶洞",
          "en": "Go to Crystal Cave",
-         "ja": "氷晶の洞窟へ行く",
-         "ko": "빙정 동굴 방문"
+         "ja": "水晶洞窟へ行く",
+         "ko": "수정 동굴 방문"
         }
        ],
        "gold": 1300,
@@ -3024,8 +3321,8 @@
         {
          "zh": "在冰晶洞打贏 5 場戰鬥",
          "en": "Win 5 battles in Crystal Cave",
-         "ja": "氷晶の洞窟でバトルに5回勝つ",
-         "ko": "빙정 동굴에서 전투 5번 승리"
+         "ja": "水晶洞窟でバトルに5回勝つ",
+         "ko": "수정 동굴에서 전투 5번 승리"
         }
        ],
        "gold": 1700,
@@ -3615,8 +3912,8 @@
         {
          "zh": "在朝霞海岸打贏 6 場戰鬥",
          "en": "Win 6 battles in Sunrise Coast",
-         "ja": "朝焼けの海岸でバトルに6回勝つ",
-         "ko": "노을 해안에서 전투 6번 승리"
+         "ja": "日の出の海岸でバトルに6回勝つ",
+         "ko": "일출 해안에서 전투 6번 승리"
         }
        ],
        "gold": 3200,
@@ -3657,7 +3954,7 @@
         {
          "zh": "在日冕峽谷打贏 5 場戰鬥",
          "en": "Win 5 battles in Corona Gorge",
-         "ja": "日冕峡谷でバトルに5回勝つ",
+         "ja": "日冕の峡谷でバトルに5回勝つ",
          "ko": "코로나 협곡에서 전투 5번 승리"
         }
        ],
@@ -3837,7 +4134,7 @@
          "zh": "在旭日島採集 6 次",
          "en": "Gather 6 times on the Sun Isle",
          "ja": "旭日島で6回採集する",
-         "ko": "욱일섬에서 채집 6번"
+         "ko": "아침해섬에서 채집 6번"
         }
        ],
        "gold": 3000,
@@ -4046,7 +4343,7 @@
         {
          "zh": "前往月見草原",
          "en": "Go to Moongrass Field",
-         "ja": "月見草原へ行く",
+         "ja": "月見の草原へ行く",
          "ko": "달맞이 초원 방문"
         }
        ],
@@ -4751,7 +5048,7 @@
       {
        "zh": "在哭泣森林打贏 5 場戰鬥",
        "en": "Win 5 battles in Weeping Forest",
-       "ja": "泣き声の森でバトルに5回勝つ",
+       "ja": "泣いている森でバトルに5回勝つ",
        "ko": "흐느끼는 숲에서 전투 5번 승리"
       },
       {
@@ -5316,7 +5613,7 @@
    "class": "monk",
    "name": [
     "武鬥家",
-    "Martial Artist"
+    "Monk"
    ],
    "where": [
     "綠洲市集",
@@ -5518,7 +5815,7 @@
    "class": "tamer",
    "name": [
     "馴獸師",
-    "Beast Tamer"
+    "Tamer"
    ],
    "where": [
     "花語村",

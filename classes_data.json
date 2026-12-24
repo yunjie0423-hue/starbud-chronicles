@@ -2038,7 +2038,7 @@
   "id": "tamer",
   "name": [
    "馴獸師",
-   "Beast Tamer"
+   "Tamer"
   ],
   "role": [
    "捕捉培育／戰鬥共鳴",
@@ -2445,7 +2445,7 @@
   "id": "monk",
   "name": [
    "武鬥家",
-   "Martial Artist"
+   "Monk"
   ],
   "role": [
    "爆發／破防",
@@ -2457,7 +2457,7 @@
   ],
   "weapon": [
    "拳套",
-   "Gauntlets"
+   "Knuckles"
   ],
   "growth": [
    [

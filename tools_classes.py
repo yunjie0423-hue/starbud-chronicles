@@ -37,7 +37,7 @@ BLURB_EN = {"swordsman": "Melee combos and counters, balanced in attack and defe
             "priest": "Healing and blessings: the party's backbone.", "tamer": "Fights side by side with spirits, and catches them more easily.",
             "monk": "Rapid punches and kicks that hit harder as the fight goes on.", "artisan": "Gadgets and devices that weaken foes and strengthen friends."}
 WEAPON = {"sword": ("劍", "Sword"), "lance": ("長槍", "Lance"), "bow": ("弓", "Bow"), "wand": ("魔杖", "Wand"), "staff": ("法杖", "Staff"),
-          "whistle": ("哨笛", "Whistle"), "fist": ("拳套", "Gauntlets"), "wrench": ("扳手", "Wrench")}
+          "whistle": ("哨笛", "Whistle"), "fist": ("拳套", "Knuckles"), "wrench": ("扳手", "Wrench")}
 STAT = {"str": ("力量", "STR"), "agi": ("敏捷", "AGI"), "dex": ("靈巧", "DEX"), "int": ("智力", "INT"), "spr": ("精神", "SPR"), "vit": ("體力", "VIT")}
 STATUS = {"poison": ("中毒", "Poison"), "burn": ("燃燒", "Burn"), "freeze": ("冰凍", "Freeze"), "stun": ("暈眩", "Stun"), "silence": ("沉默", "Silence"),
           "slow": ("緩速", "Slow"), "armor_break": ("破甲", "Armor Break"), "shield": ("護盾", "Shield"), "taunt": ("嘲諷", "Taunt"),

@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 G = {
     "ja": {
         "STR": "力", "AGI": "素早さ", "VIT": "体力", "INT": "魔力", "DEX": "器用さ", "SPR": "精神",
-        "Sword": "剣", "Bow": "弓", "Staff": "杖", "Wand": "ワンド", "Lance": "槍", "Gauntlets": "ガントレット", "Whistle": "笛", "Wrench": "レンチ",
+        "Sword": "剣", "Bow": "弓", "Staff": "杖", "Wand": "ワンド", "Lance": "槍", "Knuckles": "ナックル", "Whistle": "笛", "Wrench": "レンチ",
         "Self": "自分", "One foe": "敵1体", "All foes": "敵全体", "One ally": "味方1人", "All allies": "味方全体", "From the start": "最初から",
         "Shops": "お店", "Crafting": "製作", "Battle drops": "戦闘ドロップ", "Quests": "クエスト", "Chests": "宝箱",
         "Spirit Ball": "星霊ボール", "Sunrise Isle": "旭日島", "Bright Moon Isle": "皓月島",
@@ -49,10 +49,10 @@ G = {
     },
     "ko": {
         "STR": "힘", "AGI": "민첩", "VIT": "체력", "INT": "지능", "DEX": "손재주", "SPR": "정신",
-        "Sword": "검", "Bow": "활", "Staff": "지팡이", "Wand": "완드", "Lance": "창", "Gauntlets": "건틀릿", "Whistle": "호루라기", "Wrench": "렌치",
+        "Sword": "검", "Bow": "활", "Staff": "지팡이", "Wand": "완드", "Lance": "창", "Knuckles": "너클", "Whistle": "호루라기", "Wrench": "렌치",
         "Self": "자신", "One foe": "적 하나", "All foes": "적 전체", "One ally": "아군 하나", "All allies": "아군 전체", "From the start": "처음부터",
         "Shops": "상점", "Crafting": "제작", "Battle drops": "전투 드롭", "Quests": "퀘스트", "Chests": "보물상자",
-        "Spirit Ball": "성령 볼", "Sunrise Isle": "욱일섬", "Bright Moon Isle": "호월섬",
+        "Spirit Ball": "성령 볼", "Sunrise Isle": "아침해섬", "Bright Moon Isle": "호월섬",
         "Combos and counters": "연타와 반격", "Wall and guard": "벽과 방어", "Sniping and volleys": "저격과 연사",
         "Elements and control": "속성과 방해", "Healing and blessings": "회복과 축복", "Catching and fighting with spirits": "성령 포획과 함께 싸우기",
         "Bursts and guard breaks": "연타와 방어 깨기", "Bombs and support": "폭탄과 지원",
@@ -66,7 +66,7 @@ G = {
         "Gadgets and devices that weaken foes and strengthen friends.": "도구와 장치로 적을 약하게, 아군을 강하게.",
         "Royal Sword Saint": "왕실 검성", "Holy Guardian": "성스러운 수호자", "Phantom Marksman": "환영의 사수", "Elemental Sage": "속성의 현자",
         "Starlight Priest": "별빛 사제", "Spirit Summoner": "성령 소환사", "Azure Dragon Fist": "청룡권", "Arcane Machinist": "비술 기공사",
-        "Duel at the Dojo": "도장 결투", "Reforging the Broken Blade": "부러진 검 다시 벼리기", "A Bout with Glan": "그랜과의 겨루기",
+        "Duel at the Dojo": "도장 결투", "Reforging the Broken Blade": "부러진 검 다시 벼리기", "A Bout with Glan": "글랜과의 겨루기",
         "The Mock Siege": "모의 공성전", "Caravan Escort": "상단 호위", "All Out Against Rasa": "라사와 전력 승부",
         "Night Hunt in the Maples": "단풍숲 밤사냥", "Shooting Down a Star": "별을 쏘아 떨어뜨리기", "Tracking the Poachers": "밀렵꾼 추적",
         "The Four Element Books": "사원소의 책", "Sealing the Astral Rift": "성계의 균열 봉인", "The Riddle of the Sealed Stacks": "봉인 서고의 수수께끼",

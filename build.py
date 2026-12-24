@@ -46,7 +46,7 @@ T = {
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
         "lede": "《星芽の物語：失落的四季島》是一款 Q 版的星靈養成回合制 RPG。帶著夥伴走過春、夏、秋、冬四座島，淨化被黑晶污染的守護星靈，把失落的循環找回來。",
-        "soon": "App Store 已上架", "soon_small": "iPhone 與 iPad，買斷制",
+        "soon": "App Store 已上架", "soon_small": "iPhone 與 iPad，免費下載",
         "store": "到 App Store 下載",
         "fb": "追蹤粉絲頁", "fb_wait": "粉絲頁準備中", "see": "先看看遊戲畫面",
         "isles": [
@@ -58,7 +58,7 @@ T = {
         "album_h": "再多看幾張", "prev": "上一張", "next": "下一張",
         "album": [("shot-capital.jpg", "星光王城的市集，路上都是別的旅人"), ("shot-battle.jpg", "技能命中的那一下"), ("shot-ranch.jpg", "自己的牧場"), ("shot-village.jpg", "晨露村，米露和奧托村長都住在這裡"), ("shot-starter.jpg", "第一位夥伴，三選一"), ("shot-dex.jpg", "星靈圖鑑")],
         "rest_h": "還有這些",
-        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 45 個 Game Center 成就", "一次買斷：沒有廣告，沒有 App 內購買", "繁體中文、简体中文、English、日本語、한국어，五種語言都有配音", "先在 iPhone 與 iPad 推出（iOS 16 以上），Android 和電腦版（Steam）準備中"],
+        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 45 個 Game Center 成就", "免費下載，沒有廣告，也沒有抽卡", "繁體中文、简体中文、English、日本語、한국어，五種語言都有配音", "先在 iPhone 與 iPad 推出（iOS 16 以上），Android 和電腦版（Steam）準備中"],
         "foot_nav": [("faq.html", "遊戲問答"), ("support.html", "支援與常見問題"), ("privacy.html", "隱私權政策")],
         "foot": "© 2026 星芽の物語製作團隊", "foot_small": "畫面為開發中版本，上架時可能有些不同。",
     },
@@ -71,7 +71,7 @@ T = {
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
         "lede": "Starbud Chronicles is a cute, turn-based RPG about raising spirits. Travel the isles of spring, summer, autumn and winter with your partners, purify the guardians tainted by dark crystal, and set the seasons turning again.",
-        "soon": "Out now on the App Store", "soon_small": "iPhone and iPad. Pay once.",
+        "soon": "Out now on the App Store", "soon_small": "iPhone and iPad. Free to download.",
         "store": "Get it on the App Store",
         "fb": "Follow on Facebook", "fb_wait": "Facebook page on its way", "see": "See the game first",
         "isles": [
@@ -83,7 +83,7 @@ T = {
         "album_h": "A few more", "prev": "Previous", "next": "Next",
         "album": [("shot-capital.jpg", "The market in Starlight Capital, with other travellers on the road"), ("shot-battle.jpg", "A skill landing"), ("shot-ranch.jpg", "Your own ranch"), ("shot-village.jpg", "Morningdew Village, home of Miru and Mayor Otto"), ("shot-starter.jpg", "Your first partner, one of three"), ("shot-dex.jpg", "The spirit dex")],
         "rest_h": "And also",
-        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 45 Game Center achievements", "Pay once: no ads, no in-app purchases", "Five languages, all voiced: Traditional and Simplified Chinese, English, Japanese and Korean", "iPhone and iPad first (iOS 16 or later); Android and a computer version on Steam are on the way"],
+        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 45 Game Center achievements", "Free to download, with no ads and no gacha", "Five languages, all voiced: Traditional and Simplified Chinese, English, Japanese and Korean", "iPhone and iPad first (iOS 16 or later); Android and a computer version on Steam are on the way"],
         "foot_nav": [("faq.html", "Game questions"), ("support.html", "Support and questions"), ("privacy.html", "Privacy policy")],
         "foot": "© 2026 The Starbud Chronicles team", "foot_small": "Pictures are from a build in development and may differ at release.",
     },
@@ -91,22 +91,22 @@ T = {
 
 SUPPORT = {
     "zh": ("支援與常見問題", [
-        ("什麼時候上架？", ["正在準備上架到 App Store。確定日期之後會在粉絲頁公告。"]),
+        ("什麼時候上架？", ["iPhone 和 iPad 版已經在 App Store 上架，搜尋「星芽の物語」就找得到。Android 和電腦版的消息會在粉絲頁公告。"]),
         ("可以在哪些裝置上玩？", ["iPhone 和 iPad，需要 iOS 16 以上，橫向畫面。"]),
         ("玩的時候需要網路嗎？", ["自己一個人玩不需要網路。", "和身邊的朋友一起玩，只要大家連到同一個 Wi-Fi、手機熱點，或在藍牙範圍內。", "用房間代碼和不在身邊的朋友遠距連線時，才需要網際網路。"]),
         ("和朋友連不起來怎麼辦？", ["請先確認每一台裝置的遊戲都更新到同一個版本，版本不同會連不上。", "用 Wi-Fi 時，請確認大家連的是同一個 Wi-Fi；第一次連線時，系統會問要不要允許「區域網路」或「藍牙」，請選允許。", "遠距連線時，請確認房間代碼沒有打錯，而且房主的房間還開著。"]),
         ("存檔放在哪裡？", ["存檔只放在你的裝置上，沒有雲端同步。刪除 App 會一起刪掉存檔，請留意。"]),
-        ("遊戲裡要另外花錢嗎？", ["不用。遊戲是買斷制，沒有廣告，也沒有 App 內購買。"]),
+        ("遊戲裡要另外花錢嗎？", ["不用。遊戲免費下載，沒有廣告，也沒有抽卡，整個故事和所有星靈都能靠玩得到。"]),
         ("公開房間裡遇到不當的玩家怎麼辦？", ["遠距連線的公開房間會讓不認識的玩家一起玩。第一次使用前要先同意公開房間守則：不可以用不雅或冒犯他人的名字，不可以騷擾別人。", "看到違規的玩家，請在房間列表或房間裡按他旁邊的「檢舉」。檢舉會送給製作團隊，我們會在 24 小時內處理，違規的玩家會被停止使用公開房間。", "檢舉的同時，對方會加進你的封鎖名單：他進不了你開的房間，他開的公開房間也不會出現在你的列表。隊長還可以直接把人移出隊伍。", "不雅的名字會被遊戲自動擋下；別人看到的會是星號。"]),
         ("怎麼聯絡我們？", ["請到粉絲頁留言或傳訊息給我們。回報問題時，如果能附上裝置型號、系統版本和畫面截圖，我們會比較快找到原因。"]),
     ]),
     "en": ("Support and questions", [
-        ("When does it come out?", ["We are preparing the App Store release. The date will be announced on the Facebook page once it is set."]),
+        ("When does it come out?", ["The iPhone and iPad version is out now on the App Store. News about Android and the computer version will be on the Facebook page."]),
         ("Which devices can I play on?", ["iPhone and iPad with iOS 16 or later, in landscape."]),
         ("Do I need the internet to play?", ["Not when you play alone.", "To play with friends nearby, everyone only needs to be on the same Wi-Fi or phone hotspot, or within Bluetooth range.", "The internet is needed only when you use a room code to link with friends who are far away."]),
         ("I cannot connect with my friends.", ["First check that every device has the same version of the game. Different versions cannot link.", "On Wi-Fi, check that everyone is on the same network. The first time you link, the system asks whether to allow Local Network or Bluetooth: choose Allow.", "With a room code, check the code for typos and that the host's room is still open."]),
         ("Where is my save kept?", ["Only on your device. There is no cloud sync, and deleting the app deletes the save with it."]),
-        ("Is there anything else to pay for?", ["No. You pay once. There are no ads and no in-app purchases."]),
+        ("Is there anything else to pay for?", ["No. The game is free to download, with no ads and no gacha. The whole story and every spirit can be earned by playing."]),
         ("What if I meet a badly behaved player in a public room?", ["Public rooms in far-away play let people who do not know each other play together. Before the first use you agree to the public room rules: no obscene or offensive names, and no harassing other players.", "If someone breaks the rules, tap Report next to them in the room list or in the room. Reports go to the team; we act on them within 24 hours, and players who break the rules are removed from public rooms.", "Reporting also adds the player to your block list: they cannot join rooms you host, and their public rooms no longer appear in your list. A host can also remove a player from the party.", "Offensive names are stopped by the game; other players see them as stars."]),
         ("How do I reach you?", ["Leave a comment or send us a message on the Facebook page. When reporting a problem, the device model, system version and a screenshot help us find the cause faster."]),
     ]),
@@ -132,7 +132,7 @@ FAQ = {
         ("怎麼騎星靈？", ["劇情開放騎乘之後，讓一隻可以騎的星靈當出戰的第一隻，地圖上就會出現「騎乘」按鈕。牠的親密度要到 300 才肯讓你騎。騎著走比較快。"]),
         ("一場戰鬥有回合限制嗎？", ["有。一般戰鬥最多 40 回合，首領戰和試煉塔的守護者（每 5 層一次）最多 80 回合。畫面左上角會寫現在是第幾回合。", "打滿還沒分出勝負，隊伍就會撤退，不算打贏，也沒有經驗和戰利品。在野外會留在原地，體力和 MP 維持剩下的量；在試煉塔算挑戰失敗。", "常常打滿的話，先解決會補血的敵人、多用對方怕的屬性，或提升等級和裝備；也可以和朋友組隊，或雇用旅人幫忙。"]),
         ("逃跑一直失敗怎麼辦？", ["逃跑成功率看速度，你的隊伍比對手快就容易逃。每失敗一次，下一次的成功率會再高一點。首領戰和試煉不能逃跑。"]),
-        ("採集點為什麼不能採了？", ["採過的地方要等一陣子才會長回來（遊戲裡的一天，大約 24 分鐘）。長回來之前，走過去不會出現「採集」。"]),
+        ("採集點為什麼不能採了？", ["採過的地方要等 1 分鐘才會長回來。長回來之前，走過去不會出現「採集」。釣點不用等，可以在原地一直釣。"]),
         ("怎麼換別的角色玩？", ["打開選單的「存檔／換角」頁，按「回主選單（換角色）」。會先自動存檔，之後可以選別的角色，或開新的旅程。"]),
     ]),
     "en": ("Game questions", [
@@ -153,7 +153,7 @@ FAQ = {
         ("How do I ride a spirit?", ["Once riding opens in the story, put a spirit that can be ridden first in your party and a Ride button appears on the map. It lets you ride once its bond reaches 300. Riding is faster than walking."]),
         ("Is there a limit on rounds in a fight?", ["Yes. An ordinary fight lasts up to 40 rounds. Boss fights and the Trial Tower's guardians (every 5th floor) last up to 80. The top left of the screen shows the current round.", "If nobody has won by then, your party falls back. It does not count as a win and gives no experience or loot. In the wild you stay where you are with the HP and MP you had left; in the Trial Tower it counts as a failed attempt.", "If you often run out of rounds, take down foes that heal first, use elements they are weak to, or raise your level and gear. You can also team up with friends or hire a traveller."]),
         ("I keep failing to run away.", ["Your chance depends on speed: the faster your party is than the foes, the easier it is. Every failed try makes the next one a little likelier. You cannot run from bosses or trials."]),
-        ("Why can I not gather from a spot?", ["A spot you have gathered from takes a while to grow back (one in-game day, about 24 minutes). Until then, walking up to it does not offer Gather."]),
+        ("Why can I not gather from a spot?", ["A spot you have gathered from takes one minute to grow back. Until then, walking up to it does not offer Gather. Fishing spots need no wait: you can keep fishing where you stand."]),
         ("How do I play another character?", ["Open the Save / Switch page of the menu and press Back to the main menu. The game saves first; then you can choose another character or start a new journey."]),
     ]),
 }
@@ -917,8 +917,8 @@ def spirits_page(lang):
         e(k["hidden_h"]), e(k["hidden_p"] % c["hidden"]), "".join('<article class="sp q"><span>？</span><div><h3>？？？</h3></div></article>' for _ in range(c["hidden"]))))
     out.append('<section class="cls" id="pages"><h2>%s</h2><p>%s</p><div class="sp-grid">%s</div></section>' % (
         e(k["pages_h"]), e(k["pages_p"]), "".join(plain_card(h, k["pages_at"] % h["isle"][li]) for h in d["pages"])))
-    out.append('<section class="cls" id="house"><h2>%s</h2><p>%s</p><p>%s</p><div class="sp-grid">%s</div></section>' % (
-        e(k["house_h"]), e(k["house_p"] % c["house"]), e(k["house_119"]), "".join(plain_card(h, evo_line(h["evo"]) if h["evo"] else "") for h in d["house"])))
+    out.append('<section class="cls" id="house"><h2>%s</h2><p>%s</p><div class="sp-grid">%s</div></section>' % (
+        e(k["house_h"]), e(k["house_p"] % c["house"]), "".join(plain_card(h, evo_line(h["evo"]) if h["evo"] else "") for h in d["house"])))
     out.append("""<script>
 (function(){var g=document.querySelector('.sp-grid'),cards=[].slice.call(g.querySelectorAll('.sp')),c=document.querySelector('.filters .count'),isle='all',el='all';
 function show(){var n=0;cards.forEach(function(a){var ok=(isle==='all'||(' '+a.dataset.isle+' ').indexOf(' '+isle+' ')>=0)&&(el==='all'||(' '+a.dataset.el+' ').indexOf(' '+el+' ')>=0);a.hidden=!ok;if(ok)n++;});c.textContent=c.dataset.tpl.replace('%s',n);}
