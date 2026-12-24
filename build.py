@@ -50,10 +50,10 @@ T = {
         "store": "到 App Store 下載",
         "fb": "追蹤粉絲頁", "fb_wait": "粉絲頁準備中", "see": "先看看遊戲畫面",
         "isles": [
-            ("spring", "春", "在路上遇見星靈", "超過 150 隻星靈住在草原、沙海和雪原上。用星靈球收服牠們，餵食、相處，看著牠們一段一段進化。運氣好的話，還會遇到顏色不一樣的稀有個體。", "shot-spring.jpg", "丟出星靈球的那一刻", "戰鬥中丟出星靈球：櫻花樹下的草地上，一顆紅色的球飛向野生星靈"),
-            ("summer", "夏", "選一條自己的路", "劍士、騎士、弓箭手、魔法師、牧師、馴獸師、武鬥家、工匠，8 種職業各有導師和轉職試煉。戰鬥是回合制的：你和星靈並肩出招，屬性相剋會決定勝負。", "shot-summer.jpg", "夏島的沙海", "沙海：主角帶著火龍星靈走在沙丘上，遠處有旅人和野生星靈"),
+            ("spring", "春", "在路上遇見星靈", "超過 150 隻星靈住在草原、沙海和雪原上。用星靈球收服牠們，餵食、相處，看著牠們一段一段進化。運氣好的話，還會遇到顏色不一樣的稀有個體。", "shot-spring.jpg", "丟出星靈球的那一刻", "戰鬥中丟出星靈球：櫻花樹下的草地上，一顆藍色的球飛向野生星靈"),
+            ("summer", "夏", "選一條自己的路", "劍士、騎士、弓箭手、魔法師、牧師、馴獸師、武鬥家、工匠，8 種職業各有導師和轉職試煉。戰鬥是回合制的：你和星靈並肩出招，屬性相剋會決定勝負。", "shot-summer.jpg", "夏島的沙海", "沙海：主角帶著日輪火鳳走在沙丘上，身邊有寶箱和採集點，遠處是營火和野生星靈"),
             ("autumn", "秋", "冒險之外的日子", "料理、製藥、鍛造、裁縫、工藝、釣魚，想做什麼就做什麼。你還有一座自己的牧場：種田、孵蛋、擺家具，留在倉庫的星靈也會出門打工。", "shot-autumn.jpg", "秋島的金楓村", "金楓村：石板路、枯山水庭園和滿地的紅葉，村民站在路邊"),
-            ("winter", "冬", "和朋友一起走", "最多 4 個人一起探索、合作挑戰頭目、友誼對戰、交換道具和星靈。在同一個 Wi-Fi、手機熱點或藍牙範圍內就能連；朋友不在身邊，就用房間代碼遠距連線。不用註冊帳號；遠距連線時還能開隊伍語音，邊玩邊聊。", "shot-winter.jpg", "冬島的極地雪原", "極地雪原：主角帶著火龍星靈走在雪地上，旁邊有雪人、寶箱和別的旅人"),
+            ("winter", "冬", "和朋友一起走", "最多 4 個人一起探索、合作挑戰頭目、友誼對戰、交換道具和星靈。在同一個 Wi-Fi、手機熱點或藍牙範圍內就能連；朋友不在身邊，就用房間代碼遠距連線。不用註冊帳號；遠距連線時還能開隊伍語音，邊玩邊聊。", "shot-winter.jpg", "冬島的永夜雪原", "永夜雪原：主角帶著極地狼王走在雪地上，旁邊有雪人、寶箱和野生星靈"),
         ],
         "album_h": "再多看幾張", "prev": "上一張", "next": "下一張",
         "album": [("shot-capital.jpg", "星光王城的市集，路上都是別的旅人"), ("shot-battle.jpg", "技能命中的那一下"), ("shot-ranch.jpg", "自己的牧場"), ("shot-village.jpg", "晨露村，米露和奧托村長都住在這裡"), ("shot-starter.jpg", "第一位夥伴，三選一"), ("shot-dex.jpg", "星靈圖鑑")],
@@ -76,9 +76,9 @@ T = {
         "fb": "Follow on Facebook", "fb_wait": "Facebook page on its way", "see": "See the game first",
         "isles": [
             ("spring", "Spring", "Meet spirits on the road", "Over 150 spirits live on the meadows, dunes and snowfields. Catch them, feed them, spend time with them, and watch them evolve stage by stage. With luck you will meet a rare one in different colours.", "shot-spring.jpg", "The moment a spirit ball is thrown", "A spirit ball in mid-air during a battle, flying at a wild spirit on a meadow under cherry trees"),
-            ("summer", "Summer", "Choose your own path", "Swordsman, Knight, Archer, Mage, Priest, Tamer, Monk and Artisan: 8 classes, each with a mentor and trials to advance. Battles are turn-based. You and your spirit act side by side, and elements decide who has the edge.", "shot-summer.jpg", "The Sand Sea on the Summer Isle", "The Sand Sea: the hero walks the dunes with a fire dragon spirit, travellers and wild spirits in the distance"),
+            ("summer", "Summer", "Choose your own path", "Swordsman, Knight, Archer, Mage, Priest, Tamer, Monk and Artisan: 8 classes, each with a mentor and trials to advance. Battles are turn-based. You and your spirit act side by side, and elements decide who has the edge.", "shot-summer.jpg", "The Sand Sea on the Summer Isle", "The Sand Sea: the hero walks the dunes with a phoenix spirit, past a chest and gathering spots, with a campfire and wild spirits in the distance"),
             ("autumn", "Autumn", "A life beyond adventure", "Cook, brew, smith, tailor, craft and fish, whichever you feel like. You also get a ranch of your own: farm it, hatch eggs, furnish it, and let the spirits in storage go out to work.", "shot-autumn.jpg", "Golden Maple Village on the Autumn Isle", "Golden Maple Village: stone paths, a raked garden and red leaves everywhere, villagers standing by the road"),
-            ("winter", "Winter", "Travel with friends", "Up to 4 players explore together, take on bosses in co-op, have friendly matches and trade items and spirits. Connect on the same Wi-Fi, a phone hotspot or Bluetooth, or use a room code when your friends are far away. No account to register, and in far-away play the party can talk by voice as they go.", "shot-winter.jpg", "The Polar Snowfield on the Winter Isle", "The Polar Snowfield: the hero walks through the snow with a fire dragon spirit, past a snowman, chests and other travellers"),
+            ("winter", "Winter", "Travel with friends", "Up to 4 players explore together, take on bosses in co-op, have friendly matches and trade items and spirits. Connect on the same Wi-Fi, a phone hotspot or Bluetooth, or use a room code when your friends are far away. No account to register, and in far-away play the party can talk by voice as they go.", "shot-winter.jpg", "The Endless Night Snowfield on the Winter Isle", "The Endless Night Snowfield: the hero walks through the snow with a wolf spirit, past a snowman, chests and wild spirits"),
         ],
         "album_h": "A few more", "prev": "Previous", "next": "Next",
         "album": [("shot-capital.jpg", "The market in Starlight Capital, with other travellers on the road"), ("shot-battle.jpg", "A skill landing"), ("shot-ranch.jpg", "Your own ranch"), ("shot-village.jpg", "Morningdew Village, home of Miru and Mayor Otto"), ("shot-starter.jpg", "Your first partner, one of three"), ("shot-dex.jpg", "The spirit dex")],
@@ -230,8 +230,8 @@ def bar(t, lang, depth, page):
     # on a phone the page links fold into one 「選單」 button (no script: a <details>), next to the language menu
     menu = '<details class="menu"><summary>%s</summary><div>%s</div></details>' % (MENU_WORD[lang], "".join(links))
     return ('<header class="bar"><a class="home" href="%s"><img src="%sassets/favicon.png" alt="" width="40" height="40"><span>%s</span></a>'
-            '<nav aria-label="%s"><span class="links">%s</span>%s%s%s</nav></header>') % (
-        "index.html" if page != "index.html" else "#top", up, e(t["home"]), t.get("site", "Site"), "".join(links), find_link(lang, page), menu, lang_menu(lang, depth, page))
+            '<nav aria-label="%s"><span class="links">%s</span>%s%s%s</nav></header>%s') % (
+        "index.html" if page != "index.html" else "#top", up, e(t["home"]), t.get("site", "Site"), "".join(links), find_link(lang, page), menu, lang_menu(lang, depth, page), "" if page == "index.html" else notice(lang))
 
 
 def find_link(lang, page):
@@ -274,6 +274,20 @@ def lang_menu(lang, depth, page):
     return '<details class="langs"><summary>%s</summary><div>%s</div></details>' % (e(LANG_NAME[lang]), items)
 
 
+# 2026-12-25 (Jaychen: 「先更新官網」): the site is ahead of the stores while 1.0.9 is in review. "" takes the line away.
+NOTICE = {
+    "zh": "這裡寫的是 1.0.9 版的內容。新版正在審核，通過後就能更新；商店等新功能也從那一版開始。",
+    "en": "These pages describe version 1.0.9, which is in review. Once it is approved you can update; the Shop and the other new things start with it.",
+    "ja": "このサイトの内容はバージョン1.0.9のものです。いま審査中で、承認されるとアップデートできます。ショップなどの新機能もそのバージョンからです。",
+    "ko": "이 사이트는 1.0.9 버전 내용입니다. 지금 심사 중이며 승인되면 업데이트할 수 있습니다. 상점 등 새 기능도 그 버전부터입니다.",
+    "zh-cn": "这里写的是 1.0.9 版的内容。新版正在审核，通过后就能更新；商店等新功能也从那一版开始。",
+}
+
+
+def notice(lang):
+    return '<p class="notice">%s</p>' % e(NOTICE[lang]) if NOTICE.get(lang) else ""
+
+
 def fb_button(t, cls="btn"):
     if FB_URL:
         return '<a class="%s" href="%s" rel="noopener">%s</a>' % (cls, FB_URL, e(t["fb"]))
@@ -302,6 +316,7 @@ def index(lang):
     out.append('<section class="opening"><div class="wrap"><div><h1>%s</h1><p class="lede">%s</p></div>'
                '<div><p class="soon">%s<small>%s</small></p><div class="cta">%s%s<a class="btn quiet" href="#isles">%s</a></div></div></div></section>' % (
                    e(t["h1"]), e(t["lede"]), e(t["soon"]), e(t["soon_small"]), store, fb_button(t), e(t["see"])))
+    out.append(notice(lang))
     out.append('<main id="isles">')
     for tone, seal, h, p, img, cap, alt in t["isles"]:
         seal_cls = "seal" if len(seal) == 1 else "seal word"

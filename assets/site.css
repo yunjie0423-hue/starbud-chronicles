@@ -97,6 +97,9 @@ p { margin: 0; }
 .page .bar .langs[open] summary, .page .bar .langs summary:hover { background: rgba(255, 255, 255, 0.28); }
 .bar .langs summary:focus-visible { outline: 3px solid #ffd76a; outline-offset: 2px; }
 
+/* the site is ahead of the stores: one line under the bar */
+.notice { margin: 0; padding: 10px clamp(16px, 4vw, 40px); background: #ffe9ad; color: var(--ink); font-size: 15px; line-height: 1.6; text-align: center; }
+
 /* ---- hero: the key art, the game's own logo standing in its sky */
 .hero { position: relative; background: #cdb7ee; overflow: hidden; }
 .hero .art { width: 100%; aspect-ratio: 16 / 9; max-height: 92vh; object-fit: cover; object-position: 30% 60%; }
