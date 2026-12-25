@@ -10,6 +10,8 @@ FB_URL is the fan page; while it is empty the buttons say the page is on its way
 STORE_URL is the App Store page; while it is empty the site says "coming soon".
 """
 import html
+import datetime
+from news import NEWS, SCRIPT as NEWS_SCRIPT, W as NEWS_W
 import json
 import os
 
@@ -312,6 +314,8 @@ def index(lang):
                '<div><p class="soon">%s<small>%s</small></p><div class="cta">%s%s<a class="btn quiet" href="#isles">%s</a></div></div></div></section>' % (
                    e(t["h1"]), e(t["lede"]), e(t["soon"]), e(t["soon_small"]), store, fb_button(t), e(t["see"])))
     out.append(notice(lang))
+    out.append('<section class="latest"><div class="wrap"><h2>%s</h2><div class="row">%s</div><p class="go"><a href="news.html">%s</a></p></div></section>' % (
+        e(NEWS_W[lang]["title"]), news_items(lang, up, 3), e(NEWS_W[lang]["all"])))
     out.append('<main id="isles">')
     for tone, seal, h, p, img, cap, alt in t["isles"]:
         seal_cls = "seal" if len(seal) == 1 else "seal word"
@@ -348,6 +352,7 @@ def index(lang):
   });
 })();
 </script>""")
+    out.append(NEWS_SCRIPT % 3)
     out.append("</body>\n</html>\n")
     return "\n".join(out)
 
@@ -989,6 +994,31 @@ def text_page(lang, page, k):
     return "\n".join(out)
 
 
+def news_items(lang, up, level):
+    """Every entry; the ones whose day has not come are hidden (news.SCRIPT shows them in time)."""
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).date().isoformat()
+    where = {"fb": FB_URL, "store": STORE_URL}
+    out = []
+    for n in NEWS:
+        h, paras = n[lang]
+        link = ""
+        if n.get("link"):
+            to, word = n["link"]
+            link = '<p class="go"><a href="%s">%s</a></p>' % (where.get(to, to), e(word[lang]))
+        ans = '<details><summary>%s</summary><p>%s</p></details>' % (e(NEWS_W[lang]["answer"]), e(n["answer"][lang])) if n.get("answer") else ""
+        out.append('<article class="news" id="%s" data-from="%s"%s><img src="%sassets/%s" alt="" width="800" height="%d" loading="lazy"><div><time datetime="%s">%s</time><h%d>%s</h%d>%s%s%s</div></article>' % (
+            n["id"], n["from"], " hidden" if n["from"] > today else "", up, n["pic"], 800 if n["pic"].startswith("news/") else 450,
+            n["from"], n["from"].replace("-", "/"), level, e(h), level, "".join("<p>%s</p>" % e(x) for x in paras), ans, link))
+    return "".join(out)
+
+
+def news_page(lang):
+    t, k, depth = T[lang], NEWS_W[lang], depth_of(lang)
+    return "\n".join([head(t, lang, _title(t, k, lang), k["desc"], depth, "news.html"), '<body class="page news-page">', bar(t, lang, depth, "news.html"),
+                      '<main><div class="wrap"><h1>%s</h1><p class="lede">%s</p>%s</div></main>' % (e(k["title"]), e(k["lede"]), news_items(lang, "../" * depth, 2)),
+                      foot(t, lang, depth, "news.html"), NEWS_SCRIPT % 999, "</body>\n</html>\n"])
+
+
 # ---------------------------------------------------------------- the other languages
 
 CN = Table("zh-cn")
@@ -1041,6 +1071,15 @@ GLOSS_L = {"zh": [(g[0], g[1]) for g in GLOSS], "en": [(g[2], g[3]) for g in GLO
 GLOSS_L["zh-cn"] = _conv(GLOSS_L["zh"])
 
 
+NEWS_W["zh-cn"] = _conv(NEWS_W["zh"])
+for _n in NEWS:
+    _n["zh-cn"] = _conv(_n["zh"])
+    if _n.get("link"):
+        _n["link"][1]["zh-cn"] = _conv(_n["link"][1]["zh"])
+    if _n.get("answer"):
+        _n["answer"]["zh-cn"] = _conv(_n["answer"]["zh"])
+for _l in LANGS:
+    T[_l]["nav"].insert(0, ("news.html", NEWS_W[_l]["title"]))
 FILM_FILE = {"zh": "intro_zh-Hant", "zh-cn": "intro_zh-Hans", "en": "intro_en", "ja": "intro_ja", "ko": "intro_ko"}
 FILM_T = {
     "zh": ("一分鐘看遊戲", "騎著星靈走過四季、回合制戰鬥、家寵和稀有的蓬蓬雲，都是遊戲裡實際錄下來的畫面。"),
@@ -1051,7 +1090,7 @@ FILM_T = {
 FILM_T["zh-cn"] = _conv(FILM_T["zh"])
 for _l, _w in (("zh", "影片"), ("zh-cn", "视频"), ("en", "Video"), ("ja", "動画"), ("ko", "영상")):
     if os.path.exists(os.path.join(ROOT, "assets", "video", FILM_FILE[_l] + ".mp4")):
-        T[_l]["nav"].insert(2, ("#film", _w))
+        T[_l]["nav"].insert(3, ("#film", _w))
 
 
 def main():
@@ -1074,6 +1113,7 @@ def main():
             "faq.html": plain(lang, "faq.html", FAQ[lang][0], "", FAQ[lang][1], True),
             "privacy.html": plain(lang, "privacy.html", PRIVACY[lang][0], PRIVACY[lang][1], PRIVACY[lang][2], False),
             "search.html": search_page(lang),
+            "news.html": news_page(lang),
         }
         for name, text in pages.items():
             with open(os.path.join(base, name), "w", encoding="utf-8") as f:
