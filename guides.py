@@ -83,7 +83,7 @@ RAISE_T = {
                ("plus", "星靈強化", [
                    "重複抓到的星靈可以拿來強化同一條進化線的星靈。每強化一級，全部能力 +3%，最高 +10，和裝備一樣。",
                    "成功率：+1 一定成功，+2 是 90%，+3 是 75%，+4 是 60%，+5 是 45%，+6 是 35%，+7 是 25%，+8 是 15%，+9 是 10%，+10 只有 5%。不論成功或失敗，拿去當素材的那隻都會離開；失敗時等級不會掉。",
-                   "在選單「星靈」頁選一隻按「強化」；也可以打開背包的「星靈」分頁，每隻都標了目前的 +N，可以強化的會標「可強化」，還能依「同系列」或「等級」排序，從那裡直接強化。",
+                   "在選單「星靈」頁選一隻按「強化」；也可以打開背包的「星靈」分頁，每隻都標了目前的 +N，可以強化的角落會有金色小箭頭，還能依「同系列」或「等級」排序，從那裡直接強化。",
                    "自己孵出來的星靈也可以當素材，稀有星靈也不例外。"]),
                ("hatch", "孵蛋", [
                    "完成第四章之後，牧場會開放孵蛋屋。選兩隻 Lv.15 以上、親密度 100 以上的星靈，付 300 金幣，就會得到一顆蛋，孵出來的是其中一隻那條進化線的第一型態。",
@@ -93,7 +93,8 @@ RAISE_T = {
                ("house", "家寵", [
                    "家寵是 5 個家裡常見的寵物系列：胖橘貓、法鬥、柴犬、博美和貴賓，各有 3 個型態，越長越圓。",
                    "免費的方法：完成轉職試煉後，找晨露村星靈用品店的芙蘭，採 10 株晨露草給她，就能從五隻裡選一隻，每個存檔選一次。和朋友連線爬試煉塔也有機會遇到。想直接帶回家，或五隻都要，可以到選單的「商店」買；買的家寵不佔免費的那一次。",
-                   "家寵不能孵蛋，但可以和朋友交易。換到朋友的同系列家寵，就能拿來強化自己的家寵，這是家寵變強的路。"]),
+                   "家寵不能孵蛋，但可以和朋友交易。換到朋友的同系列家寵，就能拿來強化自己的家寵。",
+                   "在「商店」買過的家寵，按鈕會變成「再買」，可以多買幾隻同樣的來強化：iPhone 和 iPad 一次選 1 到 10 隻，Android 在 Google Play 的付款畫面選數量。強化每次用掉一隻，付款前會先列出每一級的成功率；沒成功也會用掉那一隻，但等級不會掉。加買的家寵不能和朋友交易。"]),
                ("rare", "稀有、隱藏與異色星靈", [
                    "稀有星靈每種屬性兩種，一共 14 種，只會偶爾在野外出現。牠們沒有進化，但到 Lv.60 會變成第二形態「極・」：身體大 1.3 倍、基礎能力 +20%、成長 +6%，最多可以會 6 招。",
                    "有些星靈不會在地圖上走來走去，而是藏在野外，走了一段路才會跳出來，叫做「暗雷」。暗雷不等於稀有，詳細說明在下一節。",
@@ -139,7 +140,7 @@ RAISE_T = {
                ("plus", "Strengthening spirits", [
                    "A spirit caught twice can strengthen another of the same evolution line. Each step adds 3% to every stat, up to +10, the same as equipment.",
                    "Chances: +1 always works, +2 is 90%, +3 is 75%, +4 is 60%, +5 is 45%, +6 is 35%, +7 is 25%, +8 is 15%, +9 is 10% and +10 only 5%. The spirit given leaves whether it works or not; a failure never lowers the level reached.",
-                   "Pick a spirit on the Spirits page of the menu and press Strengthen. Or open the Spirits tab of the bag: each spirit shows its +N, the ones that can be strengthened are marked, the list can be sorted by series or level, and you can strengthen from there.",
+                   "Pick a spirit on the Spirits page of the menu and press Strengthen. Or open the Spirits tab of the bag: each spirit shows its +N, the ones that can be strengthened have a small gold arrow in the corner, the list can be sorted by series or level, and you can strengthen from there.",
                    "Spirits you hatched yourself can be given too, rare ones included."]),
                ("hatch", "Eggs", [
                    "After Chapter 4 the ranch opens its hatchery. Choose two spirits at Lv.15 or above with bond 100 or more and pay 300 gold for an egg; it hatches into the first form of one parent's line.",
@@ -149,7 +150,8 @@ RAISE_T = {
                ("house", "House pets", [
                    "House pets are five lines of everyday pets: a chubby ginger cat, a French bulldog, a Shiba, a Pomeranian and a poodle, each with 3 forms that grow rounder.",
                    "To get one free, finish your class trial, then bring 10 Morningdew Grass to Fran at the spirit shop in Morningdew Village and choose one of the five, once per save. Climbing the Trial Tower with friends can also bring one. To take one home at once, or to have all five, buy them in the Shop in the menu; those do not use up your free choice.",
-                   "House pets cannot lay eggs, but they can be traded with friends. Trade for a friend's house pet of the same line and you can use it to strengthen your own: that is how a house pet grows stronger."]),
+                   "House pets cannot lay eggs, but they can be traded with friends. Trade for a friend's house pet of the same line and you can use it to strengthen your own.",
+                   "Once you have bought a house pet in the Shop, its button turns into Buy more, so you can buy more of the same one for strengthening: 1 to 10 at a time on iPhone and iPad, while on Android you choose the number in Google Play's payment window. Each try uses up one, and the success rate of every step is shown before you pay. A failed try uses it up too, but the level never drops. Extra house pets cannot be traded."]),
                ("rare", "Rare, hidden and shiny spirits", [
                    "There are 14 rare spirits, two of each element, that only now and then appear in the wild. They do not evolve, but at Lv.60 they take a second form, “Prime”: 1.3 times the size, base stats +20%, growth +6%, and up to 6 moves.",
                    "Some spirits never walk around on the map: they hide in the fields and jump out after you have walked a while. That is a random encounter, which is not the same as rare; the next section explains it.",
@@ -195,7 +197,7 @@ RAISE_T = {
                ("plus", "星霊の強化", [
                    "2匹目以降に捕まえた星霊で、同じ進化系統の星霊を強化できます。1段階ごとに全能力+3%、装備と同じく最大+10。",
                    "成功率は、+1が必ず成功、+2が90%、+3が75%、+4が60%、+5が45%、+6が35%、+7が25%、+8が15%、+9が10%、+10はたった5%。成功しても失敗しても、素材にした星霊はいなくなります。失敗しても強化段階は下がりません。",
-                   "メニューの「星霊」ページで星霊を選んで「強化」。バッグの「星霊」タブからもできます。いまの+Nと「強化できる」が表示され、「同じ系統」や「レベル」で並べかえて、そのまま強化できます。",
+                   "メニューの「星霊」ページで星霊を選んで「強化」。バッグの「星霊」タブからもできます。いまの+Nが表示され、強化できる星霊には角に小さな金色の矢印がつきます。「同じ系統」や「レベル」で並べかえて、そのまま強化できます。",
                    "自分でふ化させた星霊も素材にできます。レア星霊も同じです。"]),
                ("hatch", "タマゴ", [
                    "第4章を終えると、牧場のふ化小屋がひらきます。Lv.15以上、なかよし度100以上の星霊を2匹えらんで300ゴールドはらうと、タマゴがもらえます。生まれるのは、どちらかの進化系統の最初の姿です。",
@@ -205,7 +207,8 @@ RAISE_T = {
                ("house", "家ペット", [
                    "家ペットは、身近なペット5系統。ぽっちゃり茶トラ、フレンチブルドッグ、柴犬、ポメラニアン、プードルで、それぞれ3つの姿があり、育つほど丸くなります。",
                    "無料でもらう方法：転職の試練のあと、朝露村の星霊用品店のフランに朝露草を10本わたすと、5匹から1匹選べます（セーブデータごとに1回）。友だちと試練の塔にのぼっても出会えることがあります。すぐに連れて帰りたいとき、5匹そろえたいときは、メニューの「ショップ」で買えます。買った家ペットは無料の1回には数えません。",
-                   "家ペットはタマゴを作れませんが、友だちと交換できます。友だちの同じ系統の家ペットと交換すれば、自分の家ペットの強化に使えます。これが家ペットを強くする方法です。"]),
+                   "家ペットはタマゴを作れませんが、友だちと交換できます。友だちの同じ系統の家ペットと交換すれば、自分の家ペットの強化に使えます。",
+                   "「ショップ」で買った家ペットは、ボタンが「買い足す」に変わり、同じ家ペットを強化用に追加で買えます。iPhoneとiPadでは一度に1〜10匹、AndroidではGoogle Playの支払い画面で数を選びます。強化は1回に1匹使い、段階ごとの成功率は支払いの前に表示されます。失敗してもその1匹はなくなりますが、段階は下がりません。追加で買った家ペットは交換できません。"]),
                ("rare", "レア、隠し、色違いの星霊", [
                    "レア星霊は各属性2種ずつ、全部で14種。野外でたまにしか現れません。進化はしませんが、Lv.60で第二形態「極・」になります。体が1.3倍、基礎能力+20%、成長+6%、技は6つまで覚えられます。",
                    "マップの上を歩いていない星霊もいます。野外に隠れていて、しばらく歩くと飛び出してきます。これがランダムエンカウントで、レアとは別のものです。くわしくは次の節で。",
@@ -251,7 +254,7 @@ RAISE_T = {
                ("plus", "성령 강화", [
                    "두 번째로 포획한 성령으로 같은 진화 계통의 성령을 강화할 수 있습니다. 한 단계마다 모든 능력치 +3%, 장비와 같이 최대 +10입니다.",
                    "성공률은 +1은 반드시 성공, +2는 90%, +3은 75%, +4는 60%, +5는 45%, +6은 35%, +7은 25%, +8은 15%, +9는 10%, +10은 겨우 5%입니다. 성공하든 실패하든 재료로 쓴 성령은 떠납니다. 실패해도 강화 단계는 내려가지 않습니다.",
-                   "메뉴의 「성령」 페이지에서 성령을 고르고 「강화」를 누르세요. 가방의 「성령」 탭에서도 할 수 있습니다. 지금의 +N과 「강화 가능」이 표시되고, 「같은 계열」이나 「레벨」로 정렬해서 바로 강화할 수 있습니다.",
+                   "메뉴의 「성령」 페이지에서 성령을 고르고 「강화」를 누르세요. 가방의 「성령」 탭에서도 할 수 있습니다. 지금의 +N이 표시되고, 강화할 수 있는 성령은 모서리에 작은 금색 화살표가 붙습니다. 「같은 계열」이나 「레벨」로 정렬해서 바로 강화할 수 있습니다.",
                    "직접 부화시킨 성령도 재료로 쓸 수 있습니다. 희귀 성령도 마찬가지입니다."]),
                ("hatch", "알", [
                    "제4장을 마치면 목장의 부화장이 열립니다. Lv.15 이상, 친밀도 100 이상인 성령 두 마리를 고르고 300골드를 내면 알을 받습니다. 태어나는 건 둘 중 한쪽 진화 계통의 첫 번째 모습입니다.",
@@ -261,7 +264,8 @@ RAISE_T = {
                ("house", "반려동물", [
                    "반려동물은 주변에서 흔히 보는 애완동물 5계통입니다. 통통한 치즈 고양이, 프렌치 불도그, 시바견, 포메라니안, 푸들이며 각각 3가지 모습이 있고 클수록 동글동글해집니다.",
                    "무료로 얻는 방법: 전직 시련을 마친 뒤 아침이슬 마을 성령 용품점의 프랑에게 아침이슬풀 10개를 가져다주면 다섯 마리 중 한 마리를 고를 수 있습니다(저장 데이터마다 한 번). 친구와 함께 시련의 탑을 오르다 만날 수도 있습니다. 바로 데려오고 싶거나 다섯 마리를 모두 갖고 싶다면 메뉴의 「상점」에서 살 수 있습니다. 산 반려동물은 무료 선택 횟수에 들어가지 않습니다.",
-                   "반려동물은 알을 만들 수 없지만 친구와 교환할 수 있습니다. 친구의 같은 계통 반려동물과 교환하면 내 반려동물 강화에 쓸 수 있습니다. 이것이 반려동물을 강하게 만드는 방법입니다."]),
+                   "반려동물은 알을 만들 수 없지만 친구와 교환할 수 있습니다. 친구의 같은 계통 반려동물과 교환하면 내 반려동물 강화에 쓸 수 있습니다.",
+                   "「상점」에서 산 반려동물은 버튼이 「더 사기」로 바뀌어, 강화에 쓸 같은 반려동물을 더 살 수 있습니다. iPhone과 iPad에서는 한 번에 1~10마리, Android에서는 Google Play 결제 화면에서 수량을 고릅니다. 강화는 한 번에 한 마리를 쓰고, 단계별 성공률은 결제 전에 표시됩니다. 실패해도 그 한 마리는 사라지지만 단계는 내려가지 않습니다. 추가로 산 반려동물은 교환할 수 없습니다."]),
                ("rare", "희귀, 숨겨진, 이로치 성령", [
                    "희귀 성령은 속성마다 2종씩 모두 14종으로, 야외에서 가끔만 나타납니다. 진화하지 않지만 Lv.60에 제2형태 「극・」이 됩니다. 몸이 1.3배, 기초 능력치 +20%, 성장 +6%이고 기술을 6개까지 배웁니다.",
                    "맵 위를 돌아다니지 않는 성령도 있습니다. 야외에 숨어 있다가 한참 걸으면 튀어나오는데, 이것이 무작위 조우이며 희귀와는 다릅니다. 자세한 설명은 다음 절에 있습니다.",
@@ -426,9 +430,10 @@ FAQ_MORE = {
                                               "這一次書頁被風吹亂了：春和冬、夏和秋的天氣和野生星靈都對調。故事全新，要到每座島把書頁找回來，島才會恢復原本的季節，最後會走到只有第三趟才看得到的真結局。結局內容請到遊戲裡看，這裡先不說。",
                                               "找回書頁的島會出現「書頁星靈」，一座島一隻，共四隻，圖鑑裡有自己的一頁。想要更難，翻開時可以加上規則（只帶 3 隻星靈、不能用回復藥、每場只能丟一次球），每加一條，金幣和經驗多 25%。走到真結局，會得到稱號「那一天來的人」，噗星也能換上「夜色說書人」的樣子。"]),
         ("成就和稱號在哪裡看？", ["選單的「圖鑑」頁按「看成就」，一共 46 個（iPhone、iPad 上也會記在 Game Center）。完成的成就可以按「設為稱號」，掛在名字上。"]),
-        ("商店賣什麼？", ["打開選單就看得到「商店」。賣的都是買一次就永遠是你的東西，沒有抽獎：家寵（單隻或五隻一套）、蓬蓬雲和兩隻天使（單隻或三隻一套）、把星靈背包從 15 格開到 50 格、把牧場採集隊從 3 隻開到 6 隻。價錢以 App Store 或 Google Play 顯示的為準。",
+        ("商店賣什麼？", ["打開選單就看得到「商店」。下面這些買一次就永遠是你的，沒有抽獎：家寵（單隻或五隻一套）、蓬蓬雲和兩隻天使（單隻或三隻一套）、把星靈背包從 15 格開到 50 格、把牧場採集隊從 3 隻開到 6 隻。價錢以 App Store 或 Google Play 顯示的為準。",
                         "這些星靈在遊戲裡都免費拿得到：家寵找晨露村的芙蘭；蓬蓬雲在收服過 60 種星靈後，找翠芽草原的小光；兩隻天使跟著晨露村村民的線索找；和朋友連線爬試煉塔也有機會遇到。",
-                        "買的星靈是 Lv.1、能力固定，不會是異色。每個存檔都能各領一次。換手機或重裝時，在商店按「恢復購買」就會回來。未成年的朋友，買之前請先問過家長。"]),
+                        "買的星靈是 Lv.1、能力固定，不會是異色。每個存檔都能各領一次。換手機或重裝時，在商店按「恢復購買」就會回來。",
+                        "買過的家寵可以「再買」，拿來強化同一隻，怎麼用請看「星靈養成」的家寵一節。加買的在 iOS 18 以上也能用「恢復購買」找回；iOS 16、17 和 Android 要靠存檔備份帶走，換手機前請先備份。未成年的朋友，買之前請先問過家長。"]),
         ("虛寶碼怎麼用？", ["打開選單的「設定」，按「虛寶碼」旁的「輸入」，貼上碼就能領獎勵。虛寶碼會在粉絲專頁的活動免費送。iPhone 和 iPad 版沒有虛寶碼；家寵和蓬蓬雲不用碼也能在遊戲裡免費拿到，請看「商店賣什麼？」。"]),
         ("Lv.100 之後還能變強嗎？", ["可以。Lv.100 之後的經驗會變成「星芽熟練度」，每升一級得到 1 點，到冒險公會分配到探險、生活、星靈、戰鬥四區。",
                                   "星靈可以覺醒到 5 星（請看「星靈養成」）。主角可以在冒險公會換成別的職業並精通它，精通到 10 會得到那個職業的印記，八個職業都精通會得到稱號「萬象旅人」。",
@@ -452,9 +457,10 @@ FAQ_MORE = {
                                                                                "This time the wind has mixed up the pages. Spring and winter have swapped their weather and wild spirits, and so have summer and autumn. The story is all new: find each isle's page to bring its own season back, and you will reach a true ending seen only on the third journey. We will leave what happens for you to find out in the game.",
                                                                                "An isle whose page is back gains a book-page spirit, one on each of the four isles, with a page of their own in the field guide. For a harder journey, add rules when you open the book (only 3 spirits, no healing items, one ball a battle). Each rule gives 25% more gold and experience. Reaching the true ending earns the title The One Who Came and a new look for Pop, Storyteller in night colors."]),
         ("Where are achievements and titles?", ["Press Show achievements on the Guide page of the menu: there are 46 (on iPhone and iPad they are also kept in Game Center). A finished achievement can be worn as a title by your name (Wear as title)."]),
-        ("What does the Shop sell?", ["The Shop is in the menu. Everything in it is bought once and yours for good, with no random draws: house pets (one, or all five), the Puffcloud and the two angels (one, or all three), the spirit bag opened from 15 places to 50, and the ranch's gathering crew from 3 spirits to 6. The App Store or Google Play shows the price in your own currency.",
+        ("What does the Shop sell?", ["The Shop is in the menu. These are bought once and yours for good, with no random draws: house pets (one, or all five), the Puffcloud and the two angels (one, or all three), the spirit bag opened from 15 places to 50, and the ranch's gathering crew from 3 spirits to 6. The App Store or Google Play shows the price in your own currency.",
                                       "Every one of these spirits can also be had free in the game: house pets from Fran in Morningdew Village, the Puffcloud from Hikari on Sprout Plain once you have caught 60 kinds, and the two angels by following the villagers' clues in Morningdew Village. Climbing the Trial Tower with friends can bring one too.",
-                                      "Bought spirits come at Lv.1 with fixed talents and never in the rare colour, and every save can claim them once. On a new phone, or after reinstalling, press Restore purchases in the Shop. If you are under age, ask a parent before buying."]),
+                                      "Bought spirits come at Lv.1 with fixed talents and never in the rare colour, and every save can claim them once. On a new phone, or after reinstalling, press Restore purchases in the Shop.",
+                                      "A house pet you have bought can be bought again to strengthen it; see House pets under Raising spirits. On iOS 18 or later, Restore purchases brings the extra ones back too. On iOS 16, 17 and Android they travel in your save backup, so back up before you change phones. If you are under age, ask a parent before buying."]),
         ("How do I use a gift code?", ["Open Settings in the menu, press Enter next to Gift code and paste the code to get its reward. Gift codes are given out free in the fan page's events. The iPhone and iPad version has no gift codes; house pets and the Puffcloud can be had free in the game without one, see “What does the Shop sell?”."]),
         ("Can I keep growing after Lv.100?", ["Yes. Experience after Lv.100 goes into Starbud Proficiency: each level of it is a point to spend at the Adventurers' Guild in four zones (Exploring, Life, Spirits and Battle).",
                                               "Spirits can be awakened to 5 stars (see Raising spirits). Your hero can change to another class at the guild and master it; mastery 10 gives that class's emblem, and mastering all eight earns the title Wanderer of All Paths.",
@@ -478,9 +484,10 @@ FAQ_MORE = {
                                                       "今度は風でページがばらばらになり、春と冬、夏と秋の天気と野生の星霊が入れかわっています。物語はすべて新しく、島ごとにページを見つけるともとの季節がもどり、最後は3回目だけの真のエンディングへ。内容はぜひゲームの中で見てください。",
                                                       "ページがもどった島には「ページの星霊」が1匹ずつ、全部で4匹あらわれ、図鑑にも専用のページがあります。もっと難しくしたいときは、ひらくときにルール（戦う星霊は3体まで、回復アイテム禁止、星霊ボールは1戦1回）を足せます。1つにつき、ゴールドと経験値が25%増えます。真のエンディングにたどりつくと、称号「あの日来てくれた人」と、ポップの姿「夜色の語り部」が手に入ります。"]),
         ("実績と称号はどこで見られる？", ["メニューの「図鑑」ページで「実績を見る」を押します。全部で46個（iPhoneとiPadではGame Centerにも記録されます）。達成した実績は「称号にする」で名前につけられます。"]),
-        ("ショップでは何が買えますか？", ["メニューに「ショップ」があります。どれも一度買えばずっと自分のもので、くじ引きはありません。家ペット（1匹ずつ、または5匹セット）、モコモコグモと天使2匹（1匹ずつ、または3匹セット）、星霊バッグを15枠から50枠に広げるもの、牧場の採集隊を3匹から6匹に増やすものです。値段はApp StoreまたはGoogle Playに表示されます。",
+        ("ショップでは何が買えますか？", ["メニューに「ショップ」があります。次のものは一度買えばずっと自分のもので、くじ引きはありません。家ペット（1匹ずつ、または5匹セット）、モコモコグモと天使2匹（1匹ずつ、または3匹セット）、星霊バッグを15枠から50枠に広げるもの、牧場の採集隊を3匹から6匹に増やすものです。値段はApp StoreまたはGoogle Playに表示されます。",
                                       "これらの星霊は、どれもゲームの中で無料で手に入ります。家ペットは朝露村のフランから、モコモコグモは60種の星霊を捕まえたあと翠芽草原のヒカリから、天使2匹は朝露村の人たちの手がかりをたどって。友だちと試練の塔にのぼっても出会えることがあります。",
-                                      "買った星霊はLv.1で能力は決まっていて、色違いにはなりません。セーブデータごとに1回ずつ受け取れます。機種変更や再インストールのときは、ショップの「購入を復元」を押してください。未成年の方は、買う前に保護者に相談してください。"]),
+                                      "買った星霊はLv.1で能力は決まっていて、色違いにはなりません。セーブデータごとに1回ずつ受け取れます。機種変更や再インストールのときは、ショップの「購入を復元」を押してください。",
+                                      "買った家ペットは、強化用に追加で買えます。使い方は「星霊の育て方」の家ペットをご覧ください。追加分は、iOS 18以降なら「購入を復元」で戻ります。iOS 16・17とAndroidではセーブのバックアップで引き継ぐので、機種変更の前にバックアップしてください。未成年の方は、買う前に保護者に相談してください。"]),
         ("ギフトコードの使い方は？", ["メニューの「設定」をひらき、「ギフトコード」の「入力」を押して、コードを貼りつけると報酬がもらえます。ギフトコードはFacebookページのイベントで無料で配っています。iPhone・iPad版にギフトコードはありません。家ペットとモコモコグモは、コードがなくてもゲームの中で無料で手に入ります。「ショップでは何が買えますか？」を見てください。"]),
         ("Lv.100からも強くなれる？", ["なれます。Lv.100からの経験値は「星芽の熟練度」になり、1レベルごとに1ポイント。冒険者ギルドで、探検・生活・星霊・戦闘の4つのエリアにふりわけます。",
                                    "星霊は5つ星まで覚醒できます（「星霊の育て方」を見てください）。主人公は冒険者ギルドで別の職業になってきわめることができ、きわめ度10でその職業の印をもらえます。8つの職業すべてをきわめると称号「万象の旅人」がもらえます。",
@@ -504,9 +511,10 @@ FAQ_MORE = {
                                                              "이번에는 바람에 책장이 뒤섞여 봄과 겨울, 여름과 가을의 날씨와 야생 성령이 서로 바뀌어 있습니다. 이야기는 모두 새로우며, 섬마다 페이지를 되찾으면 원래 계절이 돌아오고, 마지막에는 세 번째 여행에서만 볼 수 있는 진짜 결말에 이릅니다. 내용은 게임에서 직접 확인해 주세요.",
                                                              "페이지를 되찾은 섬에는 「페이지 성령」이 한 마리씩, 모두 네 마리 나타나고 도감에도 전용 페이지가 있습니다. 더 어렵게 하고 싶다면 책을 펼칠 때 규칙(전투 성령 3마리까지, 회복 아이템 금지, 성령 볼은 전투당 1번)을 더할 수 있습니다. 규칙 하나마다 골드와 경험치가 25% 늘어납니다. 진짜 결말에 이르면 칭호 「그날 와 준 사람」과 팝의 새 모습 「밤빛 이야기꾼」을 얻습니다."]),
         ("업적과 칭호는 어디서 보나요?", ["메뉴의 「도감」 페이지에서 「업적 보기」를 누르세요. 모두 46개입니다(iPhone과 iPad에서는 Game Center에도 기록됩니다). 달성한 업적은 「칭호로 설정」으로 이름에 달 수 있습니다."]),
-        ("상점에서는 무엇을 파나요?", ["메뉴에 「상점」이 있습니다. 모두 한 번 사면 계속 내 것이고 뽑기는 없습니다. 반려동물(한 마리씩 또는 다섯 마리 세트), 몽실구름과 천사 두 마리(한 마리씩 또는 세 마리 세트), 성령 가방을 15칸에서 50칸으로 넓히기, 목장 채집대를 3마리에서 6마리로 늘리기입니다. 가격은 App Store나 Google Play에 표시됩니다.",
+        ("상점에서는 무엇을 파나요?", ["메뉴에 「상점」이 있습니다. 다음은 한 번 사면 계속 내 것이고 뽑기는 없습니다. 반려동물(한 마리씩 또는 다섯 마리 세트), 몽실구름과 천사 두 마리(한 마리씩 또는 세 마리 세트), 성령 가방을 15칸에서 50칸으로 넓히기, 목장 채집대를 3마리에서 6마리로 늘리기입니다. 가격은 App Store나 Google Play에 표시됩니다.",
                                       "이 성령들은 모두 게임에서 무료로도 얻을 수 있습니다. 반려동물은 아침이슬 마을의 프랑에게서, 몽실구름은 성령 60종을 포획한 뒤 새싹 초원의 히카리에게서, 천사 두 마리는 아침이슬 마을 사람들의 단서를 따라가면 됩니다. 친구와 시련의 탑을 오르다 만날 수도 있습니다.",
-                                      "산 성령은 Lv.1이고 능력이 정해져 있으며 이로치는 나오지 않습니다. 저장 데이터마다 한 번씩 받을 수 있습니다. 휴대폰을 바꾸거나 다시 설치했다면 상점에서 「구매 복원」을 누르세요. 미성년자는 사기 전에 보호자에게 먼저 물어보세요."]),
+                                      "산 성령은 Lv.1이고 능력이 정해져 있으며 이로치는 나오지 않습니다. 저장 데이터마다 한 번씩 받을 수 있습니다. 휴대폰을 바꾸거나 다시 설치했다면 상점에서 「구매 복원」을 누르세요.",
+                                      "산 반려동물은 강화에 쓰려고 더 살 수 있습니다. 쓰는 방법은 「성령 키우기」의 반려동물을 보세요. 추가로 산 것은 iOS 18 이상에서는 「구매 복원」으로 돌아옵니다. iOS 16, 17과 Android에서는 저장 백업으로 옮기니, 휴대폰을 바꾸기 전에 백업하세요. 미성년자는 사기 전에 보호자에게 먼저 물어보세요."]),
         ("쿠폰 코드는 어떻게 쓰나요?", ["메뉴의 「설정」을 열고 「쿠폰 코드」 옆의 「입력」을 눌러 코드를 붙여 넣으면 보상을 받습니다. 쿠폰 코드는 페이스북 페이지 이벤트에서 무료로 나눠 줍니다. iPhone·iPad 버전에는 쿠폰 코드가 없습니다. 반려동물과 몽실구름은 코드 없이도 게임에서 무료로 얻을 수 있습니다. 「상점에서는 무엇을 파나요?」를 보세요."]),
         ("Lv.100 이후에도 강해질 수 있나요?", ["네. Lv.100 이후의 경험치는 「별싹 숙련도」가 되어 한 레벨마다 1포인트를 얻고, 모험가 길드에서 탐험·생활·성령·전투 네 구역에 나눠 씁니다.",
                                                "성령은 5성까지 각성할 수 있습니다(「성령 키우기」를 보세요). 주인공은 모험가 길드에서 다른 직업으로 바꿔 정통할 수 있고, 정통 10이 되면 그 직업의 인장을 받습니다. 여덟 직업을 모두 정통하면 칭호 「만상의 여행자」를 얻습니다.",
