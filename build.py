@@ -36,20 +36,21 @@ def west(lang):
     return lang in ("en", "ko")
 FB_URL = "https://www.facebook.com/profile.php?id=61596832208574"
 STORE_URL = "https://apps.apple.com/app/id6841761045"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.jaychen.starbud"
 UPDATED = {"zh": "2026 年 12 月 14 日", "en": "14 December 2026"}
 
 T = {
     "zh": {
         "lang": "zh-Hant-TW", "other": ("English", "en/"), "home": "星芽の物語",
         "title": "星芽の物語：失落的四季島｜Q 版星靈養成回合制 RPG",
-        "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。App Store 已上架。",
+        "desc": "帶著星靈夥伴走過春、夏、秋、冬四座島的 Q 版回合制 RPG。超過 150 隻星靈、8 種職業，最多 4 人一起冒險。App Store 和 Google Play 都能免費下載。",
         "nav": [("#isles", "遊戲介紹"), ("#album", "畫面"), ("story.html", "物語之書"), ("classes.html", "職業"), ("items.html", "道具"), ("quests.html", "任務"), ("multiplayer.html", "連線教學"), ("crew.html", "星靈打工"), ("faq.html", "遊戲問答"), ("support.html", "支援")],
         "logo": "assets/logo_zh.png", "logo_alt": "星芽の物語：失落的四季島",
         "art_alt": "主角和三隻夥伴星靈站在草丘上，望著雲海上的四座季節島",
         "h1": "四季停止轉動的那一天，你在星靈祭典上遇見了第一位夥伴。",
         "lede": "《星芽の物語：失落的四季島》是一款 Q 版的星靈養成回合制 RPG。帶著夥伴走過春、夏、秋、冬四座島，淨化被黑晶污染的守護星靈，把失落的循環找回來。",
-        "soon": "App Store 已上架", "soon_small": "iPhone 與 iPad，免費下載",
-        "store": "到 App Store 下載",
+        "soon": "App Store、Google Play 已上架", "soon_small": "iPhone、iPad 與 Android，免費下載",
+        "store": "到 App Store 下載", "play": "到 Google Play 下載",
         "fb": "追蹤粉絲頁", "fb_wait": "粉絲頁準備中", "see": "先看看遊戲畫面",
         "isles": [
             ("spring", "春", "在路上遇見星靈", "超過 150 隻星靈住在草原、沙海和雪原上。用星靈球收服牠們，餵食、相處，看著牠們一段一段進化。運氣好的話，還會遇到顏色不一樣的稀有個體。", "shot-spring.jpg", "丟出星靈球的那一刻", "戰鬥中丟出星靈球：櫻花樹下的草地上，一顆藍色的球飛向野生星靈"),
@@ -60,21 +61,21 @@ T = {
         "album_h": "再多看幾張", "prev": "上一張", "next": "下一張",
         "album": [("shot-capital.jpg", "星光王城的市集，路上都是別的旅人"), ("shot-battle.jpg", "技能命中的那一下"), ("shot-ranch.jpg", "自己的牧場"), ("shot-village.jpg", "晨露村，米露和奧托村長都住在這裡"), ("shot-starter.jpg", "第一位夥伴，三選一"), ("shot-dex.jpg", "星靈圖鑑")],
         "rest_h": "還有這些",
-        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 45 個 Game Center 成就", "免費下載，沒有廣告，也沒有抽卡；商店的東西不買也能玩完", "繁體中文、简体中文、English、日本語、한국어，五種語言都有配音", "先在 iPhone 與 iPad 推出（iOS 16 以上），Android 和電腦版（Steam）準備中"],
+        "rest": ["從序章到終章的完整主線，加上 60 多個島民的委託", "100 層的試煉塔和分階級的競技場", "收集冊，以及 45 個 Game Center 成就", "免費下載，沒有廣告，也沒有抽卡；商店的東西不買也能玩完", "繁體中文、简体中文、English、日本語、한국어，五種語言都有配音", "iPhone 與 iPad（iOS 16 以上）和 Android（7.0 以上）都已上架，電腦版（Steam）準備中"],
         "foot_nav": [("faq.html", "遊戲問答"), ("support.html", "支援與常見問題"), ("privacy.html", "隱私權政策")],
         "foot": "© 2026 星芽の物語製作團隊", "foot_small": "畫面為開發中版本，上架時可能有些不同。",
     },
     "en": {
         "lang": "en", "other": ("繁體中文", "../"), "home": "Starbud Chronicles",
         "title": "Starbud Chronicles: The Lost Isles of the Four Seasons",
-        "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Out now on the App Store.",
+        "desc": "A cute turn-based RPG about raising spirits across the isles of spring, summer, autumn and winter. Over 150 spirits, 8 classes, up to 4 players. Free on the App Store and Google Play.",
         "nav": [("#isles", "The game"), ("#album", "Pictures"), ("story.html", "The Book of Tales"), ("classes.html", "Classes"), ("items.html", "Items"), ("quests.html", "Quests"), ("multiplayer.html", "Play together"), ("crew.html", "Gathering crew"), ("faq.html", "Questions"), ("support.html", "Support")],
         "logo": "../assets/logo_en.png", "logo_alt": "Starbud Chronicles",
         "art_alt": "The hero and three partner spirits on a grassy hill, looking out at four season isles above the clouds",
         "h1": "On the day the seasons stopped turning, you met your first partner at the Spirit Festival.",
         "lede": "Starbud Chronicles is a cute, turn-based RPG about raising spirits. Travel the isles of spring, summer, autumn and winter with your partners, purify the guardians tainted by dark crystal, and set the seasons turning again.",
-        "soon": "Out now on the App Store", "soon_small": "iPhone and iPad. Free to download.",
-        "store": "Get it on the App Store",
+        "soon": "Out now on the App Store and Google Play", "soon_small": "iPhone, iPad and Android. Free to download.",
+        "store": "Get it on the App Store", "play": "Get it on Google Play",
         "fb": "Follow on Facebook", "fb_wait": "Facebook page on its way", "see": "See the game first",
         "isles": [
             ("spring", "Spring", "Meet spirits on the road", "Over 150 spirits live on the meadows, dunes and snowfields. Catch them, feed them, spend time with them, and watch them evolve stage by stage. With luck you will meet a rare one in different colours.", "shot-spring.jpg", "The moment a spirit ball is thrown", "A spirit ball in mid-air during a battle, flying at a wild spirit on a meadow under cherry trees"),
@@ -85,7 +86,7 @@ T = {
         "album_h": "A few more", "prev": "Previous", "next": "Next",
         "album": [("shot-capital.jpg", "The market in Starlight Capital, with other travellers on the road"), ("shot-battle.jpg", "A skill landing"), ("shot-ranch.jpg", "Your own ranch"), ("shot-village.jpg", "Morningdew Village, home of Miru and Mayor Otto"), ("shot-starter.jpg", "Your first partner, one of three"), ("shot-dex.jpg", "The spirit dex")],
         "rest_h": "And also",
-        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 45 Game Center achievements", "Free to download, with no ads and no gacha; nothing in the Shop is needed to finish the game", "Five languages, all voiced: Traditional and Simplified Chinese, English, Japanese and Korean", "iPhone and iPad first (iOS 16 or later); Android and a computer version on Steam are on the way"],
+        "rest": ["A full story from prologue to epilogue, plus over 60 requests from the islanders", "A 100-floor Trial Tower and a ranked Arena", "Collections, and 45 Game Center achievements", "Free to download, with no ads and no gacha; nothing in the Shop is needed to finish the game", "Five languages, all voiced: Traditional and Simplified Chinese, English, Japanese and Korean", "Out on iPhone and iPad (iOS 16 or later) and Android (7.0 or later); a computer version on Steam is on the way"],
         "foot_nav": [("faq.html", "Game questions"), ("support.html", "Support and questions"), ("privacy.html", "Privacy policy")],
         "foot": "© 2026 The Starbud Chronicles team", "foot_small": "Pictures are from a build in development and may differ at release.",
     },
@@ -93,8 +94,8 @@ T = {
 
 SUPPORT = {
     "zh": ("支援與常見問題", [
-        ("什麼時候上架？", ["iPhone 和 iPad 版已經在 App Store 上架，搜尋「星芽の物語」就找得到。Android 版正在 Google Play 審核，通過後就能下載；電腦版的消息會在粉絲頁公告。"]),
-        ("可以在哪些裝置上玩？", ["iPhone 和 iPad，需要 iOS 16 以上，橫向畫面。"]),
+        ("什麼時候上架？", ["iPhone 和 iPad 版已經在 App Store 上架，搜尋「星芽の物語」就找得到。Android 版也在 Google Play 上架了；電腦版的消息會在粉絲頁公告。"]),
+        ("可以在哪些裝置上玩？", ["iPhone 和 iPad 需要 iOS 16 以上，Android 需要 7.0 以上，都是橫向畫面。"]),
         ("玩的時候需要網路嗎？", ["自己一個人玩不需要網路。", "和身邊的朋友一起玩，只要大家連到同一個 Wi-Fi、手機熱點，或在藍牙範圍內。", "用房間代碼和不在身邊的朋友遠距連線時，才需要網際網路。"]),
         ("和朋友連不起來怎麼辦？", ["請先確認每一台裝置的遊戲都更新到同一個版本，版本不同會連不上。", "用 Wi-Fi 時，請確認大家連的是同一個 Wi-Fi；第一次連線時，系統會問要不要允許「區域網路」或「藍牙」，請選允許。", "遠距連線時，請確認房間代碼沒有打錯，而且房主的房間還開著。"]),
         ("存檔放在哪裡？", ["存檔放在你的裝置上，不會在不同裝置之間同步。刪除 App 前，請先到「選單 › 存檔」最下面的「存檔備份」留一份。", "Android 按「備份」，在跳出的畫面選「雲端硬碟」，就能存到 Google 雲端硬碟；iPhone 和 iPad 按「匯出備份」，再到「檔案」App 的「星芽の物語」把它複製到 iCloud 雲碟。換新手機後，用「讀回」就能接著玩。"]),
@@ -103,8 +104,8 @@ SUPPORT = {
         ("怎麼聯絡我們？", ["請到粉絲頁留言或傳訊息給我們。回報問題時，如果能附上裝置型號、系統版本和畫面截圖，我們會比較快找到原因。"]),
     ]),
     "en": ("Support and questions", [
-        ("When does it come out?", ["The iPhone and iPad version is out now on the App Store. The Android version is being reviewed by Google Play and can be downloaded once it is approved. News about the computer version will be on the Facebook page."]),
-        ("Which devices can I play on?", ["iPhone and iPad with iOS 16 or later, in landscape."]),
+        ("When does it come out?", ["The iPhone and iPad version is out now on the App Store. The Android version is out on Google Play. News about the computer version will be on the Facebook page."]),
+        ("Which devices can I play on?", ["iPhone and iPad with iOS 16 or later, and Android 7.0 or later. The game is played in landscape."]),
         ("Do I need the internet to play?", ["Not when you play alone.", "To play with friends nearby, everyone only needs to be on the same Wi-Fi or phone hotspot, or within Bluetooth range.", "The internet is needed only when you use a room code to link with friends who are far away."]),
         ("I cannot connect with my friends.", ["First check that every device has the same version of the game. Different versions cannot link.", "On Wi-Fi, check that everyone is on the same network. The first time you link, the system asks whether to allow Local Network or Bluetooth: choose Allow.", "With a room code, check the code for typos and that the host's room is still open."]),
         ("Where is my save kept?", ["On your device; saves are not synced between devices. Before you delete the app, keep a copy under Save backups, at the bottom of Menu › Save.", "On Android press Back up and choose Drive to keep it in Google Drive. On iPhone and iPad press Export, then copy it from Starbud Chronicles in the Files app to iCloud Drive. On a new phone, press Restore to carry on."]),
@@ -279,11 +280,11 @@ def lang_menu(lang, depth, page):
 # One line under the bar on every page while the site is ahead of the stores (used 2026-12-25 while 1.0.9 was in review):
 # {"zh": "…", "en": "…", "ja": "…", "ko": "…", "zh-cn": "…"}. Empty = no line.
 NOTICE = {
-    "zh": "這裡寫的是最新的 1.0.10 版。iPhone 和 Android 都在審核中，通過後就能更新；「再買」家寵、新的麥克風詢問等新內容，從這一版開始。",
-    "en": "These pages describe the newest version, 1.0.10. It is in review for both iPhone and Android, and you can update once it is approved. Buying extra house pets and the other new things start with it.",
-    "ja": "このサイトの内容は最新のバージョン1.0.10のものです。iPhone版もAndroid版も審査中で、承認されるとアップデートできます。家ペットの追加購入などの新しい内容は、このバージョンからです。",
-    "ko": "이 사이트는 최신 1.0.10 버전 내용입니다. iPhone과 Android 모두 심사 중이며, 승인되면 업데이트할 수 있습니다. 반려동물 추가 구매 등 새 내용은 이 버전부터입니다.",
-    "zh-cn": "这里写的是最新的 1.0.10 版。iPhone 和 Android 都在审核中，通过后就能更新；“再买”家宠、新的麦克风询问等新内容，从这一版开始。",
+    "zh": "這裡寫的是最新的 1.0.10 版。Android 版已經可以下載，iPhone 版正在審核，通過後就能更新；「再買」家寵、新的麥克風詢問等新內容，從這一版開始。",
+    "en": "These pages describe the newest version, 1.0.10. It is out now on Android and in review for iPhone, where you can update once it is approved. Buying extra house pets and the other new things start with it.",
+    "ja": "このサイトの内容は最新のバージョン1.0.10のものです。Android版は配信中、iPhone版は審査中で、承認されるとアップデートできます。家ペットの追加購入などの新しい内容は、このバージョンからです。",
+    "ko": "이 사이트는 최신 1.0.10 버전 내용입니다. Android 버전은 지금 받을 수 있고, iPhone 버전은 심사 중이며 승인되면 업데이트할 수 있습니다. 반려동물 추가 구매 등 새 내용은 이 버전부터입니다.",
+    "zh-cn": "这里写的是最新的 1.0.10 版。Android 版已经可以下载，iPhone 版正在审核，通过后就能更新；“再买”家宠、新的麦克风询问等新内容，从这一版开始。",
 }
 
 
@@ -316,6 +317,7 @@ def index(lang):
     out.append('<picture><source media="(max-width: 820px)" srcset="%sassets/keyart-960.jpg"><img class="art" src="%sassets/keyart.jpg" alt="%s" width="1920" height="1080"></picture>' % (up, up, e(t["art_alt"])))
     out.append('<div class="sky"></div></div>')
     store = '<a class="btn" href="%s" rel="noopener">%s</a>' % (STORE_URL, e(t["store"])) if STORE_URL else ""
+    store += '<a class="btn" href="%s" rel="noopener">%s</a>' % (PLAY_URL, e(t["play"]))
     out.append('<section class="opening"><div class="wrap"><div><h1>%s</h1><p class="lede">%s</p></div>'
                '<div><p class="soon">%s<small>%s</small></p><div class="cta">%s%s<a class="btn quiet" href="#isles">%s</a></div></div></div></section>' % (
                    e(t["h1"]), e(t["lede"]), e(t["soon"]), e(t["soon_small"]), store, fb_button(t), e(t["see"])))
@@ -1003,7 +1005,7 @@ def text_page(lang, page, k):
 def news_items(lang, up, level):
     """Every entry; the ones whose day has not come are hidden (news.SCRIPT shows them in time)."""
     today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=8)).date().isoformat()
-    where = {"fb": FB_URL, "store": STORE_URL}
+    where = {"fb": FB_URL, "store": STORE_URL, "play": PLAY_URL}
     out = []
     for n in NEWS:
         h, paras = n[lang]
