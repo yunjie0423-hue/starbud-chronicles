@@ -279,13 +279,7 @@ def lang_menu(lang, depth, page):
 
 # One line under the bar on every page while the site is ahead of the stores (used 2026-12-25 while 1.0.9 was in review):
 # {"zh": "…", "en": "…", "ja": "…", "ko": "…", "zh-cn": "…"}. Empty = no line.
-NOTICE = {
-    "zh": "這裡寫的是最新的 1.0.10 版。Android 版已經可以下載，iPhone 版正在審核，通過後就能更新；「再買」家寵、新的麥克風詢問等新內容，從這一版開始。",
-    "en": "These pages describe the newest version, 1.0.10. It is out now on Android and in review for iPhone, where you can update once it is approved. Buying extra house pets and the other new things start with it.",
-    "ja": "このサイトの内容は最新のバージョン1.0.10のものです。Android版は配信中、iPhone版は審査中で、承認されるとアップデートできます。家ペットの追加購入などの新しい内容は、このバージョンからです。",
-    "ko": "이 사이트는 최신 1.0.10 버전 내용입니다. Android 버전은 지금 받을 수 있고, iPhone 버전은 심사 중이며 승인되면 업데이트할 수 있습니다. 반려동물 추가 구매 등 새 내용은 이 버전부터입니다.",
-    "zh-cn": "这里写的是最新的 1.0.10 版。Android 版已经可以下载，iPhone 版正在审核，通过后就能更新；“再买”家宠、新的麦克风询问等新内容，从这一版开始。",
-}
+NOTICE = {}
 
 
 def notice(lang):
